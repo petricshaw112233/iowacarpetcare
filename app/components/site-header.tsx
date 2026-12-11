@@ -12,7 +12,7 @@ export default function SiteHeader() {
         </Link>
         <nav className="mainNav" aria-label="Main navigation">
           <details className="servicesNav">
-            <summary><Link href="/services">Services <span>⌄</span></Link></summary>
+            <summary>Services <span>⌄</span></summary>
             <div className="servicesDropdown">
               {serviceData.map(service=><div className="servicesDropdownGroup" key={service.slug}>
                 <Link className="servicesDropdownTitle" href={`/services/${service.slug}`}>{service.title}<b>↗</b></Link>
