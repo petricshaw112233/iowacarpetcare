@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #081b20; color: #f5f8f7; font-family: 'DM Sans', sans-serif; }
+.page { min-height: 100vh; position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 64px 24px 28px; background: radial-gradient(ellipse at 50% 42%, #12363a 0%, #0b252a 42%, #07171c 100%); }
+.content { position: relative; z-index: 1; width: min(100%, 720px); text-align: center; padding: 54px 30px 64px; border: 1px solid rgba(198,229,218,.14); border-radius: 28px; background: rgba(7, 24, 28, .48); box-shadow: 0 28px 100px rgba(0,0,0,.22); backdrop-filter: blur(10px); }
+.brandMark { width: 58px; height: 58px; margin: 0 auto 22px; display: grid; place-items: center; border-radius: 18px; color: #092126; background: #b6e2cf; font: 800 20px 'Manrope', sans-serif; letter-spacing: -1px; }
+.eyebrow { color: #a9d7c4; font-size: 11px; font-weight: 700; letter-spacing: .28em; margin: 0 0 24px; }
+h1 { margin: 0; font: 800 clamp(42px, 7vw, 68px)/1.08 'Manrope', sans-serif; letter-spacing: -.055em; }
+h1 span { color: #a9d7c4; }
+.divider { width: 48px; height: 3px; margin: 30px auto 26px; border-radius: 9px; background: #a9d7c4; }
+.status { margin: 0 0 12px; font: 700 18px 'Manrope', sans-serif; }
+.description { max-width: 440px; margin: 0 auto; color: #b7c9c6; font-size: 15px; line-height: 1.8; }
+.bottomLine { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; padding: 10px 15px; border: 1px solid rgba(169,215,196,.25); border-radius: 99px; color: #b6e2cf; font-size: 10px; font-weight: 700; letter-spacing: .2em; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: #a9d7c4; box-shadow: 0 0 12px #a9d7c4; }
+footer { position: relative; z-index: 1; margin-top: 34px; color: #78918e; font-size: 11px; text-align: center; }
+.glow { position: absolute; width: 360px; height: 360px; border-radius: 50%; filter: blur(90px); opacity: .13; pointer-events: none; }
+.glowOne { background: #64c7a1; top: -190px; left: -100px; }
+.glowTwo { background: #3e9caa; right: -160px; bottom: -210px; }
+@media (max-width: 520px) { .page { padding: 28px 16px 22px; } .content { padding: 44px 20px 48px; border-radius: 22px; } .description { font-size: 14px; } }
