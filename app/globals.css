@@ -12,6 +12,7 @@ h1 { margin: 0; font: 800 clamp(42px, 7vw, 68px)/1.08 'Manrope', sans-serif; let
 h1 span { color: #a9d7c4; }
 .divider { width: 48px; height: 3px; margin: 30px auto 26px; border-radius: 9px; background: #a9d7c4; }
 .status { margin: 0 0 12px; font: 700 18px 'Manrope', sans-serif; }
+.loveNote { margin: 0 0 18px; color: #f0c6d7; font: 700 20px 'Manrope', sans-serif; letter-spacing: .01em; }
 .description { max-width: 440px; margin: 0 auto; color: #b7c9c6; font-size: 15px; line-height: 1.8; }
 .bottomLine { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; padding: 10px 15px; border: 1px solid rgba(169,215,196,.25); border-radius: 99px; color: #b6e2cf; font-size: 10px; font-weight: 700; letter-spacing: .2em; }
 .dot { width: 7px; height: 7px; border-radius: 50%; background: #a9d7c4; box-shadow: 0 0 12px #a9d7c4; }
@@ -19,4 +20,4 @@ footer { position: relative; z-index: 1; margin-top: 34px; color: #78918e; font-
 .glow { position: absolute; width: 360px; height: 360px; border-radius: 50%; filter: blur(90px); opacity: .13; pointer-events: none; }
 .glowOne { background: #64c7a1; top: -190px; left: -100px; }
 .glowTwo { background: #3e9caa; right: -160px; bottom: -210px; }
-@media (max-width: 520px) { .page { padding: 28px 16px 22px; } .content { padding: 44px 20px 48px; border-radius: 22px; } .description { font-size: 14px; } }
+@media (max-width: 520px) { .page { padding: 28px 16px 22px; } .content { padding: 44px 20px 48px; border-radius: 22px; } .description { font-size: 14px; } .loveNote { font-size: 18px; } }
