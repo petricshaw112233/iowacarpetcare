@@ -10,7 +10,7 @@ function parseRows(data:unknown):string[]{
   if(!row||typeof row!=="object") continue;
   const record=row as Record<string,unknown>;
   const entries=Object.entries(record);
-  const nameEntry=entries.find(([key,value])=>typeof value==="string"&&/(place.?name|city.?name|municipality.?name|^name$)/i.test(key));
+  const nameEntry=entries.find(([key,value])=>typeof value==="string"&&/name/i.test(key)&&!/(type|class|status)/i.test(key));
   if(!nameEntry) continue;
   const name=cleanText(nameEntry[1]);
   const type=String(entries.filter(([key])=>/(place.?type|feature.?type|class|status|incorporat)/i.test(key)).map(([,value])=>value).join(" "));
@@ -26,6 +26,16 @@ export async function getIowaCities():Promise<string[]>{
   if(response.ok){
    const parsed=parseRows(await response.json());
    if(parsed.length>500) return parsed;
+  }
+ }catch{}
+ try{
+  const response=await fetch("https://www.iowapwsb.org/cities/",{next:{revalidate:86400}});
+  if(response.ok){
+   const html=await response.text();
+   const rows=[...html.matchAll(/<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi)];
+   const parsed=rows.map(match=>[...match[1].matchAll(/<td\\b[^>]*>([\\s\\S]*?)<\\/td>/gi)].map(cell=>cleanText(cell[1]))).filter(cells=>cells.length>=4&&/^yes$/i.test(cells[cells.length-1])).map(cells=>cells[0]).filter(city=>city.length>1&&/^[A-Za-z]/.test(city));
+   const unique=[...new Set(parsed)].sort((a,b)=>a.localeCompare(b));
+   if(unique.length>500) return unique;
   }
  }catch{}
  try{
