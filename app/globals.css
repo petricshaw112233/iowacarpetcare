@@ -65,3 +65,52 @@ html{background:#111311}body{background:#111311;color:#f1eee7}
 .footerBrand .brandWords{color:#f1eee7}.footerBrand .brandWords b{color:#c7a66a}
 .siteFooter small{color:#858a81}
 @media(max-width:650px){.siteHeader{background:#141614}.hero{background:radial-gradient(ellipse at 75% 75%,#30332d 0%,#171a17 55%,#121412 100%)}}
+
+
+/* Refined responsive header */
+.topBar{height:30px;padding:0 clamp(20px,6vw,94px);font-size:8px;letter-spacing:.16em}
+.topBar>span:nth-child(2){color:#d7c08f;font-weight:800;letter-spacing:.14em}
+.topBar>span:nth-child(2) i{font-style:normal;color:#77786e;padding:0 8px}
+.topBarMessage{font-weight:500!important;letter-spacing:.04em!important;color:#b9b7ae!important}
+.siteHeader{height:88px;padding:0 clamp(20px,6vw,94px);position:sticky;top:0;z-index:20;box-shadow:0 8px 25px rgba(0,0,0,.12)}
+.brand{gap:13px;min-width:220px}
+.brandIcon{width:46px;height:46px;font-size:17px;position:relative}
+.brandIcon:after{content:"";position:absolute;inset:5px;border:1px solid rgba(17,19,17,.35);border-radius:2px}
+.brandWords{font-size:14px;letter-spacing:.14em;line-height:1.35}
+.brandWords b{font-size:10px;letter-spacing:.27em;margin-top:4px}
+.mainNav{align-items:center;gap:clamp(20px,3vw,42px);height:100%}
+.mainNav a{height:100%;display:flex;align-items:center;position:relative;font-size:12px;letter-spacing:.015em;transition:color .2s}
+.mainNav a:after{content:"";position:absolute;bottom:23px;left:0;width:0;height:2px;background:#c7a66a;transition:width .25s}
+.mainNav a:hover:after{width:100%}
+.headerCta{padding:15px 19px;gap:17px;font-size:11px;letter-spacing:.035em;white-space:nowrap}
+.mobileMenu{display:none}
+@media(max-width:1000px){
+ .brand{min-width:0}.mainNav{gap:18px}.mainNav a{font-size:11px}.headerCta{padding:13px 14px}
+}
+@media(max-width:700px){
+ .topBar{height:27px;padding:0 18px;justify-content:center}
+ .topBar>span:first-child{display:none}
+ .topBar>span:nth-child(2){font-size:7px;letter-spacing:.12em}
+ .topBarMessage{display:none}
+ .siteHeader{height:72px;padding:0 18px;gap:12px}
+ .brand{gap:10px}
+ .brandIcon{width:40px;height:40px;font-size:15px}
+ .brandWords{font-size:12px}
+ .brandWords b{font-size:9px;letter-spacing:.23em}
+ .siteHeader>.headerCta{margin-left:auto;padding:12px 13px;font-size:10px;gap:8px}
+ .mainNav{display:none}
+ .mobileMenu{display:block;position:relative;flex:0 0 34px}
+ .mobileMenu summary{list-style:none;width:34px;height:36px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid #4a493f;border-radius:3px;cursor:pointer}
+ .mobileMenu summary::-webkit-details-marker{display:none}
+ .mobileMenu summary span{width:15px;height:1.5px;background:#e7d6b2;display:block}
+ .mobileMenu nav{position:absolute;right:0;top:47px;width:min(275px,calc(100vw - 36px));padding:10px;background:#1b1e1a;border:1px solid #444238;box-shadow:0 18px 45px #0009;border-radius:5px;display:grid;gap:2px}
+ .mobileMenu nav a{padding:14px 13px;color:#eee9dd;font-size:13px;border-radius:3px}
+ .mobileMenu nav a:hover{background:#303128;color:#e0c38a}
+}
+@media(max-width:390px){
+ .siteHeader{padding:0 13px;gap:8px}
+ .brandWords{font-size:10px}.brandWords b{font-size:8px}
+ .brandIcon{width:36px;height:36px}
+ .siteHeader>.headerCta{padding:11px 9px;font-size:9px}
+ .mobileMenu{flex-basis:32px}
+}
