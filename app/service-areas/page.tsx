@@ -16,11 +16,11 @@ async function getIowaCities():Promise<string[]> {
   const response=await fetch("https://iowaleague.org/cities-in-iowa/",{next:{revalidate:86400}});
   if(!response.ok) return fallbackCities;
   const html=await response.text();
-  const rows=[...html.matchAll(/<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi)];
+  const rows=[...html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)];
   const cities=rows.map(match=>{
-   const cell=match[1].match(/<td\\b[^>]*>([\\s\\S]*?)<\\/td>/i);
+   const cell=match[1].match(/<td\b[^>]*>([\s\S]*?)<\/td>/i);
    if(!cell) return "";
-   return cell[1].replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&#0*39;|&apos;/gi,"'").replace(/&nbsp;/gi," ").replace(/&#0*8217;|&rsquo;/gi,"’").replace(/&#0*8211;|&ndash;/gi,"–").replace(/\\s+/g," ").trim();
+   return cell[1].replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&#0*39;|&apos;/gi,"'").replace(/&nbsp;/gi," ").replace(/&#0*8217;|&rsquo;/gi,"’").replace(/&#0*8211;|&ndash;/gi,"–").replace(/\s+/g," ").trim();
   }).filter(city=>city.length>1 && /^[A-Za-z]/.test(city));
   const unique=[...new Set(cities)].sort((a,b)=>a.localeCompare(b));
   return unique.length>500?unique:fallbackCities;
