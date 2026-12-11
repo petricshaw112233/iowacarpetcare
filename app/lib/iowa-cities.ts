@@ -32,8 +32,8 @@ export async function getIowaCities():Promise<string[]>{
   const response=await fetch("https://www.iowapwsb.org/cities/",{next:{revalidate:86400}});
   if(response.ok){
    const html=await response.text();
-   const rows=[...html.matchAll(/<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi)];
-   const parsed=rows.map(match=>[...match[1].matchAll(/<td\\b[^>]*>([\\s\\S]*?)<\\/td>/gi)].map(cell=>cleanText(cell[1]))).filter(cells=>cells.length>=4&&/^yes$/i.test(cells[cells.length-1])).map(cells=>cells[0]).filter(city=>city.length>1&&/^[A-Za-z]/.test(city));
+   const rows=[...html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)];
+   const parsed=rows.map(match=>[...match[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(cell=>cleanText(cell[1]))).filter(cells=>cells.length>=4&&/^yes$/i.test(cells[cells.length-1])).map(cells=>cells[0]).filter(city=>city.length>1&&/^[A-Za-z]/.test(city));
    const unique=[...new Set(parsed)].sort((a,b)=>a.localeCompare(b));
    if(unique.length>500) return unique;
   }
