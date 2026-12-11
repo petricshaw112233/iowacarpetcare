@@ -1,56 +1,64 @@
 const services = [
-  { title: "Carpet Cleaning", text: "Refresh the look and feel of the carpets in the rooms you use every day.", image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85", alt: "Home floor being vacuumed during cleaning" },
-  { title: "Upholstery Care", text: "Give sofas and favorite furniture a cleaner, more inviting feel.", image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85", alt: "Comfortable sofa in a bright living room" },
-  { title: "Area Rug Cleaning", text: "Help your rugs look their best and feel at home in your space.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85", alt: "Warm living room with a large area rug" },
+  { title: "Carpet Cleaning", text: "A freshen-up for the floors your family uses every day.", image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85", alt: "Carpet cleaning in a home" },
+  { title: "Upholstery Cleaning", text: "Give sofas and upholstered furniture the care they deserve.", image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85", alt: "Comfortable upholstered sofa in a living room" },
+  { title: "Area Rug Cleaning", text: "Help the rugs that bring your rooms together look their best.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85", alt: "Area rug in a welcoming living room" },
+];
+
+const gallery = [
+  "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85",
+  "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85",
+  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85",
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85",
 ];
 
 export default function Home() {
   return (
     <main>
+      <div className="topBar"><span>IOWA CARPET CARE</span><span>Thoughtful care for the spaces you call home</span></div>
       <header className="siteHeader">
         <a className="brand" href="#" aria-label="Iowa Carpet Care home"><span className="brandIcon">IC</span><span className="brandWords">IOWA <b>CARPET CARE</b></span></a>
-        <nav className="mainNav" aria-label="Main navigation"><a href="#services">Services</a><a href="#difference">Why choose us</a><a href="#contact">Contact</a></nav>
-        <a className="headerCta" href="#contact">Get a Free Quote <span>↗</span></a>
+        <nav className="mainNav" aria-label="Main navigation"><a href="#services">Services</a><a href="#why-us">Why Iowa Carpet Care</a><a href="#process">Our Approach</a></nav>
+        <a className="headerCta" href="#contact">Request a Quote <span>↗</span></a>
       </header>
+
       <section className="hero">
         <div className="heroCopy">
           <div className="eyebrow"><span /> A FRESHER HOME STARTS HERE</div>
-          <h1>Love your home.<br /><em>Love your carpets.</em></h1>
-          <p className="heroText">Bring comfort back to the rooms you love with thoughtful, professional carpet care from Iowa Carpet Care.</p>
-          <div className="heroActions"><a className="primaryBtn" href="#contact">Request a Free Quote <span>→</span></a><a className="textBtn" href="#services">Explore our services <span>↓</span></a></div>
-          <div className="heroNote"><span className="noteCheck">✓</span> A cleaner-feeling space, made simple.</div>
+          <h1>Bring back the<br /><em>feeling of fresh.</em></h1>
+          <p className="heroText">Carpets, rugs, and furniture are part of everyday life. Give them a little extra care with Iowa Carpet Care.</p>
+          <div className="heroActions"><a className="primaryBtn" href="#contact">Request a Free Quote <span>→</span></a><a className="textBtn" href="#services">Explore Cleaning Services <span>↓</span></a></div>
+          <div className="heroNote"><span className="noteCheck">✓</span> Residential carpet and home-surface care</div>
         </div>
-        <div className="heroVisual" aria-label="A bright, welcoming living room">
+        <div className="heroVisual" aria-label="Fresh, welcoming home interior">
           <div className="visualBlob" />
-          <div className="photo photoMain"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90" alt="Bright, welcoming living room with a clean soft carpet" /><div className="photoCaption"><span className="captionIcon">✦</span><span><b>Fresh feels good.</b><small>Make room for comfort.</small></span></div></div>
-          <div className="photo photoFloat photoTop"><img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=600&q=85" alt="Vacuum cleaner on a home floor" /><span className="floatLabel">CARE THAT SHOWS</span></div>
-          <div className="photo photoFloat photoBottom"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=85" alt="Cozy living room with area rug" /><span className="sparkle">✦</span></div>
+          <div className="photo photoMain"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90" alt="Bright, comfortable living room with area rug" /><div className="photoCaption"><span className="captionIcon">✦</span><span><b>Feel good at home.</b><small>Fresh spaces start with care.</small></span></div></div>
+          <div className="photo photoFloat photoTop"><img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=600&q=85" alt="Carpet cleaning in progress" /><span className="floatLabel">CARE FOR YOUR CARPETS</span></div>
+          <div className="photo photoFloat photoBottom"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=85" alt="Cozy living room with rug" /><span className="sparkle">✦</span></div>
           <div className="roundStamp"><span>COMFORT<br />STARTS AT<br />HOME</span><b>✳</b></div>
         </div>
       </section>
-      <section className="serviceRibbon"><span>CARPET CARE</span><i>✳</i><span>FRESHER SPACES</span><i>✳</i><span>COMFORT AT HOME</span><i>✳</i><span>IOWA CARPET CARE</span></section>
+
+      <section className="serviceRibbon"><span>CARPET CARE</span><i>✳</i><span>UPHOLSTERY</span><i>✳</i><span>AREA RUGS</span><i>✳</i><span>FRESHER SPACES</span></section>
+
       <section className="servicesSection" id="services">
-        <div className="sectionHeading"><div><div className="eyebrow"><span /> WHAT WE CAN HELP WITH</div><h2>Care for the spaces<br /><em>you live in.</em></h2></div><p>From the carpet under your feet to the furniture where you unwind, give your home a refresh with care that starts with the details.</p></div>
-        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contact" aria-label={`Ask about ${service.title}`}>↗</a></div></article>))}</div>
+        <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>More than clean carpets.<br /><em>More comfort at home.</em></h2></div><p>Explore the services designed around the surfaces you live with every day. Choose the care your home needs.</p></div>
+        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contact" aria-label={`Request a quote for ${service.title}`}>↗</a></div></article>)}</div>
       </section>
-      <section className="differenceSection" id="difference">
-        <div className="differencePhoto"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Professional home cleaning in progress" loading="lazy" /><div className="photoBadge"><b>01</b><span>Thoughtful care<br />for your home</span></div></div>
-        <div className="differenceCopy"><div className="eyebrow"><span /> THE IOWA CARPET CARE DIFFERENCE</div><h2>A little more care.<br /><em>A lot more comfort.</em></h2><p>Your home is personal. We believe carpet care should feel straightforward, respectful, and focused on the spaces that matter to you.</p><ul><li><span>✓</span> Friendly, attentive service</li><li><span>✓</span> Care for the details</li><li><span>✓</span> A home you feel good coming back to</li></ul><a className="primaryBtn" href="#contact">Let’s talk about your home <span>→</span></a></div>
+
+      <section className="whySection" id="why-us">
+        <div className="whyImage"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Home cleaning professional caring for a living space" loading="lazy" /><div className="whyImageTag"><span>IOWA CARPET CARE</span><b>Care starts<br />with the details.</b></div></div>
+        <div className="whyCopy"><div className="eyebrow"><span /> THE IOWA CARPET CARE APPROACH</div><h2>Care that fits<br /><em>your home.</em></h2><p>Your home is personal. We believe choosing a cleaning service should feel simple, clear, and comfortable from the first conversation.</p><div className="benefitList"><div><b>01</b><span><strong>Personal attention</strong><small>Tell us what matters most in your home.</small></span></div><div><b>02</b><span><strong>Careful service</strong><small>Thoughtful care for carpets and furnishings.</small></span></div><div><b>03</b><span><strong>A fresher-feeling space</strong><small>Enjoy the rooms you live in every day.</small></span></div></div><a className="primaryBtn" href="#contact">Talk About Your Cleaning Needs <span>→</span></a></div>
       </section>
-      <section className="gallerySection"><div className="galleryHeading"><div className="eyebrow"><span /> A FRESHER FEELING</div><h2>Make yourself<br /><em>right at home.</em></h2></div>
-        <div className="galleryTrack">
-          <div className="galleryTile tileOne"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Sunlit, inviting home interior" loading="lazy" /></div>
-          <div className="galleryTile tileTwo"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Fresh modern living space" loading="lazy" /></div>
-          <div className="galleryTile tileThree"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Comfortable living room and area rug" loading="lazy" /></div>
-          <div className="galleryTile tileFour"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Beautifully styled home interior" loading="lazy" /></div>
-          <div className="galleryTile tileOne" aria-hidden="true"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy" /></div>
-          <div className="galleryTile tileTwo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy" /></div>
-          <div className="galleryTile tileThree" aria-hidden="true"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy" /></div>
-          <div className="galleryTile tileFour" aria-hidden="true"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy" /></div>
-        </div>
+
+      <section className="processSection" id="process">
+        <div className="processIntro"><div className="eyebrow"><span /> A SIMPLE WAY TO GET STARTED</div><h2>From everyday mess<br /><em>to a fresher home.</em></h2><p>Getting started should be straightforward. Here’s how to take the next step with Iowa Carpet Care.</p></div>
+        <div className="processSteps"><article><span>01</span><h3>Tell us what needs care</h3><p>Share which rooms, carpets, rugs, or furniture you’d like help with.</p></article><article><span>02</span><h3>Discuss your service</h3><p>Connect with Iowa Carpet Care to talk through your cleaning needs.</p></article><article><span>03</span><h3>Enjoy your space</h3><p>Look forward to spending time in a home that feels refreshed.</p></article></div>
       </section>
-      <section className="contactSection" id="contact"><div><div className="eyebrow"><span /> READY FOR A REFRESH?</div><h2>Let’s make home<br /><em>feel like home.</em></h2><p>Tell us what your space needs. We’d love to help you take the next step toward a fresher-feeling home.</p></div><a className="lightBtn" href="#services">Explore Our Services <span>↗</span></a></section>
-      <footer className="siteFooter"><a className="brand footerBrand" href="#"><span className="brandIcon">IC</span><span className="brandWords">IOWA <b>CARPET CARE</b></span></a><span>Comfort starts at home.</span><small>© {new Date().getFullYear()} Iowa Carpet Care. All rights reserved.</small></footer>
+
+      <section className="gallerySection"><div className="galleryHeading"><div className="eyebrow"><span /> A LITTLE HOME INSPIRATION</div><h2>Make room for<br /><em>the good stuff.</em></h2><p>Comfortable rooms. Welcoming spaces. A home that feels like yours.</p></div><div className="galleryTrack">{[...gallery,...gallery].map((src,index)=><div className={`galleryTile tile${(index%4)+1}`} key={index}><img src={src} alt={index<4 ? "Welcoming home interior inspiration" : ""} loading="lazy" aria-hidden={index>=4 ? true : undefined}/></div>)}</div></section>
+
+      <section className="contactSection" id="contact"><div><div className="eyebrow"><span /> READY FOR A FRESHER SPACE?</div><h2>Let’s talk about<br /><em>your home.</em></h2><p>Have carpets, rugs, or furniture that need attention? Reach out to Iowa Carpet Care to discuss the right service for your space.</p></div><a className="lightBtn" href="#services">Explore Services <span>↗</span></a></section>
+      <footer className="siteFooter"><a className="brand footerBrand" href="#"><span className="brandIcon">IC</span><span className="brandWords">IOWA <b>CARPET CARE</b></span></a><span>Thoughtful care for the spaces you call home.</span><small>© {new Date().getFullYear()} Iowa Carpet Care. All rights reserved.</small></footer>
     </main>
   );
 }
