@@ -48,6 +48,15 @@ export default function Home() {
         <div className="whyCopy"><div className="eyebrow"><span /> THE IOWA CARPET CARE APPROACH</div><h2>Clear guidance.<br /><em>Thoughtful care.</em></h2><p>Every carpet, rug, and upholstered item has its own material and care requirements. A useful first step is understanding the surface, its condition, and the problem areas you want addressed.</p><div className="benefitList"><div><b>01</b><span><strong>Understand the surface</strong><small>Share the carpet, rug, or fabric type if known.</small></span></div><div><b>02</b><span><strong>Discuss the concern</strong><small>Point out stains, odors, and high-traffic areas.</small></span></div><div><b>03</b><span><strong>Plan the next step</strong><small>Get clear information before arranging service.</small></span></div></div><a className="primaryBtn" href="#contact">Request Service Information <span>→</span></a></div>
       </section>
 
+      <section className="commercialFeature">
+        <div>
+          <div className="eyebrow"><span /> FOR WORKPLACES &amp; BUSINESS SPACES</div>
+          <h2>Commercial carpet care<br /><em>for the spaces you work in.</em></h2>
+          <p>Carpeted offices and customer-facing spaces have different scheduling and access needs. Explore the commercial carpet cleaning page and share the details of your workplace.</p>
+        </div>
+        <a className="primaryBtn" href="/services/carpet-cleaning/commercial-carpet-cleaning">Explore Commercial Carpet Cleaning <span>↗</span></a>
+      </section>
+
       <section className="processSection" id="process">
         <div className="processIntro"><div className="eyebrow"><span /> A SIMPLE WAY TO GET STARTED</div><h2>A straightforward path<br /><em>to cleaner spaces.</em></h2><p>Share a few details about the area or items that need attention. The right cleaning plan starts with understanding the job.</p></div>
         <div className="processSteps"><article><span>01</span><h3>Tell us what needs care</h3><p>Share which rooms, carpets, rugs, or furniture you’d like help with.</p></article><article><span>02</span><h3>Discuss your service</h3><p>Connect with Iowa Carpet Care to talk through your cleaning needs.</p></article><article><span>03</span><h3>Enjoy your space</h3><p>Look forward to spending time in a home that feels refreshed.</p></article></div>
