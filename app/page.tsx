@@ -14,11 +14,12 @@ const gallery = [
 export default function Home() {
   return (
     <main>
-      <div className="topBar"><span>IOWA CARPET CARE</span><span>Thoughtful care for the spaces you call home</span></div>
+      <div className="topBar"><span className="topBarLabel">IOWA CARPET CARE</span><span>CARPET CLEANING <i>•</i> UPHOLSTERY <i>•</i> AREA RUGS</span><span className="topBarMessage">Thoughtful care for the spaces you call home</span></div>
       <header className="siteHeader">
         <a className="brand" href="#" aria-label="Iowa Carpet Care home"><span className="brandIcon">IC</span><span className="brandWords">IOWA <b>CARPET CARE</b></span></a>
-        <nav className="mainNav" aria-label="Main navigation"><a href="#services">Services</a><a href="#why-us">Why Iowa Carpet Care</a><a href="#process">Our Approach</a></nav>
-        <a className="headerCta" href="#contact">Request a Quote <span>↗</span></a>
+        <nav className="mainNav" aria-label="Main navigation"><a href="#services">Services</a><a href="#why-us">Why Choose Us</a><a href="#process">Our Approach</a></nav>
+        <a className="headerCta" href="#contact">Get a Free Quote <span>↗</span></a>
+        <details className="mobileMenu"><summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary><nav aria-label="Mobile navigation"><a href="#services">Services</a><a href="#why-us">Why Choose Us</a><a href="#process">Our Approach</a><a href="#contact">Get a Free Quote ↗</a></nav></details>
       </header>
 
       <section className="hero">
