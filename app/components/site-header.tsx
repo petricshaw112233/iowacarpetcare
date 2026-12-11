@@ -7,7 +7,7 @@ export default function SiteHeader() {
     <>
       <div className="topBar">
         <span>IOWA CARPET CARE</span>
-        <span>RESIDENTIAL <i>•</i> COMMERCIAL <i>•</i> CARPET <i>•</i> UPHOLSTERY <i>•</i> AREA RUGS</span>
+        <span className="topServiceLinks"><Link href="/residential-services">RESIDENTIAL</Link><i>•</i><Link href="/commercial-cleaning">COMMERCIAL</Link><i>•</i><Link href="/services/carpet-cleaning">CARPET</Link><i>•</i><Link href="/services/upholstery-cleaning">UPHOLSTERY</Link><i>•</i><Link href="/services/area-rug-cleaning">AREA RUGS</Link></span>
         <a href="tel:+12282279301" className="topPhone">Call Us: +1 (228) 227-9301</a>
       </div>
       <header className="siteHeader">
@@ -26,17 +26,17 @@ export default function SiteHeader() {
               <Link className="servicesDropdownAll" href="/services">View all residential services ↗</Link>
             </div>
           </details>
-          {commercial && <Link href="/services/carpet-cleaning/commercial-carpet-cleaning">Commercial Cleaning</Link>}
-          <Link href="/#why-us">Why Choose Us</Link>
-          <Link href="/#process">Our Process</Link>
+          {commercial && <Link href="/commercial-cleaning">Commercial Cleaning</Link>}
+          <Link href="/why-choose-us">Why Choose Us</Link>
+          <Link href="/our-process">Our Process</Link>
         </nav>
         <a className="headerPhone" href="https://wa.me/12282279301?text=Hi%20I%27d%20like%20to%20ask%20about%20your%20cleaning%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat with Iowa Carpet Care on WhatsApp">WhatsApp: +1 (228) 227-9301</a><Link className="headerCta" href="/#contact">Request a Quote <span>↗</span></Link>
         <details className="mobileMenu">
           <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
           <nav aria-label="Mobile navigation">
-            <Link href="/services">All Services</Link>
+            <Link href="/residential-services">Residential Services</Link>\n            <Link href="/commercial-cleaning">Commercial Cleaning</Link>
             {serviceData.map(service=><Link key={service.slug} href={`/services/${service.slug}`}>{service.title}</Link>)}
-            {commercial && <Link href="/services/carpet-cleaning/commercial-carpet-cleaning">Commercial Carpet Cleaning</Link>}
+            {commercial && <Link href="/why-choose-us">Why Choose Us</Link>\n            <Link href="/our-process">Our Process</Link>}
             <Link href="/#why-us">Why Choose Us</Link>
             <Link href="/#process">Our Process</Link>
             <Link href="/#contact">Request a Quote ↗</Link>
