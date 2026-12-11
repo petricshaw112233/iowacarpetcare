@@ -42,7 +42,7 @@ export default function Home() {
 
       <section className="servicesSection" id="services">
         <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>More than clean carpets.<br /><em>More comfort at home.</em></h2></div><p>Explore the services designed around the surfaces you live with every day. Choose the care your home needs.</p></div>
-        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contact" aria-label={`Request a quote for ${service.title}`}>↗</a></div></article>)}</div>
+        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contact" aria-label={`Request a quote for ${service.title}`}>↗</a></div></article>))}</div>
       </section>
 
       <section className="whySection" id="why-us">
