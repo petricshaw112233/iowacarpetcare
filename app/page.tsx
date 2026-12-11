@@ -1,7 +1,7 @@
 const services = [
-  { title: "Carpet Cleaning", text: "A freshen-up for the floors your family uses every day.", image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85", alt: "Carpet cleaning in a home" },
-  { title: "Upholstery Cleaning", text: "Give sofas and upholstered furniture the care they deserve.", image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85", alt: "Comfortable upholstered sofa in a living room" },
-  { title: "Area Rug Cleaning", text: "Help the rugs that bring your rooms together look their best.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85", alt: "Area rug in a welcoming living room" },
+  { slug: "carpet-cleaning", title: "Carpet Cleaning", text: "A freshen-up for the floors your family uses every day.", image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85", alt: "Carpet cleaning in a home" },
+  { slug: "upholstery-cleaning", title: "Upholstery Cleaning", text: "Give sofas and upholstered furniture the care they deserve.", image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85", alt: "Comfortable upholstered sofa in a living room" },
+  { slug: "area-rug-cleaning", title: "Area Rug Cleaning", text: "Help the rugs that bring your rooms together look their best.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85", alt: "Area rug in a welcoming living room" },
 ];
 
 const gallery = [
@@ -43,7 +43,7 @@ export default function Home() {
 
       <section className="servicesSection" id="services">
         <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>More than clean carpets.<br /><em>More comfort at home.</em></h2></div><p>Explore the services designed around the surfaces you live with every day. Choose the care your home needs.</p></div>
-        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contact" aria-label={`Request a quote for ${service.title}`}>↗</a></div></article>))}</div>
+        <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p><a className="serviceExploreText" href={`/services/${service.slug}`}>Explore service details ↗</a></div><a href={`/services/${service.slug}`} aria-label={`Explore ${service.title}`}>↗</a></div></article>))}</div>
       </section>
 
       <section className="whySection" id="why-us">
