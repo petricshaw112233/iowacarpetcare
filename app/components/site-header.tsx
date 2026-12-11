@@ -39,6 +39,7 @@ export default function SiteHeader() {
           <Link href="/commercial-cleaning">Commercial Cleaning</Link>
           <Link href="/why-choose-us">Why Choose Us</Link>
           <Link href="/our-process">Our Process</Link>
+          <Link href="/service-areas">Service Areas</Link>
         </nav>
         <a className="headerPhone" href="https://wa.me/12282279301?text=Hi%20I%27d%20like%20to%20ask%20about%20your%20cleaning%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat with Iowa Carpet Care on WhatsApp">WhatsApp: +1 (228) 227-9301</a>
         <Link className="headerCta" href="/#contact">Request a Quote <span>↗</span></Link>
@@ -52,6 +53,7 @@ export default function SiteHeader() {
             <Link href="/services/area-rug-cleaning">Area Rug Cleaning</Link>
             <Link href="/why-choose-us">Why Choose Us</Link>
             <Link href="/our-process">Our Process</Link>
+            <Link href="/service-areas">Service Areas</Link>
             <Link href="/#contact">Request a Quote ↗</Link>
           </nav>
         </details>
