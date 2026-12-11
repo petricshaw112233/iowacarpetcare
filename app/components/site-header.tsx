@@ -8,7 +8,7 @@ export default function SiteHeader() {
       <div className="topBar">
         <span>IOWA CARPET CARE</span>
         <span>RESIDENTIAL <i>•</i> COMMERCIAL <i>•</i> CARPET <i>•</i> UPHOLSTERY <i>•</i> AREA RUGS</span>
-        <span>Cleaning care for the spaces you use every day</span>
+        <a href="tel:+12282279301" className="topPhone">Call Us: +1 (228) 227-9301</a>
       </div>
       <header className="siteHeader">
         <Link className="brand" href="/" aria-label="Iowa Carpet Care home">
@@ -30,7 +30,7 @@ export default function SiteHeader() {
           <Link href="/#why-us">Why Choose Us</Link>
           <Link href="/#process">Our Process</Link>
         </nav>
-        <Link className="headerCta" href="/#contact">Request a Quote <span>↗</span></Link>
+        <a className="headerPhone" href="tel:+12282279301">+1 (228) 227-9301</a><Link className="headerCta" href="/#contact">Request a Quote <span>↗</span></Link>
         <details className="mobileMenu">
           <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
           <nav aria-label="Mobile navigation">
