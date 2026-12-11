@@ -1,7 +1,9 @@
 "use client";
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import {slugifyCity} from "../lib/iowa-cities";
+
+
+function slugifyCity(city:string){return city.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").replace(/&/g," and ").replace(/['’]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
 
 export default function ServiceAreasDirectory({cities}:{cities:string[]}) {
  const [query,setQuery]=useState("");
