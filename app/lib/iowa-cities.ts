@@ -4,17 +4,24 @@ function slugifyCity(city:string){return city.toLowerCase().normalize("NFKD").re
 function cleanText(value:unknown){return String(value??"").replace(/<[^>]*>/g," ").replace(/&amp;/gi,"&").replace(/&nbsp;/gi," ").replace(/&#0*39;|&apos;/gi,"'").replace(/&#0*8217;|&rsquo;/gi,"’").replace(/\s+/g," ").trim();}
 
 function parseRows(data:unknown):string[]{
- const rows=Array.isArray(data)?data:(data&&typeof data==="object"?Object.values(data as Record<string,unknown>):[]);
+ const records:Record<string,unknown>[]=[];
+ const visit=(value:unknown)=>{
+  if(Array.isArray(value)){value.forEach(visit);return;}
+  if(!value||typeof value!=="object") return;
+  const record=value as Record<string,unknown>;
+  const entries=Object.entries(record);
+  if(entries.some(([key,item])=>typeof item==="string"&&/name/i.test(key)&&!/(type|class|status)/i.test(key))){records.push(record);return;}
+  Object.values(record).forEach(visit);
+ };
+ visit(data);
  const cities:string[]=[];
- for(const row of rows){
-  if(!row||typeof row!=="object") continue;
-  const record=row as Record<string,unknown>;
+ for(const record of records){
   const entries=Object.entries(record);
   const nameEntry=entries.find(([key,value])=>typeof value==="string"&&/name/i.test(key)&&!/(type|class|status)/i.test(key));
   if(!nameEntry) continue;
   const name=cleanText(nameEntry[1]);
   const type=String(entries.filter(([key])=>/(place.?type|feature.?type|class|status|incorporat)/i.test(key)).map(([,value])=>value).join(" "));
-  if(!name||/census designated|\bcdp\b/i.test(type)) continue;
+  if(!name||/census designated|\\bcdp\\b/i.test(type)) continue;
   cities.push(name);
  }
  return [...new Set(cities)].sort((a,b)=>a.localeCompare(b));
