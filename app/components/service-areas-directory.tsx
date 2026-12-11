@@ -1,6 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import {slugifyCity} from "../lib/iowa-cities";
 
 export default function ServiceAreasDirectory({cities}:{cities:string[]}) {
  const [query,setQuery]=useState("");
@@ -20,7 +21,7 @@ export default function ServiceAreasDirectory({cities}:{cities:string[]}) {
   <section className="cityDirectory">
    <div className="cityDirectoryHeading"><div><div className="eyebrow"><span/> IOWA CITY DIRECTORY</div><h2>Browse cities alphabetically</h2><p>{cities.length ? `Showing ${filtered.length} of ${cities.length} incorporated cities.` : "Browse Iowa communities."}</p></div><label className="citySearch"><span>Search city</span><input value={query} onChange={event=>setQuery(event.target.value)} placeholder="e.g. Des Moines" /></label></div>
    {cities.length===0&&<p className="cityDirectoryNote">The full city directory is temporarily unavailable. Please call us to confirm service availability anywhere in Iowa.</p>}
-   {Object.entries(grouped).map(([letter,names])=><div className="cityLetterGroup" key={letter}><h3>{letter}</h3><div className="cityNameGrid">{names.map(city=><span key={city}>{city}</span>)}</div></div>)}
+   {Object.entries(grouped).map(([letter,names])=><div className="cityLetterGroup" key={letter}><h3>{letter}</h3><div className="cityNameGrid">{names.map(city=><Link href={`/locations/${slugifyCity(city)}`} key={city}>{city}</Link>)}</div></div>)}
    {filtered.length===0&&cities.length>0&&<p className="cityDirectoryNote">No cities match “{query}”. Try another spelling.</p>}
   </section>
   <section className="serviceAreasServices"><div className="eyebrow"><span/> CLEANING SERVICES</div><h2>One state. The cleaning care you need.</h2><div className="serviceAreaServiceLinks"><Link href="/services/carpet-cleaning">Carpet Cleaning ↗</Link><Link href="/services/upholstery-cleaning">Upholstery Cleaning ↗</Link><Link href="/services/area-rug-cleaning">Area Rug Cleaning ↗</Link><Link href="/commercial-cleaning">Commercial Carpet Cleaning ↗</Link></div></section>
