@@ -21,11 +21,11 @@ export default function Home() {
 
       <section className="hero">
         <div className="heroCopy">
-          <div className="eyebrow"><span /> A FRESHER HOME STARTS HERE</div>
-          <h1>Bring back the<br /><em>feeling of fresh.</em></h1>
-          <p className="heroText">Carpets, rugs, and furniture are part of everyday life. Give them a little extra care with Iowa Carpet Care.</p>
+          <div className="eyebrow"><span /> RESIDENTIAL &amp; COMMERCIAL CLEANING</div>
+          <h1>Professional care for<br /><em>carpets &amp; fabrics.</em></h1>
+          <p className="heroText">Explore carpet, upholstery, and area rug cleaning for the spaces you live and work in. Tell us what needs attention and we’ll help you find the right service.</p>
           <div className="heroActions"><a className="primaryBtn" href="#contact">Request a Free Quote <span>→</span></a><a className="textBtn" href="#services">Explore Cleaning Services <span>↓</span></a></div>
-          <div className="heroNote"><span className="noteCheck">✓</span> Residential carpet and home-surface care</div>
+          <div className="heroNote"><span className="noteCheck">✓</span> Residential carpet, upholstery, rugs &amp; commercial carpet care</div>
         </div>
         <div className="heroVisual" aria-label="Fresh, welcoming home interior">
           <div className="visualBlob" />
@@ -36,26 +36,26 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="serviceRibbon"><span>CARPET CARE</span><i>✳</i><span>UPHOLSTERY</span><i>✳</i><span>AREA RUGS</span><i>✳</i><span>FRESHER SPACES</span></section>
+      <section className="serviceRibbon"><span>CARPET CLEANING</span><i>✳</i><span>UPHOLSTERY</span><i>✳</i><span>AREA RUGS</span><i>✳</i><span>COMMERCIAL CARPET CARE</span></section>
 
       <section className="servicesSection" id="services">
-        <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>More than clean carpets.<br /><em>More comfort at home.</em></h2></div><p>Explore the services designed around the surfaces you live with every day. Choose the care your home needs.</p></div>
+        <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>Cleaning for the surfaces<br /><em>you count on.</em></h2></div><p>Start with the surface that needs attention. Explore dedicated service information for carpets, upholstered furniture, and area rugs.</p></div>
         <div className="serviceGrid">{services.map((service, index) => (<article className="serviceCard" key={service.title}><div className="serviceImage"><img src={service.image} alt={service.alt} loading="lazy" /><span className="serviceNumber">0{index + 1}</span></div><div className="serviceInfo"><div><h3>{service.title}</h3><p>{service.text}</p><a className="serviceExploreText" href={`/services/${service.slug}`}>Explore service details ↗</a></div><a href={`/services/${service.slug}`} aria-label={`Explore ${service.title}`}>↗</a></div></article>))}</div>
       </section>
 
       <section className="whySection" id="why-us">
         <div className="whyImage"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Home cleaning professional caring for a living space" loading="lazy" /><div className="whyImageTag"><span>IOWA CARPET CARE</span><b>Care starts<br />with the details.</b></div></div>
-        <div className="whyCopy"><div className="eyebrow"><span /> THE IOWA CARPET CARE APPROACH</div><h2>Care that fits<br /><em>your home.</em></h2><p>Your home is personal. We believe choosing a cleaning service should feel simple, clear, and comfortable from the first conversation.</p><div className="benefitList"><div><b>01</b><span><strong>Personal attention</strong><small>Tell us what matters most in your home.</small></span></div><div><b>02</b><span><strong>Careful service</strong><small>Thoughtful care for carpets and furnishings.</small></span></div><div><b>03</b><span><strong>A fresher-feeling space</strong><small>Enjoy the rooms you live in every day.</small></span></div></div><a className="primaryBtn" href="#contact">Talk About Your Cleaning Needs <span>→</span></a></div>
+        <div className="whyCopy"><div className="eyebrow"><span /> THE IOWA CARPET CARE APPROACH</div><h2>Clear guidance.<br /><em>Thoughtful care.</em></h2><p>Every carpet, rug, and upholstered item has its own material and care requirements. A useful first step is understanding the surface, its condition, and the problem areas you want addressed.</p><div className="benefitList"><div><b>01</b><span><strong>Understand the surface</strong><small>Share the carpet, rug, or fabric type if known.</small></span></div><div><b>02</b><span><strong>Discuss the concern</strong><small>Point out stains, odors, and high-traffic areas.</small></span></div><div><b>03</b><span><strong>Plan the next step</strong><small>Get clear information before arranging service.</small></span></div></div><a className="primaryBtn" href="#contact">Request Service Information <span>→</span></a></div>
       </section>
 
       <section className="processSection" id="process">
-        <div className="processIntro"><div className="eyebrow"><span /> A SIMPLE WAY TO GET STARTED</div><h2>From everyday mess<br /><em>to a fresher home.</em></h2><p>Getting started should be straightforward. Here’s how to take the next step with Iowa Carpet Care.</p></div>
+        <div className="processIntro"><div className="eyebrow"><span /> A SIMPLE WAY TO GET STARTED</div><h2>A straightforward path<br /><em>to cleaner spaces.</em></h2><p>Share a few details about the area or items that need attention. The right cleaning plan starts with understanding the job.</p></div>
         <div className="processSteps"><article><span>01</span><h3>Tell us what needs care</h3><p>Share which rooms, carpets, rugs, or furniture you’d like help with.</p></article><article><span>02</span><h3>Discuss your service</h3><p>Connect with Iowa Carpet Care to talk through your cleaning needs.</p></article><article><span>03</span><h3>Enjoy your space</h3><p>Look forward to spending time in a home that feels refreshed.</p></article></div>
       </section>
 
       <section className="gallerySection"><div className="galleryHeading"><div className="eyebrow"><span /> A LITTLE HOME INSPIRATION</div><h2>Make room for<br /><em>the good stuff.</em></h2><p>Comfortable rooms. Welcoming spaces. A home that feels like yours.</p></div><div className="galleryTrack">{[...gallery,...gallery].map((src,index)=><div className={`galleryTile tile${(index%4)+1}`} key={index}><img src={src} alt={index<4 ? "Welcoming home interior inspiration" : ""} loading="lazy" aria-hidden={index>=4 ? true : undefined}/></div>)}</div></section>
 
-      <section className="contactSection" id="contact"><div><div className="eyebrow"><span /> READY FOR A FRESHER SPACE?</div><h2>Let’s talk about<br /><em>your home.</em></h2><p>Have carpets, rugs, or furniture that need attention? Reach out to Iowa Carpet Care to discuss the right service for your space.</p></div><a className="lightBtn" href="#services">Explore Services <span>↗</span></a></section>
+      <section className="contactSection" id="contact"><div><div className="eyebrow"><span /> READY FOR A FRESHER SPACE?</div><h2>Let’s talk about<br /><em>your cleaning needs.</em></h2><p>Need carpet, upholstery, or area rug cleaning? Get in touch with Iowa Carpet Care to discuss your space and the service you’re looking for.</p></div><a className="lightBtn" href="#services">Explore Services <span>↗</span></a></section>
       <SiteFooter />
     </main>
   );
