@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteHeader from "../../components/site-header";
+import SiteFooter from "../../components/site-footer";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { findService, serviceData } from "../../services-data";
@@ -41,4 +42,4 @@ return <><SiteHeader /><main className="servicePage">
   <div className="serviceGuideChecklist"><h3>What to share before booking</h3><ul><li>The type of carpet, furniture fabric, or rug fiber, if known.</li><li>The approximate size or number of rooms and items.</li><li>Where stains, odors, or heavily used areas are located.</li><li>Any care-label instructions or products previously used.</li></ul></div>
 </section>
 <section className="serviceFaqSection"><div className="eyebrow"><span/> COMMON QUESTIONS</div><h2>Questions about {sub?.title??service.title.toLowerCase()}</h2><div className="serviceFaqGrid">{faqItems.map(item=><article key={item.q}><h3>{item.q}</h3><p>{item.a}</p></article>)}</div></section>
-<section className="servicePageCta"><div><div className="eyebrow"><span/> READY TO GET STARTED?</div><h2>Let’s find the right care<br/><em>for your space.</em></h2><p>Tell us what needs cleaning and we’ll help you discuss the next step.</p></div><Link className="lightBtn" href="/#contact">Get a Free Quote <span>↗</span></Link></section></main></>}
+<section className="servicePageCta"><div><div className="eyebrow"><span/> READY TO GET STARTED?</div><h2>Let’s find the right care<br/><em>for your space.</em></h2><p>Tell us what needs cleaning and we’ll help you discuss the next step.</p></div><Link className="lightBtn" href="/#contact">Get a Free Quote <span>↗</span></Link></section></main><SiteFooter /></>}
