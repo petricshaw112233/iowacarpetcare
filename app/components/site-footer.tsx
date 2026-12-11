@@ -16,7 +16,7 @@ export default function SiteFooter() {
         <p>Thoughtful care for the carpets, rugs, and furniture that make your space feel like home.</p>
         <Link className="footerQuote" href="/#contact">Request a quote <span>↗</span></Link>
       </div>
-      <div className="footerLinks"><h3>Explore</h3><Link href="/">Home</Link><Link href="/services">All Services</Link><Link href="/#why-us">Why Choose Us</Link><Link href="/#process">Our Process</Link></div>
+      <div className="footerLinks"><h3>Explore</h3><Link href="/">Home</Link><Link href="/services">All Services</Link><Link href="/residential-services">Residential Services</Link><Link href="/commercial-cleaning">Commercial Cleaning</Link><Link href="/why-choose-us">Why Choose Us</Link><Link href="/our-process">Our Process</Link></div>
       <div className="footerLinks footerServiceLinks"><h3>Our Services</h3>{serviceData.map(s=><Link key={s.slug} href={"/services/"+s.slug}>{s.title}</Link>)}</div>
       <div className="footerContact">
         <h3>Contact Us</h3>
