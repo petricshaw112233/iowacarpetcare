@@ -36,7 +36,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="serviceRibbon"><span>CARPET CLEANING</span><i>✳</i><span>UPHOLSTERY</span><i>✳</i><span>AREA RUGS</span><i>✳</i><span>COMMERCIAL CARPET CARE</span></section>
+      <section className="serviceRibbon"><Link href="/services/carpet-cleaning">CARPET CLEANING</Link><i>✳</i><Link href="/services/upholstery-cleaning">UPHOLSTERY</Link><i>✳</i><Link href="/services/area-rug-cleaning">AREA RUGS</Link><i>✳</i><Link href="/commercial-cleaning">COMMERCIAL CARPET CARE</Link></section>
 
       <section className="servicesSection" id="services">
         <div className="sectionHeading"><div><div className="eyebrow"><span /> CLEANING FOR THE SPACES THAT MATTER</div><h2>Cleaning for the surfaces<br /><em>you count on.</em></h2></div><p>Start with the surface that needs attention. Explore dedicated service information for carpets, upholstered furniture, and area rugs.</p></div>
