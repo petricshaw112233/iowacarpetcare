@@ -1,4 +1,4 @@
-export const fallbackIowaCities = ["Des Moines","Cedar Rapids","Davenport","Sioux City","Iowa City","Ankeny","West Des Moines","Ames","Waterloo","Council Bluffs","Dubuque","Urbandale","Marion","Bettendorf","Mason City","Marshalltown","Clinton","Burlington","Fort Dodge","Johnston"];
+export const fallbackIowaCities = ["Des Moines","Cedar Rapids","Davenport","Sioux City","Iowa City","Ankeny","West Des Moines","Ames","Waterloo","Council Bluffs","Dubuque","Urbandale","Marion","Bettendorf","Cedar Falls","Waukee","Mason City","Marshalltown","Johnston","Coralville"];
 
 export async function getIowaCities(): Promise<string[]> {
   return fallbackIowaCities;
