@@ -32,7 +32,7 @@ export default async function CityLocationPage({params}:Props){
  const {city:slug}=await params;
  const city=await findCity(slug);
  if(!city) notFound();
- const allServices=serviceData.flatMap(category=>[{title:category.title,href:`/services/${category.slug}`,description:category.description},...category.subServices.map(service=>({title:service.title,href:`/services/${category.slug}/${service.slug}`,description:service.description}))]);
+ const allServices=serviceData.flatMap(category=>[{title:category.title,href:`/locations/${slug}/${category.slug}`,description:category.description},...category.subServices.map(service=>({title:service.title,href:`/locations/${slug}/${service.slug}`,description:service.description}))]);
  const faqs=[
   {q:`Do you offer carpet cleaning in ${city}, Iowa?`,a:`Iowa Carpet Care serves customers throughout Iowa, including ${city}. Contact us with your address and the service you need so we can discuss scheduling.`},
   {q:`What cleaning services can I request in ${city}?`,a:`You can ask about carpet cleaning, upholstery and sofa cleaning, mattress cleaning, area rug cleaning, pet stain and odor treatment, and commercial carpet cleaning.`},
@@ -44,6 +44,6 @@ export default async function CityLocationPage({params}:Props){
   <section className="cityLocationServices"><div className="cityLocationSectionHead"><div className="eyebrow"><span/> ALL AVAILABLE SERVICES</div><h2>Our cleaning services in {city}</h2><p>Choose a service to learn more, or contact us to discuss several cleaning needs in one visit.</p></div><div className="cityServiceGrid">{allServices.map(service=><Link className="cityServiceCard" href={service.href} key={service.href}><strong>{service.title}</strong><span>{service.description}</span><b>Explore service ↗</b></Link>)}</div></section>
   <section className="cityLocationProcess"><div><div className="eyebrow"><span/> SIMPLE BOOKING</div><h2>Arrange cleaning in {city}.</h2><p>Tell us your location, the surfaces or furniture you want cleaned, and any particular stains or concerns. We’ll discuss the service details and scheduling with you.</p><Link className="primaryBtn" href="/#contact">Get in touch <span>↗</span></Link></div><div className="cityLocationContact"><a href="tel:+12282279301"><span>Call</span><strong>+1 (228) 227-9301</strong></a><a href="mailto:info@iowacarpetcare.com"><span>Email</span><strong>info@iowacarpetcare.com</strong></a></div></section>
   <section className="cityLocationFaq"><div className="eyebrow"><span/> COMMON QUESTIONS</div><h2>Cleaning in {city}: FAQs</h2>{faqs.map(item=><details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
-  <section className="nearbyLocations"><div className="eyebrow"><span/> MORE IOWA COMMUNITIES</div><h2>Explore other Iowa service areas</h2><Link href="/service-areas">View all Iowa cities ↗</Link></section>
+  <section className="nearbyLocations"><div className="eyebrow"><span/> MORE IOWA COMMUNITIES</div><h2>Explore other Iowa service areas</h2><Link href="/service-areas">View all 20 major Iowa cities ↗</Link></section>
  </main><SiteFooter/></>;
 }
