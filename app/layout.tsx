@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./competitor-refresh.css";
+import "./professional-refresh.css";
 
 export const metadata: Metadata = {
   title: "Iowa Carpet Care | Professional Carpet, Upholstery & Rug Cleaning",
