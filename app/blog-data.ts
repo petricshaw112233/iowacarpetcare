@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 export type BlogSection={heading:string;paragraphs:string[]};
-export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];sections:BlogSection[]};
+export type ExternalResource={label:string;url:string;reason:string};
+export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks:ExternalResource[];sections:BlogSection[]};
 export const blogArticles:BlogArticle[]=[
   {
     "slug": "how-often-should-you-clean-carpet",
@@ -22,11 +23,35 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Vacuum regularly with equipment suitable for the carpet, use entry mats, and blot fresh spills rather than rubbing them. Follow the manufacturer's care instructions and avoid over-wetting the pile. Routine maintenance helps reduce dry soil, while periodic professional cleaning may address buildup that vacuuming cannot remove.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "When discussing a service, share the carpet type if known, the rooms affected, pets in the home, and any previous spot treatments. Explore [carpet cleaning](/services/carpet-cleaning) to understand the available service options.",
-          null
+          "Vacuum regularly with equipment suitable for the carpet, use entry mats, and blot fresh spills rather than rubbing them. Follow the manufacturer's care instructions and avoid over-wetting the pile. Routine maintenance helps reduce dry soil, while periodic professional cleaning may address buildup that vacuuming cannot remove.",
+          "When discussing a service, share the carpet type if known, the rooms affected, pets in the home, and any previous spot treatments. Explore [carpet cleaning](/services/carpet-cleaning) to understand the available service options."
         ]
+      }
+    ],
+    "primaryKeyword": "how often should you clean carpet",
+    "secondaryKeywords": [
+      "professional carpet cleaning frequency",
+      "how often to deep clean carpet"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
     ]
   },
@@ -50,11 +75,35 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Use slow, overlapping vacuum passes in busy areas and keep entry mats clean. Avoid repeatedly soaking a stubborn spot or combining household cleaners. Record what caused the mark and which products have already been used.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "For widespread dullness or persistent spots, discuss the material and cleaning history with a professional. The [carpet cleaning service](/services/carpet-cleaning) page explains the service category; an assessment can help distinguish soil from wear.",
-          null
+          "Use slow, overlapping vacuum passes in busy areas and keep entry mats clean. Avoid repeatedly soaking a stubborn spot or combining household cleaners. Record what caused the mark and which products have already been used.",
+          "For widespread dullness or persistent spots, discuss the material and cleaning history with a professional. The [carpet cleaning service](/services/carpet-cleaning) page explains the service category; an assessment can help distinguish soil from wear."
         ]
+      }
+    ],
+    "primaryKeyword": "why carpet still looks dirty after vacuuming",
+    "secondaryKeywords": [
+      "carpet looks dirty after cleaning",
+      "carpet traffic lane soil"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
     ]
   },
@@ -78,11 +127,35 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Rubbing can distort fibers and enlarge the affected area. Too much water can carry a spill deeper into the pile or backing. Avoid mixing chemicals, applying heat without manufacturer guidance, or using a product simply because it is labelled universal.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "If a mark contains dye or oil, has an unknown source, or has already been treated several times, ask for advice before trying another product. See [carpet spot and stain treatment](/services/carpet-cleaning/carpet-spot-and-stain-treatment) or [carpet cleaning](/services/carpet-cleaning).",
-          null
+          "Rubbing can distort fibers and enlarge the affected area. Too much water can carry a spill deeper into the pile or backing. Avoid mixing chemicals, applying heat without manufacturer guidance, or using a product simply because it is labelled universal.",
+          "If a mark contains dye or oil, has an unknown source, or has already been treated several times, ask for advice before trying another product. See [carpet spot and stain treatment](/services/carpet-cleaning/carpet-spot-and-stain-treatment) or [carpet cleaning](/services/carpet-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "how to remove carpet stains",
+    "secondaryKeywords": [
+      "how to blot carpet stains",
+      "carpet spot cleaning tips"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
     ]
   },
@@ -106,11 +179,35 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Blot fresh moisture rather than rubbing. Avoid saturating the carpet, mixing cleaners, or using fragrance to cover an odor. If a cleaner has already been applied, record its name and when it was used. No treatment can guarantee complete removal in every case.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Describe whether the accident is recent or recurring, how large the area is, and whether odor remains after drying. Review [pet stain and odor treatment](/services/carpet-cleaning/pet-stain-and-odor-treatment) and the main [carpet cleaning service](/services/carpet-cleaning).",
-          null
+          "Blot fresh moisture rather than rubbing. Avoid saturating the carpet, mixing cleaners, or using fragrance to cover an odor. If a cleaner has already been applied, record its name and when it was used. No treatment can guarantee complete removal in every case.",
+          "Describe whether the accident is recent or recurring, how large the area is, and whether odor remains after drying. Review [pet stain and odor treatment](/services/carpet-cleaning/pet-stain-and-odor-treatment) and the main [carpet cleaning service](/services/carpet-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "pet urine carpet cleaning",
+    "secondaryKeywords": [
+      "how to remove pet urine smell from carpet",
+      "pet stain and odor treatment"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
     ]
   },
@@ -134,11 +231,35 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Regular vacuuming and suitable entrance mats help limit dry soil. Prompt attention to spills can reduce the chance of marks becoming harder to address. Periodic professional cleaning may be appropriate, but the method and timing should suit the carpet material and workplace requirements.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Identify furniture constraints, access procedures, preferred service windows, and drying expectations. Explore [commercial carpet cleaning](/services/carpet-cleaning/commercial-carpet-cleaning) and the wider [carpet cleaning service](/services/carpet-cleaning).",
-          null
+          "Regular vacuuming and suitable entrance mats help limit dry soil. Prompt attention to spills can reduce the chance of marks becoming harder to address. Periodic professional cleaning may be appropriate, but the method and timing should suit the carpet material and workplace requirements.",
+          "Identify furniture constraints, access procedures, preferred service windows, and drying expectations. Explore [commercial carpet cleaning](/services/carpet-cleaning/commercial-carpet-cleaning) and the wider [carpet cleaning service](/services/carpet-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "commercial carpet cleaning",
+    "secondaryKeywords": [
+      "office carpet cleaning",
+      "commercial carpet maintenance"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
     ]
   },
@@ -162,11 +283,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Vacuum loose dust and crumbs with a suitable upholstery attachment. Pay attention to seams and creases. Rotate cushions only if the manufacturer allows it. For fresh spills, follow the fabric instructions and blot gently rather than rubbing.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Visible soil, persistent odors, or stains that do not respond to approved routine care may warrant assessment. Learn about [upholstery cleaning](/services/upholstery-cleaning) and [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning).",
-          null
+          "Vacuum loose dust and crumbs with a suitable upholstery attachment. Pay attention to seams and creases. Rotate cushions only if the manufacturer allows it. For fresh spills, follow the fabric instructions and blot gently rather than rubbing.",
+          "Visible soil, persistent odors, or stains that do not respond to approved routine care may warrant assessment. Learn about [upholstery cleaning](/services/upholstery-cleaning) and [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "upholstery cleaning",
+    "secondaryKeywords": [
+      "how to clean fabric sofa",
+      "sofa cleaning tips"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "HON: Product Care Guide",
+        "url": "https://www.hon.com/resources/product-care-guide",
+        "reason": "Manufacturer textile-care reference; the specific furniture label takes priority."
+      },
+      {
+        "label": "New Classic Furniture: Upholstery and Leather Care",
+        "url": "https://www.newclassicfurniture.com/",
+        "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
     ]
   },
@@ -190,11 +330,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "A fabric may react differently across seams, cushion panels, or areas exposed to sunlight. Color transfer, rings, shrinkage, and texture changes can occur if an unsuitable method is used. If the label is missing or unclear, do not guess.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Share the care code before arranging service and explain which areas need attention. Explore [upholstery cleaning](/services/upholstery-cleaning), [chair cleaning](/services/upholstery-cleaning/armchair-and-chair-cleaning), or [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning).",
-          null
+          "A fabric may react differently across seams, cushion panels, or areas exposed to sunlight. Color transfer, rings, shrinkage, and texture changes can occur if an unsuitable method is used. If the label is missing or unclear, do not guess.",
+          "Share the care code before arranging service and explain which areas need attention. Explore [upholstery cleaning](/services/upholstery-cleaning), [chair cleaning](/services/upholstery-cleaning/armchair-and-chair-cleaning), or [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "upholstery cleaning codes",
+    "secondaryKeywords": [
+      "what do W S WS X mean on couch",
+      "sofa fabric cleaning code"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "externalLinks": [
+      {
+        "label": "HON: Product Care Guide",
+        "url": "https://www.hon.com/resources/product-care-guide",
+        "reason": "Manufacturer textile-care reference; the specific furniture label takes priority."
+      },
+      {
+        "label": "New Classic Furniture: Upholstery and Leather Care",
+        "url": "https://www.newclassicfurniture.com/",
+        "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
     ]
   },
@@ -218,11 +377,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Vacuum cushion surfaces and creases with an appropriate attachment. Rotate cushions only if the manufacturer permits it. Avoid harsh brushes, bleach, and untested mixtures. A product that appears to remove a mark may still affect color or leave residue.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Persistent stains, odors, delicate fabrics, or unknown care codes are good reasons to ask before deeper cleaning. Explore [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning) and [upholstery cleaning](/services/upholstery-cleaning).",
-          null
+          "Vacuum cushion surfaces and creases with an appropriate attachment. Rotate cushions only if the manufacturer permits it. Avoid harsh brushes, bleach, and untested mixtures. A product that appears to remove a mark may still affect color or leave residue.",
+          "Persistent stains, odors, delicate fabrics, or unknown care codes are good reasons to ask before deeper cleaning. Explore [sofa cleaning](/services/upholstery-cleaning/sofa-cleaning) and [upholstery cleaning](/services/upholstery-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "sofa cleaning",
+    "secondaryKeywords": [
+      "how to clean sofa cushions",
+      "upholstery cleaning service"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "HON: Product Care Guide",
+        "url": "https://www.hon.com/resources/product-care-guide",
+        "reason": "Manufacturer textile-care reference; the specific furniture label takes priority."
+      },
+      {
+        "label": "New Classic Furniture: Upholstery and Leather Care",
+        "url": "https://www.newclassicfurniture.com/",
+        "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
     ]
   },
@@ -246,11 +424,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Synthetic rugs may use polypropylene, polyester, or nylon. Their requirements still vary by pile, backing, dye, and manufacturer instructions. Blended rugs combine characteristics of multiple fibers, making the care label especially useful.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Share the rug's approximate size, fiber if known, backing, fringe condition, and the issue you want addressed. Explore [area rug cleaning](/services/area-rug-cleaning), [wool rug cleaning](/services/area-rug-cleaning/wool-rug-cleaning), and [synthetic rug cleaning](/services/area-rug-cleaning/synthetic-rug-cleaning).",
-          null
+          "Synthetic rugs may use polypropylene, polyester, or nylon. Their requirements still vary by pile, backing, dye, and manufacturer instructions. Blended rugs combine characteristics of multiple fibers, making the care label especially useful.",
+          "Share the rug's approximate size, fiber if known, backing, fringe condition, and the issue you want addressed. Explore [area rug cleaning](/services/area-rug-cleaning), [wool rug cleaning](/services/area-rug-cleaning/wool-rug-cleaning), and [synthetic rug cleaning](/services/area-rug-cleaning/synthetic-rug-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "area rug cleaning",
+    "secondaryKeywords": [
+      "wool vs synthetic rug cleaning",
+      "area rug fiber types"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Residential and commercial carpet and rug maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
     ]
   },
@@ -274,11 +471,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Over-wetting can affect backing and contribute to prolonged drying. Scrubbing can distort fibers, while unsuitable chemicals can affect color or leave residues. Avoid mixing products or using strong household cleaners without confirming suitability.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Share fiber details, dimensions, fringe condition, stains, odors, and previous treatments. Explore [wool rug cleaning](/services/area-rug-cleaning/wool-rug-cleaning) and [area rug cleaning](/services/area-rug-cleaning).",
-          null
+          "Over-wetting can affect backing and contribute to prolonged drying. Scrubbing can distort fibers, while unsuitable chemicals can affect color or leave residues. Avoid mixing products or using strong household cleaners without confirming suitability.",
+          "Share fiber details, dimensions, fringe condition, stains, odors, and previous treatments. Explore [wool rug cleaning](/services/area-rug-cleaning/wool-rug-cleaning) and [area rug cleaning](/services/area-rug-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "wool rug cleaning",
+    "secondaryKeywords": [
+      "professional wool rug cleaning",
+      "how to clean a wool rug"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Residential and commercial carpet and rug maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
     ]
   },
@@ -302,11 +518,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Vacuum gently using a setting suitable for the pile and construction. Avoid aggressive beater-bar use on delicate rugs or fringe. Rotate the rug when appropriate to distribute sunlight and foot traffic. Blot fresh spills rather than scrubbing or soaking.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "Persistent soil, odors, stains, or signs of dye instability deserve careful review. Learn about [Oriental and Persian rug cleaning](/services/area-rug-cleaning/oriental-and-persian-rug-cleaning) and [area rug cleaning](/services/area-rug-cleaning).",
-          null
+          "Vacuum gently using a setting suitable for the pile and construction. Avoid aggressive beater-bar use on delicate rugs or fringe. Rotate the rug when appropriate to distribute sunlight and foot traffic. Blot fresh spills rather than scrubbing or soaking.",
+          "Persistent soil, odors, stains, or signs of dye instability deserve careful review. Learn about [Oriental and Persian rug cleaning](/services/area-rug-cleaning/oriental-and-persian-rug-cleaning) and [area rug cleaning](/services/area-rug-cleaning)."
         ]
+      }
+    ],
+    "primaryKeyword": "oriental rug cleaning",
+    "secondaryKeywords": [
+      "Persian rug cleaning",
+      "how to care for Persian rug"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Residential and commercial carpet and rug maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
     ]
   },
@@ -330,11 +565,30 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "Choose a pad slightly smaller than the rug so it does not show around the edges, while still providing appropriate support. Follow sizing and placement instructions. Periodically lift the rug to check for trapped grit, moisture, or signs of transfer.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "A pad is one part of rug maintenance, not a substitute for cleaning or inspection. If your rug has stains, odors, or material concerns, review [area rug cleaning](/services/area-rug-cleaning) and share its fiber and backing.",
-          null
+          "Choose a pad slightly smaller than the rug so it does not show around the edges, while still providing appropriate support. Follow sizing and placement instructions. Periodically lift the rug to check for trapped grit, moisture, or signs of transfer.",
+          "A pad is one part of rug maintenance, not a substitute for cleaning or inspection. If your rug has stains, odors, or material concerns, review [area rug cleaning](/services/area-rug-cleaning) and share its fiber and backing."
         ]
+      }
+    ],
+    "primaryKeyword": "area rug care",
+    "secondaryKeywords": [
+      "do you need a rug pad",
+      "rug pad maintenance"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Residential and commercial carpet and rug maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
     ]
   },
@@ -358,11 +612,325 @@ export const blogArticles:BlogArticle[]=[
         ]
       },
       {
-        "heading": "A product suitable for one carpet fiber may be unsuitable for a rug dye or backing. Fringe and natural fibers may need special care, while installed carpet requires attention to underlay and drying conditions. Follow manufacturer instructions and avoid untested products.",
+        "heading": "Care tips and next steps",
         "paragraphs": [
-          "For fitted flooring, explore [carpet cleaning](/services/carpet-cleaning). For removable rugs, review [area rug cleaning](/services/area-rug-cleaning). Sharing photographs and material details can help identify the right service.",
-          null
+          "A product suitable for one carpet fiber may be unsuitable for a rug dye or backing. Fringe and natural fibers may need special care, while installed carpet requires attention to underlay and drying conditions. Follow manufacturer instructions and avoid untested products.",
+          "For fitted flooring, explore [carpet cleaning](/services/carpet-cleaning). For removable rugs, review [area rug cleaning](/services/area-rug-cleaning). Sharing photographs and material details can help identify the right service."
         ]
+      }
+    ],
+    "primaryKeyword": "carpet cleaning vs rug cleaning",
+    "secondaryKeywords": [
+      "area rug cleaning service",
+      "professional carpet cleaning"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
+      }
+    ]
+  },
+  {
+    "slug": "professional-carpet-cleaning-vs-rental-machine",
+    "title": "Professional Carpet Cleaning vs. Rental Machines: Which Is Right for Your Home?",
+    "category": "Carpet Cleaning",
+    "excerpt": "Compare DIY rental machines and professional carpet cleaning by equipment, time, moisture, stain type, and realistic results.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "primaryKeyword": "professional carpet cleaning vs rental machine",
+    "secondaryKeywords": [
+      "rent a carpet cleaner vs professional",
+      "professional carpet cleaning benefits",
+      "carpet cleaner rental results"
+    ],
+    "sections": [
+      {
+        "heading": "What a rental carpet cleaner can and cannot do",
+        "paragraphs": [
+          "Rental carpet cleaners can be useful for some routine maintenance tasks, but the result depends on the machine, the cleaning solution, the carpet fiber, and the operator. Smaller tanks, limited suction, incorrect dilution, or too much water can leave carpet damp or detergent residue behind. A rental machine is not automatically unsuitable, but it is not a universal answer for every stain or carpet construction.",
+          "Before renting, check your carpet manufacturer's instructions and the rental machine's operating guide. Ask whether the equipment is suitable for your carpet type, how much solution to use, and how to manage extraction and drying."
+        ]
+      },
+      {
+        "heading": "When professional cleaning may be the better choice",
+        "paragraphs": [
+          "Professional service may be worth considering when large areas need attention, stains keep returning, pet-related odor persists, or the carpet has delicate fibers or a complicated cleaning history. A professional can assess the material and condition before selecting an approach, although no provider can promise every stain or odor will be completely removed.",
+          "Compare the scope, included rooms, furniture handling, stain-treatment limitations, drying guidance, and any additional charges—not just the advertised price. Ask what method is proposed and why it is suitable for your carpet."
+        ]
+      },
+      {
+        "heading": "Questions to ask before choosing",
+        "paragraphs": [
+          "Ask how the provider identifies carpet fiber, what pre-inspection is included, how they handle spots and pet accidents, and what preparation is required. Share photos and disclose any DIY products already used. Clear expectations are more useful than a guarantee that every mark will disappear.",
+          "If you decide professional service is the better fit, review [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) and request a quote based on your rooms and concerns. For manufacturer-approved maintenance advice, consult the [Carpet and Rug Institute's cleaning guidance](https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/)."
+        ]
+      }
+    ],
+    "tags": [
+      "Carpet Cleaning",
+      "MOFU guide"
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-choose-carpet-cleaning-company",
+    "title": "How to Choose a Carpet Cleaning Company: 9 Questions to Ask Before Booking",
+    "category": "Carpet Cleaning",
+    "excerpt": "A homeowner's checklist for comparing carpet cleaning companies, service scope, methods, insurance, reviews, and written estimates.",
+    "readTime": "8 min read",
+    "service": "carpet-cleaning",
+    "funnel": "BOFU",
+    "intent": "Transactional / service selection",
+    "primaryKeyword": "best carpet cleaning company",
+    "secondaryKeywords": [
+      "professional carpet cleaners",
+      "carpet cleaning company near me",
+      "questions to ask carpet cleaners"
+    ],
+    "sections": [
+      {
+        "heading": "Confirm the service fits your carpet and your problem",
+        "paragraphs": [
+          "Start by explaining whether you need whole-room cleaning, traffic-lane attention, spot treatment, or help with pet-related odor. Ask how the company assesses carpet fiber and condition before recommending a method. A provider should be willing to explain what is included and what may not be removable.",
+          "Ask whether the service is intended for residential or commercial carpet, whether furniture moving is included, and whether any specialty treatment is priced separately. A clear scope helps prevent surprises."
+        ]
+      },
+      {
+        "heading": "Check credentials, experience, and service expectations",
+        "paragraphs": [
+          "Ask about relevant training, insurance, technician experience, and the process used to inspect the carpet. Industry standards such as the [IICRC S100 textile floor-covering cleaning standard](https://iicrc.org/s100/) provide a useful reference for understanding professional cleaning practices; do not assume a company holds a certification unless it can verify it.",
+          "Read recent reviews for specific details about punctuality, communication, workmanship, and how the company handled concerns. Look for consistent patterns rather than relying on a single rating or an unsupported claim on a website."
+        ]
+      },
+      {
+        "heading": "Compare quotes on more than price",
+        "paragraphs": [
+          "A useful quote should clarify the areas covered, approximate room or square-foot scope, pre-treatment, spot work, furniture handling, access requirements, and any additional fees. Ask how long the carpet may take to dry under your home's conditions and what you should do after service.",
+          "Before booking, share your location, carpet type if known, number of rooms, stains, pets, and preferred timing. Review [carpet cleaning services](/services/carpet-cleaning) and use the quote request to discuss your specific requirements."
+        ]
+      }
+    ],
+    "tags": [
+      "Carpet Cleaning",
+      "BOFU guide"
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
+      }
+    ]
+  },
+  {
+    "slug": "commercial-carpet-cleaning-quote-checklist",
+    "title": "Commercial Carpet Cleaning Quotes: What Should an Office Manager Compare?",
+    "category": "Commercial Cleaning",
+    "excerpt": "A practical buyer's checklist for comparing commercial carpet cleaning proposals, access plans, schedules, and ongoing maintenance.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "funnel": "BOFU",
+    "intent": "Transactional / quote evaluation",
+    "primaryKeyword": "commercial carpet cleaning services",
+    "secondaryKeywords": [
+      "office carpet cleaning quote",
+      "commercial carpet cleaning company",
+      "business carpet maintenance"
+    ],
+    "sections": [
+      {
+        "heading": "Define the building and cleaning scope",
+        "paragraphs": [
+          "A useful commercial quote starts with the building's actual requirements: approximate carpeted area, floor count, entrances, corridors, meeting rooms, reception areas, and any high-traffic zones. Note furniture density, security procedures, loading access, and whether the work must happen outside business hours.",
+          "Ask the provider to distinguish routine maintenance from restorative or spot-focused work. This makes proposals easier to compare and prevents a low headline price from hiding an incomplete scope."
+        ]
+      },
+      {
+        "heading": "Compare schedule, method, and disruption",
+        "paragraphs": [
+          "Discuss how the work will be phased, what access is needed, how furniture will be handled, and how the provider plans to manage drying and room reopening. A cleaning method should be selected for the carpet and site conditions, not just because it is the provider's default.",
+          "The [Carpet and Rug Institute's commercial cleaning guidance](https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/) offers a useful starting point for planning routine commercial carpet care. Ask bidders to explain their approach in plain language."
+        ]
+      },
+      {
+        "heading": "Evaluate the proposal and request a site-specific quote",
+        "paragraphs": [
+          "Compare the written scope, included pre-treatment, spot work, furniture handling, staffing, service windows, insurance, and follow-up process. Ask which areas are excluded and how additional work is approved. For ongoing contracts, clarify inspection frequency and reporting.",
+          "Review [commercial carpet cleaning](/services/carpet-cleaning/commercial-carpet-cleaning) and the main [carpet cleaning service](/services/carpet-cleaning). Share the building type, carpeted areas, and scheduling needs to request a relevant estimate."
+        ]
+      }
+    ],
+    "tags": [
+      "Commercial Cleaning",
+      "BOFU guide"
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Industry guidance on routine carpet care and spot treatment."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care guidance; always check the warranty and care instructions for your own carpet."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covering carpet and rug maintenance and cleaning."
+      }
+    ]
+  },
+  {
+    "slug": "when-to-hire-professional-upholstery-cleaning",
+    "title": "When Should You Hire a Professional Upholstery Cleaning Service?",
+    "category": "Upholstery Cleaning",
+    "excerpt": "Learn when routine sofa care is no longer enough, what fabric details to prepare, and how to evaluate a professional upholstery cleaning service.",
+    "readTime": "7 min read",
+    "service": "upholstery-cleaning",
+    "funnel": "BOFU",
+    "intent": "Transactional / service selection",
+    "primaryKeyword": "professional upholstery cleaning service",
+    "secondaryKeywords": [
+      "upholstery cleaning near me",
+      "sofa cleaning service",
+      "professional couch cleaning"
+    ],
+    "sections": [
+      {
+        "heading": "Signs your upholstery needs more than routine care",
+        "paragraphs": [
+          "Visible soil on arms and headrests, persistent odors, widespread dullness, and spots that return after home treatment may indicate that routine vacuuming is no longer enough. These signs do not guarantee that every mark can be removed; fabric age, dye, construction, and previous cleaning all affect the likely result.",
+          "If the fabric is delicate, vintage, has a special finish, or carries an unclear care label, avoid experimenting with household chemicals. A professional assessment can help determine whether cleaning is appropriate and what limitations should be expected."
+        ]
+      },
+      {
+        "heading": "Prepare the information a cleaner needs",
+        "paragraphs": [
+          "Find the manufacturer's care label and note any W, S, WS, or X code. Photograph the whole item and close-ups of affected areas. Explain whether cushions are removable, what caused the stain, when it happened, and which products have already been used.",
+          "The manufacturer's instructions take priority over general online advice. For example, [HON's textile care guide](https://www.hon.com/resources/product-care-guide) explains common upholstery cleaning codes for its products; use the guide supplied with your own furniture whenever available."
+        ]
+      },
+      {
+        "heading": "Compare service scope before booking",
+        "paragraphs": [
+          "Ask whether the estimate covers the full sofa or only selected panels, whether cushions are included, how delicate fabrics are handled, and what drying guidance will be provided. Confirm whether the provider can assess the material before treatment and explain any areas they may decline to clean.",
+          "Explore [Iowa Carpet Care's upholstery cleaning service](/services/upholstery-cleaning) and [sofa cleaning options](/services/upholstery-cleaning/sofa-cleaning). Share the item type, fabric code, and concerns when requesting a quote."
+        ]
+      }
+    ],
+    "tags": [
+      "Upholstery Cleaning",
+      "BOFU guide"
+    ],
+    "externalLinks": [
+      {
+        "label": "HON: Product Care Guide",
+        "url": "https://www.hon.com/resources/product-care-guide",
+        "reason": "Manufacturer textile-care reference; the specific furniture label takes priority."
+      },
+      {
+        "label": "New Classic Furniture: Upholstery and Leather Care",
+        "url": "https://www.newclassicfurniture.com/",
+        "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
+      }
+    ]
+  },
+  {
+    "slug": "professional-area-rug-cleaning-what-to-ask",
+    "title": "Professional Area Rug Cleaning: What to Ask Before You Book",
+    "category": "Area Rug Cleaning",
+    "excerpt": "Compare rug cleaning providers by fiber knowledge, dye testing, construction, fringe care, handling, and service expectations.",
+    "readTime": "7 min read",
+    "service": "area-rug-cleaning",
+    "funnel": "BOFU",
+    "intent": "Transactional / service selection",
+    "primaryKeyword": "professional area rug cleaning",
+    "secondaryKeywords": [
+      "area rug cleaning service",
+      "rug cleaning company",
+      "wool rug cleaning service"
+    ],
+    "sections": [
+      {
+        "heading": "Start with the rug's material and construction",
+        "paragraphs": [
+          "Before requesting a quote, note the rug's length and width, fiber if known, backing, pile, fringe, age, and any repairs. A hand-knotted wool rug, a tufted rug, and a synthetic machine-made rug should not automatically receive the same treatment.",
+          "Photograph the front, back, edges, fringe, and any stains. Mention color transfer, previous water exposure, pet accidents, or earlier cleaning attempts. These details help a provider decide whether a closer inspection is needed."
+        ]
+      },
+      {
+        "heading": "Ask how the provider assesses risk",
+        "paragraphs": [
+          "Ask how fiber, dye stability, backing, and condition are evaluated before a cleaning method is chosen. Find out whether the rug needs specialist handling, what the process includes, and which outcomes cannot be guaranteed. Valuable, antique, silk, or unstable-dye rugs may require specialist assessment.",
+          "The [IICRC S100 standard](https://iicrc.org/s100/) includes professional guidance on carpet and area-rug cleaning. A provider should be able to explain their process without promising that every stain, odor, or color issue can be reversed."
+        ]
+      },
+      {
+        "heading": "Compare the written estimate and handling arrangements",
+        "paragraphs": [
+          "Confirm whether pickup and delivery are available before assuming they are included, and ask who is responsible for transport, inspection, and any additional work. Clarify expected turnaround, storage, fringe treatment, and how the rug will be returned.",
+          "Review [area rug cleaning](/services/area-rug-cleaning) and the relevant [wool rug cleaning information](/services/area-rug-cleaning/wool-rug-cleaning). Request an estimate using the rug's dimensions, material, and condition."
+        ]
+      }
+    ],
+    "tags": [
+      "Area Rug Cleaning",
+      "BOFU guide"
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Residential and commercial carpet and rug maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Textile Floor Covering Cleaning",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
     ]
   }
