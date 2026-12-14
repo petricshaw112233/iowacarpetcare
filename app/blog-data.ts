@@ -40,8 +40,8 @@ export const blogArticles:BlogArticle[]=[
       },
       {
         "heading": "Compare cleaning options and choose a provider",
-        "paragraphs": 
-          "Compare [professional carpet cleaning vs. rental machines before deciding whether DIY equipment suits the carpet. Businesses can start with office carpet maintenance and the commercial carpet cleaning quote checklist.",
+        "paragraphs": [
+          "Compare professional carpet cleaning vs. rental machines before deciding whether DIY equipment suits the carpet. Businesses can start with office carpet maintenance and the commercial carpet cleaning quote checklist.",
           "Before booking, use our checklist for choosing a carpet cleaning company. Installed carpet and removable rugs differ, so also read carpet vs. area rug cleaning."
         ]
       }
@@ -101,9 +101,9 @@ export const blogArticles:BlogArticle[]=[
       },
       {
         "heading": "When professional upholstery cleaning may help",
-        "paragraphs": 
+        "paragraphs": [
           "Persistent soil on armrests and headrests, widespread dullness, recurring spots, or odors may justify an assessment. Delicate, vintage, or poorly labelled furniture should not be treated with an unverified universal cleaner.",
-          "Read [when to hire a professional upholstery cleaning service, then review the upholstery cleaning service and sofa cleaning options."
+          "Read when to hire a professional upholstery cleaning service, then review the upholstery cleaning service and sofa cleaning options."
         ]
       }
     ],
@@ -162,16 +162,16 @@ export const blogArticles:BlogArticle[]=[
       },
       {
         "heading": "Avoid one-size-fits-all DIY cleaning",
-        "paragraphs": 
-          "Wool can be sensitive to unsuitable chemistry, excess moisture, agitation, and drying conditions. Read [common wool rug cleaning mistakes before using a household product or machine.",
+        "paragraphs": [
+          "Wool can be sensitive to unsuitable chemistry, excess moisture, agitation, and drying conditions. Read common wool rug cleaning mistakes before using a household product or machine.",
           "Installed carpet and removable rugs require different assessments. See carpet vs. area rug cleaning."
         ]
       },
       {
         "heading": "Choose a rug cleaning provider carefully",
-        "paragraphs": 
+        "paragraphs": [
           "Ask how the provider checks fiber, dye stability, backing, fringe, and condition. Confirm handling, pickup or delivery availability, turnaround, insurance, and which outcomes cannot be guaranteed.",
-          "Use [professional area rug cleaning: questions to ask before booking, then review the area rug cleaning service."
+          "Use professional area rug cleaning: questions to ask before booking, then review the area rug cleaning service."
         ]
       }
     ],
