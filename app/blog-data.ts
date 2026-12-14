@@ -1236,7 +1236,327 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Close-up of a rolled Persian rug showing its pattern, pile and tassel construction.",
     "inlineImage": "https://images.pexels.com/photos/2029665/pexels-photo-2029665.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Large textured area rug beneath living room seating, illustrating professional rug care considerations."
-  }
+  },
+{
+  "slug": "how-long-does-carpet-take-to-dry",
+  "title": "How Long Does Carpet Take to Dry After Professional Cleaning?",
+  "category": "Carpet Cleaning",
+  "excerpt": "Learn what affects carpet drying time, how to improve airflow, and what to avoid after a professional cleaning appointment.",
+  "readTime": "7 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Carpet Cleaning",
+    "Drying guide"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "how long does carpet take to dry after cleaning",
+  "secondaryKeywords": [
+    "carpet drying time",
+    "how to dry carpet after cleaning",
+    "professional carpet cleaning drying"
+  ],
+  "parentSlug": "complete-carpet-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Why carpet drying time varies",
+      "paragraphs": [
+        "Carpet does not have one universal drying time. It depends on the cleaning method, moisture used, carpet pile and backing, room temperature, humidity, airflow, and the condition of the floor underneath.",
+        "Ask the provider what method they plan to use and what drying window is typical for your carpet and home. Treat estimates as guidance rather than guarantees because ventilation, weather, and soil levels can change the result."
+      ]
+    },
+    {
+      "heading": "What can help carpet dry more efficiently",
+      "paragraphs": [
+        "Follow the cleaner's after-care instructions. If appropriate for the room and weather, improve gentle air circulation with fans, suitable HVAC settings, or open windows when outdoor humidity makes that practical.",
+        "Avoid placing rugs, storage boxes, or heavy items over damp carpet. If furniture must be returned early, ask how to protect furniture feet and prevent color transfer or marks."
+      ]
+    },
+    {
+      "heading": "What to avoid while carpet is damp",
+      "paragraphs": [
+        "Avoid unnecessary foot traffic, especially with outdoor shoes. Do not cover wet areas with plastic or non-breathable materials unless the cleaner recommends it; trapping moisture can slow evaporation.",
+        "Do not use high heat or unapproved chemicals to force drying. Additional products can leave residue or complicate later treatment. Follow the care instructions for your carpet."
+      ]
+    },
+    {
+      "heading": "When should you contact the cleaning provider?",
+      "paragraphs": [
+        "If one area remains unusually wet, develops a persistent musty odor, or appears to be getting wetter, contact the provider and describe the location and conditions. Dampness can sometimes indicate moisture in the backing or an underlying issue.",
+        "Share the carpet type if known, rooms cleaned, appointment date, and any ventilation or leak concerns. Avoid assuming every odor or mark is caused by the cleaning process; the source needs assessment."
+      ]
+    },
+    {
+      "heading": "Plan your next carpet cleaning appointment",
+      "paragraphs": [
+        "Before booking, ask what preparation is needed, which areas are included, how furniture is handled, and what after-care instructions will be provided. This helps you plan around pets, children, work schedules, and room use.",
+        "Explore [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) and read the [complete carpet cleaning guide](/blog/complete-carpet-cleaning-guide) for routine care and maintenance advice."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+      "reason": "Independent carpet care and maintenance guidance."
+    },
+    {
+      "label": "IICRC",
+      "url": "https://iicrc.org/",
+      "reason": "Professional cleaning industry reference."
+    },
+    {
+      "label": "Shaw Floors: Carpet Care and Warranties",
+      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+      "reason": "Manufacturer care and warranty information."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/4176235/pexels-photo-4176235.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Professional cleaner treating carpet in a furnished living room.",
+  "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Homeowner vacuuming carpet as part of routine floor care."
+},
+{
+  "slug": "prepare-home-for-professional-carpet-cleaning",
+  "title": "How to Prepare Your Home for Professional Carpet Cleaning",
+  "category": "Carpet Cleaning",
+  "excerpt": "A practical appointment checklist covering furniture, vacuuming, pets, access, stains, and questions to ask before your carpet cleaning visit.",
+  "readTime": "8 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Carpet Cleaning",
+    "Preparation checklist"
+  ],
+  "funnel": "MOFU",
+  "intent": "Commercial investigation",
+  "primaryKeyword": "how to prepare for professional carpet cleaning",
+  "secondaryKeywords": [
+    "prepare house for carpet cleaning",
+    "before carpet cleaners arrive",
+    "carpet cleaning appointment checklist"
+  ],
+  "parentSlug": "complete-carpet-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Confirm the service details in advance",
+      "paragraphs": [
+        "Confirm which rooms and areas are included, whether closets or stairs are part of the estimate, and how the provider handles furniture. Ask whether you should move small items or leave larger furniture in place.",
+        "Tell the provider about delicate items, loose carpet edges, existing damage, previous spot treatments, pet accidents, or areas needing special attention. Clear information helps the cleaner assess the work."
+      ]
+    },
+    {
+      "heading": "Clear small items and prepare each room",
+      "paragraphs": [
+        "Pick up toys, shoes, baskets, floor lamps, cords, small tables, and other portable items from carpeted areas. Remove fragile objects from low shelves if equipment or hoses may pass nearby.",
+        "Do not move heavy furniture if doing so could cause injury or damage. Confirm whether the provider moves selected furniture, cleans around larger pieces, or requires rooms to be cleared."
+      ]
+    },
+    {
+      "heading": "Vacuum and identify spots when appropriate",
+      "paragraphs": [
+        "If the provider recommends it, vacuum loose dry soil before the appointment. Some services include pre-vacuuming, while others have different preparation instructions; follow the company's directions.",
+        "Point out stains and explain what caused them, when they occurred, and which products have already been applied. Avoid adding several household cleaners before the appointment because residue can complicate assessment."
+      ]
+    },
+    {
+      "heading": "Plan for pets, children, and property access",
+      "paragraphs": [
+        "Arrange a comfortable place for pets and young children away from hoses, equipment, and damp areas. Ask when rooms can be used again and follow the provider's method-specific safety instructions.",
+        "Confirm parking, entry instructions, stairs, building access, and restrictions that apply to apartments or shared properties. Communicate gate, buzzer, elevator, or loading-area details beforehand."
+      ]
+    },
+    {
+      "heading": "Use this quick appointment checklist",
+      "paragraphs": [
+        "Confirm the appointment window, service areas, furniture plan, access arrangements, and requested preparation. Keep a note of stains, odors, damage, and previous treatments so you can discuss them clearly.",
+        "After the visit, follow guidance about ventilation, furniture placement, and drying. Read [how long carpet takes to dry after professional cleaning](/blog/how-long-does-carpet-take-to-dry) and explore [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning)."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+      "reason": "Independent carpet care and maintenance guidance."
+    },
+    {
+      "label": "IICRC",
+      "url": "https://iicrc.org/",
+      "reason": "Professional cleaning industry reference."
+    },
+    {
+      "label": "Shaw Floors: Carpet Care and Warranties",
+      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+      "reason": "Manufacturer instructions and warranty considerations."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/5591483/pexels-photo-5591483.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Person vacuuming a carpet in a living room before routine floor care.",
+  "inlineImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Person carefully wiping a carpeted floor as part of home cleaning preparation."
+},
+{
+  "slug": "carpet-cleaning-move-in-move-out-checklist",
+  "title": "Carpet Cleaning for Move-In and Move-Out: A Practical Checklist",
+  "category": "Carpet Cleaning",
+  "excerpt": "Learn when to schedule carpet cleaning around a move, what renters and property managers should document, and what to confirm before booking.",
+  "readTime": "8 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Carpet Cleaning",
+    "Moving checklist"
+  ],
+  "funnel": "MOFU",
+  "intent": "Commercial investigation",
+  "primaryKeyword": "carpet cleaning move in move out",
+  "secondaryKeywords": [
+    "move out carpet cleaning",
+    "move in carpet cleaning",
+    "rental carpet cleaning checklist"
+  ],
+  "parentSlug": "complete-carpet-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Decide when cleaning should happen",
+      "paragraphs": [
+        "For a move-out, carpet cleaning is often easiest after belongings have been removed, provided the lease or property manager does not specify a different process. For a move-in, consider scheduling before furniture arrives so rooms are accessible.",
+        "Coordinate timing with the landlord, property manager, building rules, and moving schedule. A cleaning appointment does not automatically satisfy a lease requirement or guarantee a security-deposit return; review the written agreement separately."
+      ]
+    },
+    {
+      "heading": "Document carpet condition before cleaning",
+      "paragraphs": [
+        "Take clear, dated photos of each room and close-ups of stains, worn traffic lanes, fraying, ripples, discoloration, and existing damage. Keep a copy of any move-in or move-out inspection report.",
+        "Tell the cleaner about the carpet's age if known, heavy-traffic areas, pet concerns, spills, and previous spot treatments. Cleaning may improve removable soil, but cannot reverse fiber wear, fading, burns, or every permanent stain."
+      ]
+    },
+    {
+      "heading": "Prepare an empty or partly furnished property",
+      "paragraphs": [
+        "Remove boxes, loose belongings, floor décor, and small furniture from areas being cleaned. Confirm how the provider handles closets, stairs, hallways, and rooms that still contain large items.",
+        "For apartment buildings, ask about elevator reservations, loading access, parking, water or power requirements, and service-hour restrictions. Do not assume a provider can enter a managed property without authorization."
+      ]
+    },
+    {
+      "heading": "Compare the scope of the cleaning quote",
+      "paragraphs": [
+        "Ask whether the estimate is based on room count, measured area, stairs, hallways, or another method. Confirm what is included, whether spot treatment is assessed separately, how furniture is handled, and whether any areas may be excluded after inspection.",
+        "Request clear information about the cleaning method, preparation, drying guidance, and payment terms. Be cautious of vague offers that do not explain scope or promise every stain or odor will disappear."
+      ]
+    },
+    {
+      "heading": "Keep records and plan for the next occupant",
+      "paragraphs": [
+        "Save the appointment confirmation, written estimate, receipt, and after-care instructions. If you are a renter, share relevant documentation with the property manager when required, but the lease determines what documentation is acceptable.",
+        "For move-in cleaning, allow the carpet to dry according to the provider's instructions before bringing in rugs and furniture. Explore [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) and compare [professional carpet cleaning vs. rental machines](/blog/professional-carpet-cleaning-vs-rental-machine)."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+      "reason": "Independent carpet care and maintenance guidance."
+    },
+    {
+      "label": "IICRC",
+      "url": "https://iicrc.org/",
+      "reason": "Professional cleaning industry reference."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/7217766/pexels-photo-7217766.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Person preparing a rolled carpet for a move.",
+  "inlineImage": "https://images.pexels.com/photos/7217762/pexels-photo-7217762.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Two people packing a rolled carpet before moving out of a home."
+},
+{
+  "slug": "what-to-expect-professional-carpet-cleaning-appointment",
+  "title": "What to Expect During a Professional Carpet Cleaning Appointment",
+  "category": "Carpet Cleaning",
+  "excerpt": "A step-by-step look at assessment, preparation, cleaning, and after-care so you can make an informed carpet cleaning service decision.",
+  "readTime": "8 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Carpet Cleaning",
+    "Service guide"
+  ],
+  "funnel": "BOFU",
+  "intent": "Transactional / service selection",
+  "primaryKeyword": "professional carpet cleaning appointment",
+  "secondaryKeywords": [
+    "what happens during carpet cleaning",
+    "carpet cleaning service process",
+    "book carpet cleaning service"
+  ],
+  "parentSlug": "complete-carpet-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Start with a conversation about your carpet",
+      "paragraphs": [
+        "A useful appointment begins with a discussion of the rooms, carpet type if known, traffic patterns, stains, odors, and previous cleaning attempts. Share manufacturer care information when available, especially if the carpet is delicate or has special backing.",
+        "Ask what the quoted service includes and whether the cleaner needs to inspect the carpet before confirming scope. The right approach depends on the material and condition; no single method suits every carpet."
+      ]
+    },
+    {
+      "heading": "Review the areas and prepare the space",
+      "paragraphs": [
+        "The provider may walk through the rooms with you, note areas of concern, and explain what can reasonably be addressed. Point out existing damage, loose seams, color changes, or spots that have returned after earlier treatment.",
+        "Before work begins, confirm which furniture or small items need to be moved, what areas are included, and whether limitations apply. If the final scope differs from the original estimate, ask for clarification before authorizing additional work."
+      ]
+    },
+    {
+      "heading": "Understand the cleaning stage",
+      "paragraphs": [
+        "Professional carpet cleaning can involve preparation, targeted treatment where appropriate, soil removal, and extraction or another cleaning process. Equipment and cleaning solutions should be selected for the textile and its condition.",
+        "Ask the technician to explain the method in plain language and identify stains or damage that may not respond fully. A responsible provider should avoid guaranteeing removal of every stain, odor, or permanent discoloration."
+      ]
+    },
+    {
+      "heading": "Ask about drying and after-care",
+      "paragraphs": [
+        "Before the team leaves, ask how to manage airflow, when to return furniture, whether protective tabs or blocks are needed, and how long to limit foot traffic. Drying depends on carpet, method, room conditions, and ventilation.",
+        "Keep children and pets away from damp areas until the provider says normal use can resume. Avoid adding household products or covering wet carpet unless the technician recommends it."
+      ]
+    },
+    {
+      "heading": "Questions to ask before you book",
+      "paragraphs": [
+        "Confirm the rooms covered, cleaning method, furniture policy, spot treatment, drying guidance, and total estimate. Ask whether stairs, heavily soiled areas, or special conditions involve additional charges, and request an explanation of exclusions.",
+        "When ready to discuss your rooms and cleaning needs, visit [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) or [request a quote](/#contact). For preparation advice, read [how to prepare your home for professional carpet cleaning](/blog/prepare-home-for-professional-carpet-cleaning)."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+      "reason": "Independent carpet care and maintenance guidance."
+    },
+    {
+      "label": "IICRC",
+      "url": "https://iicrc.org/",
+      "reason": "Professional cleaning industry reference."
+    },
+    {
+      "label": "IICRC S100",
+      "url": "https://iicrc.org/s100/",
+      "reason": "Professional reference for textile floor-covering cleaning."
+    },
+    {
+      "label": "Shaw Floors: Carpet Care and Warranties",
+      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+      "reason": "Manufacturer-specific care and warranty information."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/4176302/pexels-photo-4176302.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Professional cleaner treating carpet during a home cleaning appointment.",
+  "inlineImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Homeowner vacuuming carpet as part of ongoing floor maintenance."
+}
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
