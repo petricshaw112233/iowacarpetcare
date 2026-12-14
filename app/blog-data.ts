@@ -1,8 +1,203 @@
 import type { Metadata } from "next";
 export type BlogSection={heading:string;paragraphs:string[]};
 export type ExternalResource={label:string;url:string;reason:string};
-export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks:ExternalResource[];sections:BlogSection[]};
+export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks:ExternalResource[];sections:BlogSection[];parentSlug?:string|null;contentType?:"pillar"|"cluster";mainImage:string;mainImageAlt:string;inlineImage:string;inlineImageAlt:string};
 export const blogArticles:BlogArticle[]=[
+  {
+    "slug": "complete-carpet-cleaning-guide",
+    "title": "The Complete Carpet Cleaning Guide: Care, Stains, Maintenance & Professional Cleaning",
+    "category": "Carpet Cleaning",
+    "excerpt": "A practical starting point for carpet fibers, everyday maintenance, common stains, professional cleaning methods, and choosing a service.",
+    "readTime": "10 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Pillar guide"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "carpet cleaning guide",
+    "secondaryKeywords": [
+      "carpet care guide",
+      "professional carpet cleaning",
+      "carpet stain removal"
+    ],
+    "contentType": "pillar",
+    "sections": [
+      {
+        "heading": "Understand your carpet before cleaning",
+        "paragraphs": [
+          "Carpet care depends on fiber, construction, backing, age, and manufacturer instructions. Identify the material if possible and check its care and warranty guidance before applying products or choosing a cleaning method.",
+          "Entrances, stairs, hallways, family rooms, and office walkways collect soil differently from low-traffic rooms. A useful maintenance plan responds to actual use instead of relying on one schedule for every space."
+        ]
+      },
+      {
+        "heading": "Build a routine and handle spills carefully",
+        "paragraphs": [
+          "Regular vacuuming, clean entry mats, prompt spill response, and sensible furniture protection form the foundation of carpet care. Read [how often carpet should be professionally cleaned](/blog/how-often-should-you-clean-carpet) and [why carpet can still look dirty after vacuuming](/blog/carpet-still-dirty-after-vacuuming).",
+          "For fresh spills, see [how to blot a carpet spill without spreading it](/blog/blot-carpet-spill-without-spreading). Pet accidents may need a different assessment; read [what homeowners should know about pet accidents on carpet](/blog/pet-accidents-carpet-guide)."
+        ]
+      },
+      {
+        "heading": "Compare cleaning options and choose a provider",
+        "paragraphs": [
+          "Compare [professional carpet cleaning vs. rental machines](/blog/professional-carpet-cleaning-vs-rental-machine) before deciding whether DIY equipment suits the carpet. Businesses can start with [office carpet maintenance](/blog/office-carpet-maintenance-guide) and the [commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist).",
+          "Before booking, use [our checklist for choosing a carpet cleaning company](/blog/how-to-choose-carpet-cleaning-company). Installed carpet and removable rugs differ, so also read [carpet vs. area rug cleaning](/blog/carpet-vs-area-rug-cleaning)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance for routine carpet maintenance and spot response."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care and Warranties",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care and warranty information."
+      },
+      {
+        "label": "IICRC S100",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference for textile floor-covering cleaning."
+      }
+    ],
+    "parentSlug": null,
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet Cleaning guide in a home interior",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative carpet cleaning care detail"
+  },
+  {
+    "slug": "upholstery-cleaning-guide",
+    "title": "The Complete Upholstery Cleaning Guide: Sofa Care, Fabric Codes & Professional Cleaning",
+    "category": "Upholstery Cleaning",
+    "excerpt": "Learn how upholstery fabrics differ, what W, S, WS and X care codes mean, how to maintain sofas, and when professional cleaning may be appropriate.",
+    "readTime": "9 min read",
+    "service": "upholstery-cleaning",
+    "tags": [
+      "Upholstery Cleaning",
+      "Pillar guide"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "upholstery cleaning guide",
+    "secondaryKeywords": [
+      "sofa cleaning guide",
+      "upholstery fabric care",
+      "professional upholstery cleaning"
+    ],
+    "contentType": "pillar",
+    "sections": [
+      {
+        "heading": "Identify the fabric before cleaning",
+        "paragraphs": [
+          "Upholstery may use cotton, linen, polyester, microfiber, blends, leather, or specialty textiles. Fabric, dye, backing, finish, and construction affect how it responds to moisture and cleaning products. Locate the manufacturer's care label before trying a new method.",
+          "Common care codes are explained in [our upholstery cleaning codes guide](/blog/upholstery-cleaning-codes-explained). Follow the specific furniture maker's instructions first."
+        ]
+      },
+      {
+        "heading": "Maintain sofas between professional visits",
+        "paragraphs": [
+          "Vacuum seams and creases with a suitable attachment, remove loose debris carefully, and rotate cushions only when the manufacturer allows it. Read [how to care for a fabric sofa](/blog/fabric-sofa-care-between-cleans) and [how to keep sofa cushions fresh safely](/blog/sofa-cushion-cleaning-safely).",
+          "For spills, blot gently and avoid rubbing, saturating, or mixing household cleaners. Stop if color transfer or texture changes appear."
+        ]
+      },
+      {
+        "heading": "When professional upholstery cleaning may help",
+        "paragraphs": [
+          "Persistent soil on armrests and headrests, widespread dullness, recurring spots, or odors may justify an assessment. Delicate, vintage, or poorly labelled furniture should not be treated with an unverified universal cleaner.",
+          "Read [when to hire a professional upholstery cleaning service](/blog/when-to-hire-professional-upholstery-cleaning), then review the [upholstery cleaning service](/services/upholstery-cleaning) and [sofa cleaning options](/services/upholstery-cleaning/sofa-cleaning)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "HON: Product Care Guide",
+        "url": "https://res.cloudinary.com/hni-corporation/image/upload/v1629298649/HON/Marketing%20Resources/hon-product-care-guide.pdf#page=5",
+        "reason": "Manufacturer textile-care reference; the label supplied with your own furniture takes priority."
+      },
+      {
+        "label": "IICRC",
+        "url": "https://iicrc.org/",
+        "reason": "Professional cleaning and restoration industry reference."
+      }
+    ],
+    "parentSlug": null,
+    "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Upholstery Cleaning guide in a home interior",
+    "inlineImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative upholstery cleaning care detail"
+  },
+  {
+    "slug": "area-rug-cleaning-guide",
+    "title": "The Complete Area Rug Cleaning Guide: Fibers, Wool Care & Professional Cleaning",
+    "category": "Area Rug Cleaning",
+    "excerpt": "Understand wool and synthetic fibers, rug construction, routine care, common cleaning mistakes, and what to ask before hiring a rug cleaning provider.",
+    "readTime": "10 min read",
+    "service": "area-rug-cleaning",
+    "tags": [
+      "Area Rug Cleaning",
+      "Pillar guide"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "area rug cleaning guide",
+    "secondaryKeywords": [
+      "professional area rug cleaning",
+      "wool rug cleaning",
+      "Persian rug care",
+      "rug fiber types"
+    ],
+    "contentType": "pillar",
+    "sections": [
+      {
+        "heading": "Identify rug fiber and construction",
+        "paragraphs": [
+          "Area rugs can be hand-knotted, hand-tufted, flatwoven, or machine-made. Wool, cotton, silk, jute, and synthetic fibers have different care requirements; dyes, backing, fringe, and prior repairs can change the risk of a cleaning method.",
+          "Start with [area rug fiber types explained](/blog/area-rug-fiber-types-explained). Check both sides, note the fringe and edge finish, and follow manufacturer or specialist care instructions."
+        ]
+      },
+      {
+        "heading": "Use careful everyday maintenance",
+        "paragraphs": [
+          "Vacuum with an attachment and setting suitable for the rug, rotate only when appropriate, and address spills by blotting rather than scrubbing. Learn [do you need a rug pad?](/blog/rug-pad-benefits-and-maintenance) and review [Persian and Oriental rug care](/blog/persian-oriental-rug-care)."
+        ]
+      },
+      {
+        "heading": "Avoid one-size-fits-all DIY cleaning",
+        "paragraphs": [
+          "Wool can be sensitive to unsuitable chemistry, excess moisture, agitation, and drying conditions. Read [common wool rug cleaning mistakes](/blog/wool-rug-cleaning-mistakes) before using a household product or machine.",
+          "Installed carpet and removable rugs require different assessments. See [carpet vs. area rug cleaning](/blog/carpet-vs-area-rug-cleaning)."
+        ]
+      },
+      {
+        "heading": "Choose a rug cleaning provider carefully",
+        "paragraphs": [
+          "Ask how the provider checks fiber, dye stability, backing, fringe, and condition. Confirm handling, pickup or delivery availability, turnaround, insurance, and which outcomes cannot be guaranteed.",
+          "Use [professional area rug cleaning: questions to ask before booking](/blog/professional-area-rug-cleaning-what-to-ask), then review the [area rug cleaning service](/services/area-rug-cleaning)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Industry reference for residential and commercial carpet and rug maintenance."
+      },
+      {
+        "label": "IICRC S100",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional reference covering textile floor-covering and area-rug cleaning."
+      }
+    ],
+    "parentSlug": null,
+    "mainImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Area Rug Cleaning guide in a home interior",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative area rug cleaning care detail"
+  },
   {
     "slug": "how-often-should-you-clean-carpet",
     "title": "How Often Should You Have Your Carpet Professionally Cleaned?",
@@ -53,7 +248,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Homeowner vacuuming carpet in a furnished living room",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for How Often Should You Have Your Carpet Professionally Cleaned?"
   },
   {
     "slug": "carpet-still-dirty-after-vacuuming",
@@ -105,7 +306,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet surface and routine vacuum maintenance in a home",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Why Does Carpet Still Look Dirty After Vacuuming?"
   },
   {
     "slug": "blot-carpet-spill-without-spreading",
@@ -157,7 +364,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of carpet surface cleaning with a soft brush",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for How to Blot a Carpet Spill Without Spreading the Stain"
   },
   {
     "slug": "pet-accidents-carpet-guide",
@@ -209,7 +422,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of carpet fibers during careful spot cleaning",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Pet Accidents on Carpet: What Homeowners Should Know"
   },
   {
     "slug": "office-carpet-maintenance-guide",
@@ -261,7 +480,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet maintenance in a high-use indoor environment",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Office Carpet Maintenance: A Practical Guide for Busy Workplaces"
   },
   {
     "slug": "fabric-sofa-care-between-cleans",
@@ -308,7 +533,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://res.cloudinary.com/hni-corporation/image/upload/v1613774920/Allsteel/Resources/Literature_Allsteel_Care%20Guide.pdf#page=5",
         "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
-    ]
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Fabric sofa and cushions arranged for everyday upholstery care",
+    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for How to Care for a Fabric Sofa Between Professional Cleanings"
   },
   {
     "slug": "upholstery-cleaning-codes-explained",
@@ -355,7 +586,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://www.newclassicfurniture.com/",
         "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
-    ]
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Living room sofa fabric illustrating upholstery care",
+    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Upholstery Cleaning Codes Explained: W, S, WS and X"
   },
   {
     "slug": "sofa-cushion-cleaning-safely",
@@ -402,7 +639,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://www.newclassicfurniture.com/",
         "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
-    ]
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Sofa cushions being arranged during routine home care",
+    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for How to Keep Sofa Cushions Fresh Without Damaging the Fabric"
   },
   {
     "slug": "area-rug-fiber-types-explained",
@@ -449,7 +692,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
-    ]
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Area rug in a home interior for fiber and construction guidance",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Area Rug Fibers Explained: Wool, Cotton and Synthetic Rugs"
   },
   {
     "slug": "wool-rug-cleaning-mistakes",
@@ -496,7 +745,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
-    ]
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of rug fibers during careful cleaning",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Wool Rug Cleaning: Common Mistakes to Avoid"
   },
   {
     "slug": "persian-oriental-rug-care",
@@ -543,7 +798,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
-    ]
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Patterned area rug in a residential room",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Persian and Oriental Rug Care: What to Do Between Cleanings"
   },
   {
     "slug": "rug-pad-benefits-and-maintenance",
@@ -590,7 +851,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
-    ]
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Area rug placed on a residential floor",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Do You Need a Rug Pad? Benefits, Fit and Maintenance Tips"
   },
   {
     "slug": "carpet-vs-area-rug-cleaning",
@@ -642,7 +909,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet and rug surfaces in a home interior",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Carpet vs. Area Rug Cleaning: Why the Approach Can Differ"
   },
   {
     "slug": "professional-carpet-cleaning-vs-rental-machine",
@@ -702,7 +975,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Homeowner vacuuming carpet as part of DIY maintenance",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Professional Carpet Cleaning vs. Rental Machines: Which Is Right for Your Home?"
   },
   {
     "slug": "how-to-choose-carpet-cleaning-company",
@@ -762,7 +1041,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet maintenance in a furnished living room",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for How to Choose a Carpet Cleaning Company: 9 Questions to Ask Before Booking"
   },
   {
     "slug": "commercial-carpet-cleaning-quote-checklist",
@@ -822,7 +1107,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional standard covering carpet and rug maintenance and cleaning."
       }
-    ]
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of carpet cleaning in progress",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Commercial Carpet Cleaning Quotes: What Should an Office Manager Compare?"
   },
   {
     "slug": "when-to-hire-professional-upholstery-cleaning",
@@ -877,7 +1168,13 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://www.newclassicfurniture.com/",
         "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
-    ]
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Sofa and cushions in a clean living room",
+    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for When Should You Hire a Professional Upholstery Cleaning Service?"
   },
   {
     "slug": "professional-area-rug-cleaning-what-to-ask",
@@ -932,8 +1229,14 @@ export const blogArticles:BlogArticle[]=[
         "url": "https://iicrc.org/s100/",
         "reason": "Professional reference for textile floor-covering and area-rug cleaning."
       }
-    ]
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Area rug being carefully cleaned by hand",
+    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "inlineImageAlt": "Illustrative image for Professional Area Rug Cleaning: What to Ask Before You Book"
   }
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
-export function getRelatedArticles(article:BlogArticle,limit=3){return blogArticles.filter(item=>item.slug!==article.slug&&item.service===article.service).slice(0,limit);}
+export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
