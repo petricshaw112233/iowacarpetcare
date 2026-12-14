@@ -1161,7 +1161,34 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Close-up of a rolled Persian rug showing its pattern, pile and tassel construction.",
     "inlineImage": "https://images.pexels.com/photos/2029665/pexels-photo-2029665.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Large textured area rug beneath living room seating, illustrating professional rug care considerations."
-  } as guidance rather than guarantees because ventilation, weather, and soil levels can change the result."
+  },
+{
+  "slug": "how-long-does-carpet-take-to-dry",
+  "title": "How Long Does Carpet Take to Dry After Professional Cleaning?",
+  "category": "Carpet Cleaning",
+  "excerpt": "Learn what affects carpet drying time, how to improve airflow, and what to avoid after a professional cleaning appointment.",
+  "readTime": "7 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Carpet Cleaning",
+    "Drying guide"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "how long does carpet take to dry after cleaning",
+  "secondaryKeywords": [
+    "carpet drying time",
+    "how to dry carpet after cleaning",
+    "professional carpet cleaning drying"
+  ],
+  "parentSlug": "complete-carpet-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Why carpet drying time varies",
+      "paragraphs": [
+        "Carpet does not have one universal drying time. It depends on the cleaning method, moisture used, carpet pile and backing, room temperature, humidity, airflow, and the condition of the floor underneath.",
+        "Ask the provider what method they plan to use and what drying window is typical for your carpet and home. Treat estimates as guidance rather than guarantees because ventilation, weather, and soil levels can change the result."
       ]
     },
     {
@@ -1194,22 +1221,17 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "externalLinks": [
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "Independent carpet care and maintenance guidance."
-    },
-    {
-      "label": "IICRC",
-      "url": "https://iicrc.org/",
-      "reason": "Professional cleaning industry reference."
-    },
-    {
-      "label": "Shaw Floors: Carpet Care and Warranties",
-      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
-      "reason": "Manufacturer care and warranty information."
-    }
-  ],
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance on carpet maintenance, spot response, and routine care."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer guidance for vacuuming, spills, and carpet care instructions."
+      }
+    ],
   "mainImage": "https://images.pexels.com/photos/4176235/pexels-photo-4176235.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Professional cleaner treating carpet in a furnished living room.",
   "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1274,22 +1296,17 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "externalLinks": [
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "Independent carpet care and maintenance guidance."
-    },
-    {
-      "label": "IICRC",
-      "url": "https://iicrc.org/",
-      "reason": "Professional cleaning industry reference."
-    },
-    {
-      "label": "Shaw Floors: Carpet Care and Warranties",
-      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
-      "reason": "Manufacturer instructions and warranty considerations."
-    }
-  ],
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance on carpet maintenance, spot response, and routine care."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer guidance for vacuuming, spills, and carpet care instructions."
+      }
+    ],
   "mainImage": "https://images.pexels.com/photos/5591483/pexels-photo-5591483.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Person vacuuming a carpet in a living room before routine floor care.",
   "inlineImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1354,17 +1371,17 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "externalLinks": [
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "Independent carpet care and maintenance guidance."
-    },
-    {
-      "label": "IICRC",
-      "url": "https://iicrc.org/",
-      "reason": "Professional cleaning industry reference."
-    }
-  ],
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance on carpet maintenance, spot response, and routine care."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer guidance for vacuuming, spills, and carpet care instructions."
+      }
+    ],
   "mainImage": "https://images.pexels.com/photos/7217766/pexels-photo-7217766.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Person preparing a rolled carpet for a move.",
   "inlineImage": "https://images.pexels.com/photos/7217762/pexels-photo-7217762.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1424,32 +1441,22 @@ export const blogArticles:BlogArticle[]=[
       "heading": "Questions to ask before you book",
       "paragraphs": [
         "Confirm the rooms covered, cleaning method, furniture policy, spot treatment, drying guidance, and total estimate. Ask whether stairs, heavily soiled areas, or special conditions involve additional charges, and request an explanation of exclusions.",
-        "When ready to discuss your rooms and cleaning needs, visit [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) or [request a quote](/#contact). For preparation advice, read [how to prepare your home for professional carpet cleaning](/blog/prepare-home-for-professional-carpet-cleaning)."
+        "When ready to discuss your rooms and cleaning needs, visit [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning) or [request a quote](/#contact). For preparation advice, read how to prepare your home for professional carpet cleaning."
       ]
     }
   ],
   "externalLinks": [
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "Independent carpet care and maintenance guidance."
-    },
-    {
-      "label": "IICRC",
-      "url": "https://iicrc.org/",
-      "reason": "Professional cleaning industry reference."
-    },
-    {
-      "label": "IICRC S100",
-      "url": "https://iicrc.org/s100/",
-      "reason": "Professional reference for textile floor-covering cleaning."
-    },
-    {
-      "label": "Shaw Floors: Carpet Care and Warranties",
-      "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
-      "reason": "Manufacturer-specific care and warranty information."
-    }
-  ],
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance on carpet maintenance, spot response, and routine care."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer guidance for vacuuming, spills, and carpet care instructions."
+      }
+    ],
   "mainImage": "https://images.pexels.com/photos/4176302/pexels-photo-4176302.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Professional cleaner treating carpet during a home cleaning appointment.",
   "inlineImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
