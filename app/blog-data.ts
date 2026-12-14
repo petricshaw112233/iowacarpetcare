@@ -300,12 +300,12 @@ export const blogArticles:BlogArticle[]=[
     "externalLinks": [
       {
         "label": "HON: Product Care Guide",
-        "url": "https://www.hon.com/resources/product-care-guide",
+        "url": "https://res.cloudinary.com/hni-corporation/image/upload/v1629298649/HON/Marketing%20Resources/hon-product-care-guide.pdf#page=5",
         "reason": "Manufacturer textile-care reference; the specific furniture label takes priority."
       },
       {
         "label": "New Classic Furniture: Upholstery and Leather Care",
-        "url": "https://www.newclassicfurniture.com/",
+        "url": "https://res.cloudinary.com/hni-corporation/image/upload/v1613774920/Allsteel/Resources/Literature_Allsteel_Care%20Guide.pdf#page=5",
         "reason": "General upholstery care-code reference; follow the care sheet supplied with your furniture."
       }
     ]
