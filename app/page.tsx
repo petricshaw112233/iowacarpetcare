@@ -72,7 +72,7 @@ export default function Home() {
           <h1>Bring your space<br />back to <em>fresh.</em></h1>
           <p>Professional carpet, upholstery and area rug cleaning, with a considered approach to every surface and every space.</p>
           <div className="iccHeroActions">
-            <a className="iccButton iccButtonPrimary" href="mailto:info@iowacarpetcare.com?subject=Cleaning%20Quote%20Request">Request a free quote <span>↗</span></a>
+            <a className="iccButton iccButtonPrimary" href="/contact-us">Request a free quote <span>↗</span></a>
             <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
           </div>
           <div className="iccHeroTrust">
@@ -149,10 +149,11 @@ export default function Home() {
           <p>Getting started is simple. Tell us what needs cleaning and we can discuss the service and details with you.</p>
         </div>
         <div className="iccProcessGrid">
-          <article><span>01</span><div className="iccStepIcon">↗</div><h3>Tell us what needs care</h3><p>Share the surface, approximate size, material and any concerns.</p></article>
-          <article><span>02</span><div className="iccStepIcon">✳</div><h3>Discuss your service</h3><p>Talk through the cleaning requirements and any preparation needed.</p></article>
-          <article><span>03</span><div className="iccStepIcon">✓</div><h3>Plan your next step</h3><p>Get the information you need before arranging your cleaning service.</p></article>
+          <article><span>01</span><div className="iccStepIcon">↗</div><h3>Tell us what needs care</h3><p>Share the surface, approximate size, material and any concerns.</p><Link className="iccProcessLink" href="/services">Browse cleaning services <span>↗</span></Link></article>
+          <article><span>02</span><div className="iccStepIcon">✳</div><h3>Discuss your service</h3><p>Talk through the cleaning requirements and any preparation needed.</p><Link className="iccProcessLink" href="/contact-us#contact-form">Share your requirements <span>↗</span></Link></article>
+          <article><span>03</span><div className="iccStepIcon">✓</div><h3>Plan your next step</h3><p>Get the information you need before arranging your cleaning service.</p><Link className="iccProcessLink" href="/contact-us">Contact our team <span>↗</span></Link></article>
         </div>
+        <div className="iccProcessAction"><Link className="iccButton iccButtonPrimary" href="/contact-us">Contact Us <span>↗</span></Link></div>
       </section>
 
       <section className="iccCommercial">
@@ -197,7 +198,7 @@ export default function Home() {
 
       <section className="iccFinalCta">
         <div><div className="iccEyebrow"><span /> READY TO TALK ABOUT YOUR SPACE?</div><h2>Let's find the right<br /><em>care for your home.</em></h2><p>Tell us what needs cleaning. We are happy to discuss the details and help you understand the next step.</p></div>
-        <div className="iccFinalActions"><a className="iccButton iccButtonLight" href="mailto:info@iowacarpetcare.com?subject=Iowa%20Carpet%20Care%20Quote">Request a free quote <span>↗</span></a><a href="tel:+12282279301">+1 (228) 227-9301</a></div>
+        <div className="iccFinalActions"><a className="iccButton iccButtonLight" href="/contact-us">Request a free quote <span>↗</span></a><a href="tel:+12282279301">+1 (228) 227-9301</a></div>
       </section>
 
       <SiteFooter />
