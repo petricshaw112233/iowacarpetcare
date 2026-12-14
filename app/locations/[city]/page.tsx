@@ -8,42 +8,39 @@ import { notFound } from "next/navigation";
 
 export const revalidate=86400;
 export const dynamicParams=true;
-
-export async function generateStaticParams(){
- const cities=await getIowaCities();
- return cities.map(city=>({city:slugifyCity(city)}));
-}
-async function findCity(slug:string){
- const cities=await getIowaCities();
- return cities.find(city=>slugifyCity(city)===slug);
-}
+export async function generateStaticParams(){const cities=await getIowaCities();return cities.map(city=>({city:slugifyCity(city)}));}
+async function findCity(slug:string){const cities=await getIowaCities();return cities.find(city=>slugifyCity(city)===slug);}
 type Props={params:Promise<{city:string}>};
 export async function generateMetadata({params}:Props):Promise<Metadata>{
- const {city:slug}=await params;
- const city=await findCity(slug);
- if(!city) return {title:"Iowa Carpet Cleaning Service Areas | Iowa Carpet Care"};
- return {
-  title:`Carpet Cleaning in ${city}, Iowa | Iowa Carpet Care`,
-  description:`Looking for carpet cleaning in ${city}, Iowa? Explore carpet, upholstery, sofa, mattress, area rug, stain and commercial cleaning services from Iowa Carpet Care.`,
-  alternates:{canonical:`/locations/${slug}/`}
- };
+ const {city:slug}=await params;const city=await findCity(slug);
+ if(!city)return {title:"Iowa Carpet Cleaning Service Areas | Iowa Carpet Care"};
+ return {title:`Carpet Cleaning & Upholstery Services in ${city}, Iowa | Iowa Carpet Care`,description:`Explore carpet cleaning, upholstery cleaning, area rug care, and commercial carpet services in ${city}, Iowa. Contact Iowa Carpet Care to discuss your property and confirm service availability.`,alternates:{canonical:`/locations/${slug}/`}};
 }
 export default async function CityLocationPage({params}:Props){
- const {city:slug}=await params;
- const city=await findCity(slug);
- if(!city) notFound();
- const allServices=serviceData.flatMap(category=>[{title:category.title,href:`/locations/${slug}/${category.slug}`,description:category.description},...category.subServices.map(service=>({title:service.title,href:`/locations/${slug}/${service.slug}`,description:service.description}))]);
+ const {city:slug}=await params;const city=await findCity(slug);if(!city)notFound();
+ const allServices=serviceData.flatMap(category=>[{title:category.title,href:`/locations/${slug}/${category.slug}`,description:category.description,group:category.title},...category.subServices.map(service=>({title:service.title,href:`/locations/${slug}/${service.slug}`,description:service.description,group:category.title}))]);
+ const otherCities=(await getIowaCities()).filter(item=>item!==city).slice(0,8);
  const faqs=[
-  {q:`Do you offer carpet cleaning in ${city}, Iowa?`,a:`Iowa Carpet Care serves customers throughout Iowa, including ${city}. Contact us with your address and the service you need so we can discuss scheduling.`},
-  {q:`What cleaning services can I request in ${city}?`,a:`You can ask about carpet cleaning, upholstery and sofa cleaning, mattress cleaning, area rug cleaning, pet stain and odor treatment, and commercial carpet cleaning.`},
-  {q:`Can I request more than one service?`,a:`Yes. Tell us which rooms, furniture pieces, or rugs need attention and we can discuss the services together.`}
+  {q:`Do you provide carpet cleaning in ${city}, Iowa?`,a:`Iowa Carpet Care lists ${city} in its Iowa service-area directory. Contact us with your address and the service you need so our team can confirm availability and scheduling.`},
+  {q:`What cleaning services can I ask about in ${city}?`,a:`You can explore carpet cleaning, upholstery and sofa cleaning, mattress cleaning, area rug cleaning, pet stain and odor treatment, and commercial carpet cleaning on this page.`},
+  {q:`Can I combine carpet, sofa, and rug cleaning?`,a:`You can include multiple items in one enquiry. Share the rooms, furniture pieces, rug details, and any particular stains or concerns so the requested work can be discussed together.`},
+  {q:`How do I confirm service availability for my address?`,a:`Call or email Iowa Carpet Care with your city, ZIP code, property type, and the cleaning services you are interested in. Availability and scheduling can then be confirmed.`}
  ];
  return <><SiteHeader/><main className="cityLocationPage">
-  <section className="cityLocationHero"><div className="eyebrow"><span/> IOWA CARPET CARE · LOCAL SERVICE AREA</div><p className="cityBreadcrumb"><Link href="/">Home</Link> / <Link href="/service-areas">Service Areas</Link> / {city}, Iowa</p><h1>Carpet &amp; upholstery cleaning in <em>{city}, Iowa.</em></h1><p className="cityLocationLead">Looking for professional cleaning care in {city}? Explore our complete range of carpet, upholstery, area rug, stain treatment, and commercial cleaning services. Contact Iowa Carpet Care to discuss your property and arrange service.</p><div className="serviceAreasActions"><Link className="primaryBtn" href="/#contact">Request a Quote <span>↗</span></Link><a href="tel:+12282279301">Call +1 (228) 227-9301</a></div></section>
-  <section className="cityLocationIntro"><div><div className="eyebrow"><span/> CLEANING SERVICES IN {city.toUpperCase()}</div><h2>Complete cleaning services<br/><em>for {city} properties.</em></h2></div><p>From carpeted rooms and busy commercial spaces to upholstered furniture and area rugs, explore the service options below. The right cleaning approach depends on the material, condition, and type of soil or staining.</p></section>
-  <section className="cityLocationServices"><div className="cityLocationSectionHead"><div className="eyebrow"><span/> ALL AVAILABLE SERVICES</div><h2>Our cleaning services in {city}</h2><p>Choose a service to learn more, or contact us to discuss several cleaning needs in one visit.</p></div><div className="cityServiceGrid">{allServices.map(service=><Link className="cityServiceCard" href={service.href} key={service.href}><strong>{service.title}</strong><span>{service.description}</span><b>Explore service ↗</b></Link>)}</div></section>
-  <section className="cityLocationProcess"><div><div className="eyebrow"><span/> SIMPLE BOOKING</div><h2>Arrange cleaning in {city}.</h2><p>Tell us your location, the surfaces or furniture you want cleaned, and any particular stains or concerns. We’ll discuss the service details and scheduling with you.</p><Link className="primaryBtn" href="/#contact">Get in touch <span>↗</span></Link></div><div className="cityLocationContact"><a href="tel:+12282279301"><span>Call</span><strong>+1 (228) 227-9301</strong></a><a href="mailto:info@iowacarpetcare.com"><span>Email</span><strong>info@iowacarpetcare.com</strong></a></div></section>
-  <section className="cityLocationFaq"><div className="eyebrow"><span/> COMMON QUESTIONS</div><h2>Cleaning in {city}: FAQs</h2>{faqs.map(item=><details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
-  <section className="nearbyLocations"><div className="eyebrow"><span/> MORE IOWA COMMUNITIES</div><h2>Explore other Iowa service areas</h2><Link href="/service-areas">View all 20 major Iowa cities ↗</Link></section>
+  <section className="cityLocationHero cityProfileHero">
+   <div className="eyebrow"><span/> IOWA CARPET CARE · LOCAL SERVICE AREA</div>
+   <p className="cityBreadcrumb"><Link href="/">Home</Link> / <Link href="/service-areas">Service Areas</Link> / {city}, Iowa</p>
+   <h1>Carpet cleaning &amp; upholstery services in <em>{city}, Iowa.</em></h1>
+   <p className="cityLocationLead">Iowa Carpet Care helps homeowners, property managers, and businesses explore professional carpet, upholstery, and area rug cleaning in {city}. Review the services available in our directory and contact our team to confirm options for your property and address.</p>
+   <div className="serviceAreasActions"><Link className="primaryBtn" href="/#contact">Request a Quote <span>↗</span></Link><a href="tel:+12282279301">Call +1 (228) 227-9301</a></div>
+   <div className="cityProfileHighlights"><span><b>01</b> RESIDENTIAL CARPET CARE</span><span><b>02</b> UPHOLSTERY &amp; AREA RUGS</span><span><b>03</b> COMMERCIAL CARPET CARE</span></div>
+  </section>
+  <section className="cityLocationIntro cityProfileIntro"><div><div className="eyebrow"><span/> CLEANING SERVICES IN {city.toUpperCase()}</div><h2>Cleaning options for<br/><em>{city} homes &amp; businesses.</em></h2></div><p>Different properties call for different cleaning plans. Whether you are looking after family living spaces, rental interiors, office flooring, or upholstered furniture, start by selecting the service that matches the surface and the work you need done. Our team can discuss the details and confirm availability for your location.</p></section>
+  <section className="cityLocationServices cityProfileServices"><div className="cityLocationSectionHead"><div className="eyebrow"><span/> SERVICES IN {city.toUpperCase()}</div><h2>Explore our cleaning services</h2><p>Select a service to view details, considerations, and options for your property in {city}.</p></div><div className="cityServiceGrid">{allServices.map((service,index)=><Link className="cityServiceCard cityProfileServiceCard" href={service.href} key={service.href}><span className="cityProfileServiceIndex">{String(index+1).padStart(2,"0")} · {service.group}</span><strong>{service.title}</strong><span>{service.description}</span><b>View service details ↗</b></Link>)}</div></section>
+  <section className="cityProfileNeeds"><div className="cityLocationSectionHead"><div className="eyebrow"><span/> CLEANING FOR DIFFERENT PROPERTIES</div><h2>Support for the spaces you manage</h2></div><div className="cityProfileNeedsGrid"><article><span>01 / RESIDENTIAL</span><h3>Homes &amp; apartments</h3><p>Explore carpet, sofa, mattress, and area rug cleaning for everyday living spaces. Share the surface type and areas that need attention.</p><Link href={`/locations/${slug}/carpet-cleaning`}>Residential carpet options ↗</Link></article><article><span>02 / COMMERCIAL</span><h3>Offices &amp; workplaces</h3><p>Discuss carpeted offices, shared spaces, entrances, and customer-facing interiors. Service scope and timing can be considered around your property needs.</p><Link href={`/locations/${slug}/commercial-carpet-cleaning`}>Commercial carpet options ↗</Link></article><article><span>03 / FURNISHINGS</span><h3>Furniture &amp; rugs</h3><p>Ask about upholstery, sofas, chairs, mattresses, and area rugs. Material, construction, condition, and care instructions help determine the right approach.</p><Link href={`/locations/${slug}/upholstery-cleaning`}>Upholstery options ↗</Link></article></div></section>
+  <section className="cityProfileAdvantage"><div><div className="eyebrow"><span/> THE IOWA CARPET CARE APPROACH</div><h2>Clear information.<br/><em>Careful planning.</em></h2><p>We start with the details that matter: the surface, the condition, the type of concern, and the needs of your property. Share those details with our team before arranging service.</p></div><div className="cityProfileSteps"><article><b>01</b><div><strong>Tell us about your property</strong><p>Share your {city} location, property type, and the areas that need cleaning.</p></div></article><article><b>02</b><div><strong>Choose the service</strong><p>Review the service information and explain any stains, odors, or material concerns.</p></div></article><article><b>03</b><div><strong>Confirm availability</strong><p>Our team can discuss the requested work, scheduling, and next steps with you.</p></div></article></div></section>
+  <section className="cityLocationProcess cityProfileContact"><div><div className="eyebrow"><span/> REQUEST SERVICE IN {city.toUpperCase()}</div><h2>Let’s discuss your cleaning needs in {city}.</h2><p>Tell us whether you need carpet, upholstery, area rug, or commercial cleaning. Include your ZIP code and preferred timing so we can respond with the right next steps.</p><Link className="primaryBtn" href="/#contact">Request a Quote <span>↗</span></Link></div><div className="cityLocationContact"><a href="tel:+12282279301"><span>PHONE</span><strong>+1 (228) 227-9301</strong></a><a href="mailto:info@iowacarpetcare.com"><span>EMAIL</span><strong>info@iowacarpetcare.com</strong></a></div></section>
+  <section className="cityLocationFaq cityProfileFaq"><div className="eyebrow"><span/> LOCAL SERVICE QUESTIONS</div><h2>Carpet cleaning in {city}: FAQs</h2>{faqs.map(item=><details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
+  <section className="nearbyLocations cityProfileNearby"><div className="eyebrow"><span/> OTHER IOWA SERVICE AREAS</div><h2>Explore nearby Iowa communities</h2><div className="cityProfileNearbyGrid">{otherCities.map(name=><Link href={`/locations/${slugifyCity(name)}`} key={name}>{name}, IA <b>↗</b></Link>)}</div><Link className="cityProfileAllCities" href="/service-areas">View all 20 Iowa service areas ↗</Link></section>
  </main><SiteFooter/></>;
 }
