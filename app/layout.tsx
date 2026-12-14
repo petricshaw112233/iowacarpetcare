@@ -2,16 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./competitor-refresh.css";
 import "./professional-refresh.css";
-
 export const metadata: Metadata = {
-  title: "Iowa Carpet Care | Professional Carpet, Upholstery & Rug Cleaning",
-  description: "Professional carpet cleaning, upholstery cleaning, and area rug care for residential and commercial properties across 20 major Iowa communities.",
+ metadataBase: new URL("https://iowacarpetcare.com"),
+ title: "Iowa Carpet Care | International Carpet, Upholstery & Rug Cleaning",
+ description: "Explore Iowa Carpet Care's international service-area directory across the United States, Canada, Australia, and the United Arab Emirates. Contact us to confirm local availability.",
+ alternates: { canonical: "/" },
 };
-
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  );
+ return <html lang="en"><body>{children}</body></html>;
 }
