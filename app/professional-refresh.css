@@ -74,3 +74,49 @@ html{scroll-behavior:smooth;background:var(--icc-bg)}body{background:var(--icc-b
 .blogClusterLinks{max-width:1180px;margin:0 auto;padding:20px 24px 55px}.blogClusterLinks h2{font-size:34px;color:#203b2f;margin:12px 0}.blogClusterLinks h2 em{font-family:Georgia,serif;font-weight:400;color:#a48750}
 @media(max-width:850px){.blogParentCard{grid-template-columns:1fr}.blogParentImage{min-height:240px}.blogArticleHeroImage img{aspect-ratio:16/10}}
 @media(max-width:560px){.blogParentCopy{padding:25px}.blogParentImage{min-height:210px}.blogClusterHeading{align-items:flex-start;gap:10px;flex-direction:column}.blogArticleHeroImage{padding:0 16px}.blogArticleHeroImage img,.blogArticleInlineImage img{aspect-ratio:4/3}}
+
+
+/* Contact page */
+.contactPage{background:#f7f5ef;color:#203b2f;min-height:70vh}
+.contactWrap{max-width:1180px;margin:0 auto;padding:28px 24px 88px}
+.contactBreadcrumb{display:flex;gap:10px;align-items:center;color:#758078;font-size:12px;padding:10px 0 30px}
+.contactBreadcrumb a{color:#456653;text-decoration:none}
+.contactHero{max-width:760px;padding:28px 0 44px}
+.contactEyebrow{display:flex;align-items:center;gap:10px;color:#9b804d;font-size:10px;letter-spacing:2px;font-weight:700}
+.contactEyebrow:before{content:"";width:22px;height:1px;background:#b69a62}
+.contactHero h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,68px);line-height:1.04;font-weight:400;letter-spacing:-1.8px;margin:18px 0;color:#1d3c30}
+.contactHero h1 em,.contactIntro h2 em{color:#a48750;font-weight:400}
+.contactHero>p{font-size:16px;line-height:1.8;color:#68746c;max-width:650px}
+.contactLayout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.75fr);gap:28px;align-items:start}
+.contactFormCard,.contactDetailsCard{background:#fff;border:1px solid #e8e6dc;border-radius:8px;padding:clamp(22px,4vw,38px);box-shadow:0 16px 45px rgba(29,60,48,.045)}
+.contactFormCard h2,.contactDetailsCard h2{font-family:Georgia,serif;font-size:30px;font-weight:400;margin:0 0 8px;color:#1d3c30}
+.contactFormIntro{font-size:13px;line-height:1.7;color:#788179;margin:0 0 26px}
+.contactFormGrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contactField{display:flex;flex-direction:column;gap:8px;min-width:0}
+.contactFieldFull{grid-column:1/-1}
+.contactField label{font-size:11px;letter-spacing:.6px;font-weight:700;color:#40594a}
+.contactField input,.contactField select,.contactField textarea{width:100%;border:1px solid #dfe4dc;border-radius:4px;background:#fbfcf9;color:#203b2f;padding:13px 14px;font:inherit;font-size:14px;outline:none;transition:border-color .2s,box-shadow .2s}
+.contactField input:focus,.contactField select:focus,.contactField textarea:focus{border-color:#73917d;box-shadow:0 0 0 3px rgba(115,145,125,.13)}
+.contactField textarea{min-height:145px;resize:vertical}
+.contactField input::placeholder,.contactField textarea::placeholder{color:#a1aaa2}
+.contactSubmit{display:inline-flex;align-items:center;justify-content:center;gap:18px;margin-top:22px;padding:15px 22px;border:0;border-radius:3px;background:#1d4938;color:#fff;font-size:12px;font-weight:700;letter-spacing:.5px;cursor:pointer}
+.contactSubmit:hover{background:#286149}
+.contactFormNote{font-size:11px;line-height:1.6;color:#89928a;margin:14px 0 0}
+.contactDetailsCard{background:#1d3c30;color:#fff;position:sticky;top:24px}
+.contactDetailsCard .contactEyebrow{color:#dfc894}
+.contactDetailsCard h2{color:#fff;margin-top:16px}
+.contactDetailsCard>p{font-size:13px;line-height:1.8;color:#d0d9d1}
+.contactDetailLine{display:flex;flex-direction:column;gap:5px;padding:18px 0;border-top:1px solid rgba(255,255,255,.15);text-decoration:none;color:#fff}
+.contactDetailLine span{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:#d4c08f}
+.contactDetailLine strong{font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.contactWhatsApp{display:inline-flex;margin-top:12px;color:#e5d3a6;font-size:12px;text-decoration:none;border-bottom:1px solid rgba(229,211,166,.5);padding-bottom:5px}
+.contactIntro{padding:72px 0 0;max-width:760px}
+.contactIntro h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,42px);font-weight:400;line-height:1.15;margin:14px 0;color:#1d3c30}
+.contactIntro p{color:#758078;font-size:14px;line-height:1.8}
+@media(max-width:760px){.contactLayout{grid-template-columns:1fr}.contactDetailsCard{position:static}.contactWrap{padding:22px 18px 64px}.contactHero{padding:20px 0 32px}}
+@media(max-width:520px){.contactFormGrid{grid-template-columns:1fr}.contactFieldFull{grid-column:auto}.contactHero h1{font-size:44px}.contactFormCard,.contactDetailsCard{padding:22px}}
+/* Linked homepage process steps */
+.iccProcessLink{display:inline-flex;align-items:center;gap:9px;margin-top:18px;color:#315d46;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.2px;border-bottom:1px solid #c9d4c8;padding-bottom:5px}
+.iccProcessLink span{transition:transform .2s}
+.iccProcessLink:hover span{transform:translate(3px,-2px)}
+.iccProcessAction{display:flex;justify-content:center;margin-top:34px}
