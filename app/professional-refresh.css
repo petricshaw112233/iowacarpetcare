@@ -54,3 +54,23 @@ html{scroll-behavior:smooth;background:var(--icc-bg)}body{background:var(--icc-b
 .blogFunnelIntro{padding:58px max(7vw,24px);display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center;background:#eeede6}.blogFunnelIntro h2{font-size:clamp(30px,3.8vw,46px);line-height:1.08;letter-spacing:-.035em;margin:15px 0}.blogFunnelIntro h2 em{font-family:Georgia,serif;font-weight:400;color:#a48750}.blogFunnelCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.blogFunnelCards>div{background:#fff;border:1px solid #dfddd3;padding:18px;display:flex;flex-direction:column;gap:8px}.blogFunnelCards b,.blogCardFunnel{font-size:11px;letter-spacing:.12em;color:#927440}.blogFunnelCards strong{font-size:14px;color:#254334}.blogFunnelCards span{font-size:11px;color:#778078}.blogCardVisual{overflow:hidden}.blogCardFunnel{position:absolute;top:16px;right:17px;background:#f5eddb;color:#5c4a2b;padding:6px 8px}.funnelPill{display:inline-block;margin-left:12px;padding:6px 9px;border:1px solid #b9a477;border-radius:30px;font-size:10px;letter-spacing:.08em;vertical-align:middle}.blogExternalResources{margin:48px 0;padding:28px;background:#eeede6;border-left:3px solid #a88a50}.blogExternalResources h2{font-size:23px;margin:0 0 10px}.blogExternalResources>p{font-size:14px}.blogExternalResources ul{padding-left:19px;margin:18px 0 0}.blogExternalResources li{margin:0 0 14px;color:#52645a}.blogExternalResources li a{display:block;font-size:14px;font-weight:700;color:#765d31}.blogExternalResources li span{display:block;margin-top:4px;font-size:12px;color:#6c786f;line-height:1.6}
 @media(max-width:850px){.blogFunnelIntro{grid-template-columns:1fr}.blogFunnelCards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.blogFunnelCards{grid-template-columns:1fr}.funnelPill{display:table;margin:12px 0 0}}
+
+
+/* Parent-and-cluster editorial structure and blog imagery */
+.blogCardVisual img,.blogParentImage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.blogCardVisual:after{content:none}
+.blogCardVisual:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,28,21,.04),rgba(12,28,21,.48));z-index:1}
+.blogCardIndex,.blogCardCategory,.blogCardFunnel{z-index:2}
+.blogClusterGroups{display:grid;gap:58px}.blogClusterGroup{padding-bottom:48px;border-bottom:1px solid #deded4}
+.blogParentCard{display:grid;grid-template-columns:minmax(280px,.9fr) 1.1fr;background:#173d30;color:#fff;overflow:hidden}
+.blogParentImage{position:relative;min-height:300px;background:#dfe5dd}
+.blogParentCopy{padding:34px;display:flex;flex-direction:column;align-items:flex-start}
+.blogParentLabel,.blogClusterHeading>div>span{font-size:10px;letter-spacing:.16em;color:#d8c391;font-weight:800}
+.blogParentCopy h3{font-size:clamp(25px,3vw,36px);line-height:1.15;margin:16px 0;color:#fff}.blogParentCopy h3 a{color:inherit;text-decoration:none}
+.blogParentCopy p{font-size:14px;line-height:1.8;color:#d9e3dc}.blogParentMeta{font-size:11px;color:#d8c391;margin:8px 0 20px;text-transform:uppercase;letter-spacing:.08em}.blogParentCopy .blogReadLink{color:#e2c98e}
+.blogClusterHeading{display:flex;justify-content:space-between;align-items:end;margin:28px 0 18px}.blogClusterHeading>div>span{color:#8e774a}.blogClusterHeading h4{font-size:23px;color:#213a2d;margin:7px 0 0}.blogClusterHeading>span{font-size:11px;color:#79837b}
+.blogArticleHeroImage{max-width:1180px;margin:0 auto;padding:0 24px}.blogArticleHeroImage img{display:block;width:100%;max-height:560px;object-fit:cover;aspect-ratio:16/8;border-radius:4px}
+.blogArticleHeroImage figcaption,.blogArticleInlineImage figcaption{font-size:10px;color:#8a938b;margin-top:8px}.blogArticleInlineImage{margin:34px 0 48px}.blogArticleInlineImage img{display:block;width:100%;max-height:430px;object-fit:cover;aspect-ratio:16/8;border-radius:4px}
+.blogClusterLinks{max-width:1180px;margin:0 auto;padding:20px 24px 55px}.blogClusterLinks h2{font-size:34px;color:#203b2f;margin:12px 0}.blogClusterLinks h2 em{font-family:Georgia,serif;font-weight:400;color:#a48750}
+@media(max-width:850px){.blogParentCard{grid-template-columns:1fr}.blogParentImage{min-height:240px}.blogArticleHeroImage img{aspect-ratio:16/10}}
+@media(max-width:560px){.blogParentCopy{padding:25px}.blogParentImage{min-height:210px}.blogClusterHeading{align-items:flex-start;gap:10px;flex-direction:column}.blogArticleHeroImage{padding:0 16px}.blogArticleHeroImage img,.blogArticleInlineImage img{aspect-ratio:4/3}}
