@@ -159,3 +159,61 @@
 @media(max-width:850px){.iccApproach{grid-template-columns:1fr}.iccApproachImage{height:400px}.iccCommercial{grid-template-columns:1fr}.iccCommercialVisual{height:330px}.iccLocal{gap:45px}.iccJournal{gap:45px}.iccFaq{gap:45px}}
 @media(max-width:600px){.iccHero{min-height:0;padding:57px 22px 48px;grid-template-columns:1fr;gap:15px}.iccHero h1{font-size:clamp(46px,12vw,62px)}.iccHeroCopy>p{font-size:13px}.iccHeroActions{align-items:flex-start;flex-direction:column;gap:18px;margin-top:26px}.iccHeroTrust{gap:10px 13px;margin-top:28px}.iccHeroTrust span{font-size:8px}.iccHeroVisual{height:355px;margin-top:8px}.iccHeroImageMain{height:84%;width:76%;right:7%;top:5%}.iccHeroImageFloat{width:37%;height:34%;top:17%;left:0}.iccHeroSeal{width:83px;height:83px;right:0;bottom:0}.iccHeroSeal span{font-size:7px}.iccHeroOutline{height:84%;width:78%}.iccServiceTicker{justify-content:flex-start;overflow-x:auto;min-height:55px;font-size:8px;gap:18px}.sectionPad{padding:70px 21px}.iccSectionIntro h2,.iccApproach h2,.iccCommercial h2,.iccLocal h2,.iccJournal h2,.iccFaq h2,.iccFinalCta h2{font-size:40px}.iccServiceGrid{grid-template-columns:1fr;gap:16px}.iccServiceImage{height:230px}.iccServiceBody p{min-height:0}.iccApproach{padding:70px 22px;gap:35px}.iccApproachImage{height:340px}.iccApproachImageLabel strong{font-size:27px}.iccProcessGrid{grid-template-columns:1fr;gap:12px}.iccProcessGrid article{min-height:0;padding:22px}.iccStepIcon{margin:14px 0}.iccCommercial{padding:65px 22px;gap:30px}.iccCommercialVisual{height:250px}.iccLocal{padding:70px 22px;grid-template-columns:1fr;gap:35px}.iccLocalPanel{min-height:250px}.iccLocalPanelTop b{font-size:85px}.iccJournal{padding:65px 22px;grid-template-columns:1fr;gap:30px}.iccJournalImage{height:250px}.iccFaq{padding:70px 22px;grid-template-columns:1fr;gap:30px}.iccFaqIntro>p{max-width:520px}.iccFaqList summary{font-size:12px}.iccFinalCta{padding:65px 22px;align-items:flex-start;flex-direction:column;gap:24px}.iccHome .footerMain{grid-template-columns:1fr;gap:34px;padding:52px 22px 40px}.iccHome .footerBottom{align-items:flex-start;flex-direction:column;gap:9px;padding:17px 22px}}
 @media(prefers-reduced-motion:reduce){.iccHome *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Subtle hover motion for the What We Clean service cards */
+.iccServiceCard{
+  position:relative;
+  transform:translateY(0) scale(1);
+  transform-origin:center bottom;
+  transition:transform .38s cubic-bezier(.2,.75,.25,1),box-shadow .38s ease,border-color .3s ease;
+  will-change:transform;
+}
+.iccServiceCard:hover,
+.iccServiceCard:focus-within{
+  transform:translateY(-10px) scale(1.012);
+  border-color:#71cfc1;
+  box-shadow:0 24px 48px rgba(9,47,41,.16);
+}
+.iccServiceImage img{
+  transition:transform .7s cubic-bezier(.2,.75,.25,1),filter .5s ease;
+}
+.iccServiceCard:hover .iccServiceImage img,
+.iccServiceCard:focus-within .iccServiceImage img{
+  transform:scale(1.075);
+  filter:saturate(1.06);
+}
+.iccServiceArrow{
+  transition:transform .35s cubic-bezier(.2,.75,.25,1),background-color .3s ease;
+}
+.iccServiceCard:hover .iccServiceArrow,
+.iccServiceCard:focus-within .iccServiceArrow{
+  transform:translate(3px,-3px) rotate(5deg);
+  background:#8ce8dc;
+}
+.iccServiceBody h3 a,
+.iccInlineLink{
+  transition:color .25s ease;
+}
+.iccServiceCard:hover .iccServiceBody h3 a,
+.iccServiceCard:focus-within .iccServiceBody h3 a{
+  color:#087d73;
+}
+.iccInlineLink span{
+  display:inline-block;
+  transition:transform .3s ease;
+}
+.iccServiceCard:hover .iccInlineLink span,
+.iccServiceCard:focus-within .iccInlineLink span{
+  transform:translate(4px,-3px);
+}
+@media(hover:none){
+  .iccServiceCard:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .iccServiceCard,.iccServiceImage img,.iccServiceArrow,.iccServiceBody h3 a,.iccInlineLink,.iccInlineLink span{
+    transition:none!important;
+  }
+  .iccServiceCard:hover,.iccServiceCard:focus-within{transform:none}
+  .iccServiceCard:hover .iccServiceImage img,.iccServiceCard:focus-within .iccServiceImage img{transform:none}
+}
