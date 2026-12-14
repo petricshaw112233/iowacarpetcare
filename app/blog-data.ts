@@ -66,8 +66,8 @@ export const blogArticles:BlogArticle[]=[
     "parentSlug": null,
     "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Woman vacuuming carpet in a bright living room, illustrating the complete carpet care guide.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative carpet cleaning care detail"
+    "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
   },
   {
     "slug": "upholstery-cleaning-guide",
@@ -127,8 +127,8 @@ export const blogArticles:BlogArticle[]=[
     "parentSlug": null,
     "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Fabric sofa and decorative cushions in a living room, illustrating upholstery care.",
-    "inlineImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative upholstery cleaning care detail"
+    "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Upholstery attachment vacuuming a patterned sofa cushion, illustrating furniture fabric care."
   },
   {
     "slug": "area-rug-cleaning-guide",
@@ -195,8 +195,8 @@ export const blogArticles:BlogArticle[]=[
     "parentSlug": null,
     "mainImage": "https://images.pexels.com/photos/37477419/pexels-photo-37477419.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Traditional interior with area rugs and curtains, illustrating rug care and maintenance.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative area rug cleaning care detail"
+    "inlineImage": "https://images.pexels.com/photos/28097127/pexels-photo-28097127.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Traditional woven rugs displayed with geometric patterns, illustrating area rug styles and construction."
   },
   {
     "slug": "how-often-should-you-clean-carpet",
@@ -253,8 +253,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Woman vacuuming a patterned carpet as part of regular home maintenance.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for How Often Should You Have Your Carpet Professionally Cleaned?"
+    "inlineImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Canister vacuum and floor head on carpet, illustrating routine vacuum maintenance."
   },
   {
     "slug": "carpet-still-dirty-after-vacuuming",
@@ -311,8 +311,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet vacuuming in a home, illustrating soil and maintenance concerns.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Why Does Carpet Still Look Dirty After Vacuuming?"
+    "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Close-up of an extraction nozzle removing soil from a carpet, illustrating deep-seated dirt."
   },
   {
     "slug": "blot-carpet-spill-without-spreading",
@@ -369,8 +369,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/9462133/pexels-photo-9462133.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Vacuum cleaner positioned on a carpet, illustrating carpet surface care.",
-    "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for How to Blot a Carpet Spill Without Spreading the Stain"
+    "inlineImage": "https://images.pexels.com/photos/4107276/pexels-photo-4107276.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Homeowner vacuuming a patterned rug, illustrating careful floor textile maintenance after spills."
   },
   {
     "slug": "pet-accidents-carpet-guide",
@@ -427,8 +427,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/27176671/pexels-photo-27176671.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Homeowner cleaning a living room, illustrating household carpet care.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Pet Accidents on Carpet: What Homeowners Should Know"
+    "inlineImage": "https://images.pexels.com/photos/4107284/pexels-photo-4107284.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Close-up of a vacuum cleaner filter and maintenance, illustrating why carpet care requires more than surface vacuuming."
   },
   {
     "slug": "office-carpet-maintenance-guide",
@@ -485,8 +485,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/8055186/pexels-photo-8055186.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet vacuuming in a shared modern living room, illustrating routine maintenance.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Office Carpet Maintenance: A Practical Guide for Busy Workplaces"
+    "inlineImage": "https://images.pexels.com/photos/13043795/pexels-photo-13043795.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Long commercial corridor with a red carpet runner, illustrating high-traffic carpet maintenance."
   },
   {
     "slug": "fabric-sofa-care-between-cleans",
@@ -538,8 +538,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person arranging sofa cushions during everyday fabric sofa care.",
-    "inlineImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for How to Care for a Fabric Sofa Between Professional Cleanings"
+    "inlineImage": "https://images.pexels.com/photos/8381830/pexels-photo-8381830.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Light upholstered armchair in a bright room, illustrating everyday fabric furniture maintenance."
   },
   {
     "slug": "upholstery-cleaning-codes-explained",
@@ -591,8 +591,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4098780/pexels-photo-4098780.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person in protective clothing cleaning a couch, illustrating upholstery fabric care.",
-    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Upholstery Cleaning Codes Explained: W, S, WS and X"
+    "inlineImage": "https://images.pexels.com/photos/17264275/pexels-photo-17264275.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Leather sofa with visible upholstery panels and cushions, illustrating different furniture materials."
   },
   {
     "slug": "sofa-cushion-cleaning-safely",
@@ -644,8 +644,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4401538/pexels-photo-4401538.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a cleaner vacuuming a sofa chair, illustrating cushion and upholstery care.",
-    "inlineImage": "https://images.pexels.com/photos/4098781/pexels-photo-4098781.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for How to Keep Sofa Cushions Fresh Without Damaging the Fabric"
+    "inlineImage": "https://images.pexels.com/photos/4401535/pexels-photo-4401535.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Technician using a cleaning tool on a fabric sofa seat, illustrating careful cushion cleaning."
   },
   {
     "slug": "area-rug-fiber-types-explained",
@@ -697,8 +697,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/35930285/pexels-photo-35930285.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Ornate Persian rug in a sunlit interior, illustrating rug patterns and materials.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Area Rug Fibers Explained: Wool, Cotton and Synthetic Rugs"
+    "inlineImage": "https://images.pexels.com/photos/28428694/pexels-photo-28428694.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Colorful traditional carpets displayed together, illustrating variation in rug materials and patterns."
   },
   {
     "slug": "wool-rug-cleaning-mistakes",
@@ -750,8 +750,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/6634455/pexels-photo-6634455.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of handmade wool textile fibers showing rug texture.",
-    "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Wool Rug Cleaning: Common Mistakes to Avoid"
+    "inlineImage": "https://images.pexels.com/photos/6969791/pexels-photo-6969791.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Textured upholstered chair beside a patterned floor rug, illustrating delicate textile surfaces."
   },
   {
     "slug": "persian-oriental-rug-care",
@@ -803,8 +803,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/14337369/pexels-photo-14337369.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a traditional Persian rug with detailed patterns.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Persian and Oriental Rug Care: What to Do Between Cleanings"
+    "inlineImage": "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Traditional patterned rug in a historic interior, illustrating Persian and Oriental rug care."
   },
   {
     "slug": "rug-pad-benefits-and-maintenance",
@@ -856,8 +856,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/10409984/pexels-photo-10409984.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Collection of Persian rugs displayed indoors, illustrating rug placement and protection.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Do You Need a Rug Pad? Benefits, Fit and Maintenance Tips"
+    "inlineImage": "https://images.pexels.com/photos/32072732/pexels-photo-32072732.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Area rug positioned on a wood floor in a home interior, illustrating rug placement and floor protection."
   },
   {
     "slug": "carpet-vs-area-rug-cleaning",
@@ -914,8 +914,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4107278/pexels-photo-4107278.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person vacuuming a floral area carpet, illustrating differences in floor textile care.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Carpet vs. Area Rug Cleaning: Why the Approach Can Differ"
+    "inlineImage": "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Close-up of a vacuum head on a patterned area rug, illustrating textile surface differences."
   },
   {
     "slug": "professional-carpet-cleaning-vs-rental-machine",
@@ -980,8 +980,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Homeowner vacuuming a carpet, illustrating a DIY carpet-cleaning approach.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Professional Carpet Cleaning vs. Rental Machines: Which Is Right for Your Home?"
+    "inlineImage": "https://images.pexels.com/photos/5591455/pexels-photo-5591455.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Homeowner operating a carpet-cleaning machine on a rug, illustrating a DIY cleaning approach."
   },
   {
     "slug": "how-to-choose-carpet-cleaning-company",
@@ -1046,8 +1046,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/7484843/pexels-photo-7484843.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person vacuuming a rug in a bright living room, illustrating carpet care decisions.",
-    "inlineImage": "https://images.pexels.com/photos/5233260/pexels-photo-5233260.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for How to Choose a Carpet Cleaning Company: 9 Questions to Ask Before Booking"
+    "inlineImage": "https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaner in protective clothing deep-cleaning a carpet with extraction equipment."
   },
   {
     "slug": "commercial-carpet-cleaning-quote-checklist",
@@ -1112,8 +1112,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4107275/pexels-photo-4107275.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Overhead view of carpet vacuuming, illustrating cleaning maintenance work.",
-    "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Commercial Carpet Cleaning Quotes: What Should an Office Manager Compare?"
+    "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaning worker operating commercial vacuum equipment in a furnished room."
   },
   {
     "slug": "when-to-hire-professional-upholstery-cleaning",
@@ -1173,8 +1173,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/4577383/pexels-photo-4577383.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Decorative cushions on a sofa, illustrating fabric upholstery condition and care.",
-    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for When Should You Hire a Professional Upholstery Cleaning Service?"
+    "inlineImage": "https://images.pexels.com/photos/7587779/pexels-photo-7587779.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Modern upholstered seating in a home interior, illustrating furniture condition and professional care."
   },
   {
     "slug": "professional-area-rug-cleaning-what-to-ask",
@@ -1234,8 +1234,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster",
     "mainImage": "https://images.pexels.com/photos/41010875/pexels-photo-41010875.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a rolled Persian rug showing its pattern, pile and tassel construction.",
-    "inlineImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Illustrative image for Professional Area Rug Cleaning: What to Ask Before You Book"
+    "inlineImage": "https://images.pexels.com/photos/2029665/pexels-photo-2029665.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Large textured area rug beneath living room seating, illustrating professional rug care considerations."
   }
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
