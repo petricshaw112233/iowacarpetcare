@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./competitor-refresh.css";
 import "./professional-refresh.css";
+import "./homepage-redesign.css";
 export const metadata: Metadata = {
  metadataBase: new URL("https://iowacarpetcare.com"),
  title: "Iowa Carpet Care | International Carpet, Upholstery & Rug Cleaning",
