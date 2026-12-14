@@ -1,44 +1,14 @@
-"use client";
-import { useMemo, useState } from "react";
 import Link from "next/link";
+import { internationalCountries } from "../lib/international-locations";
 import { serviceData } from "../services-data";
-
-function slugifyCity(city:string){return city.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").replace(/&/g," and ").replace(/['’]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
-
-export default function ServiceAreasDirectory({cities}:{cities:string[]}) {
- const [query,setQuery]=useState("");
- const filtered=useMemo(()=>cities.filter(city=>city.toLowerCase().includes(query.trim().toLowerCase())),[cities,query]);
- const featured=cities.slice(0,4);
- const services=serviceData;
- return <main className="serviceAreasPage">
-  <section className="stateLocationHero">
-   <div className="stateLocationHeroCopy">
-    <div className="eyebrow"><span/> IOWA SERVICE COVERAGE</div>
-    <p className="stateBreadcrumb"><Link href="/">Home</Link> / Service Areas / Iowa</p>
-    <h1>Professional carpet care<br/><em>across Iowa.</em></h1>
-    <p>Iowa Carpet Care provides carpet, upholstery, and area rug cleaning for residential and commercial properties across 20 major Iowa communities. Choose your city to explore local service information and available cleaning options.</p>
-    <div className="serviceAreasActions"><Link className="primaryBtn" href="/#contact">Request a Service Quote <span>↗</span></Link><a href="tel:+12282279301">Speak with our team · +1 (228) 227-9301</a></div>
-   </div>
-   <div className="stateLocationVisual">
-    <div className="stateVisualLabel"><span>IOWA</span><strong>20</strong><small>MAJOR COMMUNITIES</small></div>
-    <div className="stateVisualLines"><i/><i/><i/><i/><i/></div>
-    <div className="stateVisualCaption">LOCAL SERVICE INFORMATION<br/><b>Find your city below</b></div>
-   </div>
-  </section>
-  <section className="stateLocationIntro">
-   <div><div className="eyebrow"><span/> FIND LOCAL SERVICE INFORMATION</div><h2>Choose your city.<br/><em>Explore your options.</em></h2></div>
-   <p>Every property has different cleaning requirements. Select a city to review service categories, learn what to consider before booking, and contact Iowa Carpet Care to confirm availability for your address and requested service.</p>
-  </section>
-  <section className="stateCityDirectory" id="cities">
-   <div className="stateSectionHead"><div><div className="eyebrow"><span/> IOWA CITIES WE SERVE</div><h2>Explore our service areas</h2><p>Browse the 20 major Iowa cities in our service-area directory.</p></div><label className="stateCitySearch"><span>FIND YOUR CITY</span><input value={query} onChange={event=>setQuery(event.target.value)} placeholder="Search city name..." aria-label="Search Iowa cities"/></label></div>
-   <div className="stateCityGrid">{filtered.map((city,index)=><Link className="stateCityCard" href={`/locations/${slugifyCity(city)}`} key={city}><span className="stateCityNumber">{String(cities.indexOf(city)+1).padStart(2,"0")}</span><span className="stateCityCardText"><strong>{city}</strong><small>IOWA · CLEANING SERVICES</small></span><b>↗</b></Link>)}</div>
-   {filtered.length===0&&<p className="stateNoResults">No city matches “{query}”. Try another city name.</p>}
-  </section>
-  <section className="stateServiceOverview">
-   <div className="stateSectionHead"><div><div className="eyebrow"><span/> CLEANING SERVICES</div><h2>One service directory.<br/><em>Multiple ways to care for your space.</em></h2><p>Explore our core service categories and their dedicated cleaning options.</p></div></div>
-   <div className="stateServiceGrid">{services.map((service,index)=><article className="stateServiceCard" key={service.slug}><span className="stateServiceIndex">0{index+1}</span><div><h3>{service.title}</h3><p>{service.description}</p><Link href={`/services/${service.slug}`}>Explore service <b>↗</b></Link></div></article>)}</div>
-  </section>
-  <section className="stateCoverageBand"><div><div className="eyebrow"><span/> RESIDENTIAL &amp; COMMERCIAL</div><h2>Cleaning care for the spaces<br/><em>you live and work in.</em></h2><p>From household carpets and upholstered furniture to office flooring and customer-facing spaces, tell us about your property and the surfaces that need attention. We’ll discuss the service scope and confirm availability for your location.</p></div><Link className="primaryBtn" href="/#contact">Discuss Your Project <span>↗</span></Link></section>
-  <section className="stateLocationFaq"><div className="eyebrow"><span/> SERVICE AREA QUESTIONS</div><h2>Before you book</h2><details><summary>Which Iowa cities are included in the service-area directory?</summary><p>The directory currently features 20 major Iowa communities. Choose your city above to view its location page.</p></details><details><summary>Are all cleaning services available in every city?</summary><p>Our directory lists service options by city. Actual availability depends on your address, requested service, and scheduling. Contact us to confirm before booking.</p></details><details><summary>Can I request multiple cleaning services?</summary><p>Yes. Include all the carpets, rugs, furniture, and areas you want to discuss when you contact our team.</p></details></section>
+export default function ServiceAreasDirectory(){
+ const total=internationalCountries.reduce((n,c)=>n+c.regions.reduce((m,r)=>m+r.cities.length,0),0);
+ return <main className="globalAreasPage">
+  <section className="globalAreasHero"><div className="globalAreasHeroCopy"><div className="globalEyebrow"><span/> INTERNATIONAL SERVICE DIRECTORY</div><p className="globalBreadcrumb"><Link href="/">Home</Link> / Service Areas</p><h1>Professional cleaning.<br/><em>Across borders.</em></h1><p className="globalHeroLead">Explore Iowa Carpet Care’s international service-area directory across the United States, Canada, Australia, and the United Arab Emirates.</p><p className="globalHeroNote">Choose a country, explore its regions, and find the city page that matches your property location. Service availability is confirmed for each address before booking.</p><div className="globalHeroActions"><a className="globalPrimaryBtn" href="#countries">Explore service areas <span>↘</span></a><a className="globalTextLink" href="mailto:info@iowacarpetcare.com">Talk to our team ↗</a></div></div>
+  <div className="globalHeroPanel"><div className="globalPanelTop"><span>OUR SERVICE DIRECTORY</span><span>2026</span></div><div className="globalPanelMetric"><strong>04</strong><span>COUNTRY MARKETS</span></div><div className="globalPanelDivider"/><div className="globalPanelStats"><div><strong>{total}</strong><span>LISTED CITIES</span></div><div><strong>{internationalCountries.reduce((n,c)=>n+c.regions.length,0)}</strong><span>REGIONS</span></div></div><div className="globalPanelFoot">RESIDENTIAL · COMMERCIAL · FLOOR &amp; FABRIC CARE</div></div></section>
+  <section className="globalIntroBand"><div><div className="globalEyebrow"><span/> ONE BRAND · MULTIPLE MARKETS</div><h2>Find the right location<br/><em>for your cleaning needs.</em></h2></div><p>Our directory is organised by country, region, and city to make it easier to explore the services relevant to your property. Select your location to review cleaning options and send an enquiry. Our team will confirm local availability, scope, and scheduling before any booking is accepted.</p></section>
+  <section className="globalCountrySection" id="countries"><div className="globalSectionHeading"><div><div className="globalEyebrow"><span/> SELECT YOUR COUNTRY</div><h2>Explore our markets</h2><p>Start with a country to browse its regions and listed cities.</p></div><span className="globalSectionCount">01 — 04</span></div><div className="globalCountryGrid">{internationalCountries.map((c,i)=><Link href={`/service-areas/${c.slug}`} className="globalCountryCard" key={c.slug}><div className="globalCountryCardTop"><span className="globalFlag">{c.flag}</span><span className="globalCountryIndex">0{i+1}</span></div><h3>{c.name}</h3><p>{c.intro}</p><div className="globalCountryMeta"><span>{c.regions.length} REGIONS</span><span>{c.regions.reduce((n,r)=>n+r.cities.length,0)} CITIES</span></div><div className="globalCountryLink">Explore locations <b>↗</b></div></Link>)}</div></section>
+  <section className="globalServicesSection"><div className="globalEyebrow"><span/> CLEANING SERVICES</div><h2>Consistent service categories.<br/><em>Location-specific enquiries.</em></h2><p>Explore the core cleaning categories offered in our service directory. The right method depends on the material, condition, and requirements of each property.</p><div className="globalServiceGrid">{serviceData.map((s,i)=><article key={s.slug}><span>0{i+1}</span><div><h3>{s.title}</h3><p>{s.description}</p><Link href={`/services/${s.slug}`}>Explore service details ↗</Link></div></article>)}</div></section>
+  <section className="globalContactBand"><div><div className="globalEyebrow"><span/> LET’S DISCUSS YOUR LOCATION</div><h2>Have a property outside the listed cities?</h2><p>Send us your country, city, postal code, property type, and the cleaning service you need. We’ll review the details and confirm whether the requested location can be supported.</p></div><a className="globalPrimaryBtn" href="mailto:info@iowacarpetcare.com">Contact our team <span>↗</span></a></section>
  </main>;
 }
