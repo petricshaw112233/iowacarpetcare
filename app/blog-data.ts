@@ -1502,7 +1502,7 @@ export const blogArticles:BlogArticle[]=[
     {
       "heading": "Why do white salt marks sometimes come back?",
       "paragraphs": [
-        "Moisture can dissolve residue deeper in the carpet. As the carpet dries, some dissolved material may move back toward the surface, leaving a visible mark again. The Carpet and Rug Institute warns that cleaning products should be thoroughly rinsed because leftover residue can attract new soil. <a href='https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/'>Its carpet care guidance</a> explains careful spot treatment and rinsing.",
+        "Moisture can dissolve residue deeper in the carpet. As the carpet dries, some dissolved material may move back toward the surface, leaving a visible mark again. The Carpet and Rug Institute warns that cleaning products should be thoroughly rinsed because leftover residue can attract new soil. [Its carpet care guidance](https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/) explains careful spot treatment and rinsing.",
         "If the same white line returns after drying, the area covers a large entrance or staircase, or the carpet remains damp, stop repeating DIY treatments. More liquid can spread the residue or wet the backing. A professional assessment can determine whether controlled extraction is appropriate."
       ]
     },
@@ -1510,7 +1510,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "How can Iowa homes reduce winter carpet salt?",
       "paragraphs": [
         "Use sturdy walk-off mats outside and inside frequently used doors, and clean them before they become saturated with grit and moisture. A boot tray gives wet footwear a place to dry away from carpet. Vacuum entry areas more often during periods of snow and road treatment, especially where people turn or remove shoes.",
-        "Businesses should pay particular attention to entrances, corridors, and removable matting. The specialist publication <a href='https://cmmonline.com/articles/cold-weather-carpet-care'>Cleaning & Maintenance Management's cold-weather carpet care guidance</a> discusses capturing salt and soil at the door. For broader care options, see [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning)."
+        "Businesses should pay particular attention to entrances, corridors, and removable matting. The specialist publication [Cleaning & Maintenance Management's cold-weather carpet care guidance](https://cmmonline.com/articles/cold-weather-carpet-care) discusses capturing salt and soil at the door. For broader care options, see [Iowa Carpet Care's carpet cleaning service](/services/carpet-cleaning)."
       ]
     }
   ],
@@ -1557,7 +1557,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "What is carpet wicking?",
       "paragraphs": [
         "Wicking happens when moisture moves through carpet fibers and carries dissolved soil or stain material toward the surface as the carpet dries. A spill may have reached the carpet backing or padding, even when the visible mark looked small. Surface cleaning can improve the appearance temporarily, but material left lower in the carpet system may become visible again during drying.",
-        "The IICRC's carpet topics guidance describes wicking as the upward or outward movement of water-soluble material during drying. It is one explanation for a mark that seems to disappear while damp and return later. Read the <a href='https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Carpet-Topics.pdf'>IICRC carpet topics tip sheet</a> for additional background."
+        "The IICRC's carpet topics guidance describes wicking as the upward or outward movement of water-soluble material during drying. It is one explanation for a mark that seems to disappear while damp and return later. Read the [IICRC carpet topics tip sheet](https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Carpet-Topics.pdf) for additional background."
       ]
     },
     {
@@ -1625,7 +1625,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "What should you do immediately after a wine spill?",
       "paragraphs": [
         "Act promptly, but avoid rushing into a strong cleaning product. Lift any solid material gently and use a clean, dry, white absorbent cloth to blot liquid. Press from the outside of the spill toward the center so the wet area is less likely to spread. Replace the cloth section as it absorbs wine; do not rub or scrub the carpet pile.",
-        "Check the carpet manufacturer's care instructions before applying moisture. The Carpet and Rug Institute's wine spot guidance recommends prompt blotting, testing a solution in an inconspicuous area, and working gently from the edge toward the center. See its <a href='https://carpet-rug.org/spot-solver/wine/'>wine spot solver</a> for the full procedure."
+        "Check the carpet manufacturer's care instructions before applying moisture. The Carpet and Rug Institute's wine spot guidance recommends prompt blotting, testing a solution in an inconspicuous area, and working gently from the edge toward the center. See its [wine spot solver](https://carpet-rug.org/spot-solver/wine/) for the full procedure."
       ]
     },
     {
@@ -1693,7 +1693,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "What is the safest first response to a fresh blood spot?",
       "paragraphs": [
         "Use gloves and follow appropriate hygiene precautions when dealing with blood. For a small spill, gently lift excess material without pressing it farther into the pile. Blot liquid with a clean, white absorbent cloth; do not scrub. Avoid hot water or heat while you identify the carpet material and check the manufacturer's cleaning instructions.",
-        "The Carpet and Rug Institute's blood spot solver advises prompt blotting, testing a spot-removal solution in a hidden area, and rinsing with cold water after treatment. Follow the full instructions for the carpet type rather than relying on a generic household recipe. The reference is available at <a href='https://carpet-rug.org/spot-solver/blood/'>CRI's blood spot solver</a>."
+        "The Carpet and Rug Institute's blood spot solver advises prompt blotting, testing a spot-removal solution in a hidden area, and rinsing with cold water after treatment. Follow the full instructions for the carpet type rather than relying on a generic household recipe. The reference is available at [CRI's blood spot solver](https://carpet-rug.org/spot-solver/blood/)."
       ]
     },
     {
@@ -1829,7 +1829,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "Which parts of a building need extra carpet attention?",
       "paragraphs": [
         "Traffic does not spread evenly across a floor. Entrances, corridors, stairs, elevator approaches, desk aisles, reception areas, and routes to break rooms often collect more soil than corners or lightly used rooms. These concentrated paths can develop dark lanes, flattened pile, or visible debris sooner than the surrounding carpet.",
-        "The Carpet and Rug Institute recommends more frequent vacuuming in high-traffic areas and a planned routine for the rest of the carpet. Its <a href='https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/'>commercial carpet care guidance</a> is a useful starting point for facilities teams."
+        "The Carpet and Rug Institute recommends more frequent vacuuming in high-traffic areas and a planned routine for the rest of the carpet. Its [commercial carpet care guidance](https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/) is a useful starting point for facilities teams."
       ]
     },
     {
@@ -1965,7 +1965,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "What does rapid re-soiling look like?",
       "paragraphs": [
         "Rapid re-soiling occurs when carpet looks dirty again sooner than expected after cleaning. It may appear as grey traffic lanes, sticky-feeling fibers, or a general dull appearance in places where people walk most. The issue can affect a small treated area or a larger section of a room.",
-        "It is not always proof that the carpet was cleaned incorrectly. Outside soil, road salt, body oils, foot traffic, the carpet construction, and the drying environment can all contribute. The IICRC identifies several possible causes in its <a href='https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Carpet-Topics.pdf'>carpet topics guidance</a>."
+        "It is not always proof that the carpet was cleaned incorrectly. Outside soil, road salt, body oils, foot traffic, the carpet construction, and the drying environment can all contribute. The IICRC identifies several possible causes in its [carpet topics guidance](https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Carpet-Topics.pdf)."
       ]
     },
     {
@@ -2040,7 +2040,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "How should you choose a spot treatment?",
       "paragraphs": [
         "Use only a carpet-compatible product whose label covers the type of fiber and spot. Test it in an inconspicuous area first and check for color transfer or texture change. Apply a small amount as directed rather than pouring product onto the carpet. Avoid mixing different cleaners or using a stronger concentration to speed up removal.",
-        "The Carpet and Rug Institute provides a dedicated <a href='https://carpet-rug.org/spot-solver/food-stains-greasy/'>greasy food spot solver</a> with precautions for blotting, testing, and rinsing. Its advice is a useful reference, but the carpet label and product directions still matter."
+        "The Carpet and Rug Institute provides a dedicated [greasy food spot solver](https://carpet-rug.org/spot-solver/food-stains-greasy/) with precautions for blotting, testing, and rinsing. Its advice is a useful reference, but the carpet label and product directions still matter."
       ]
     },
     {
@@ -2108,7 +2108,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "What should you do before applying a product?",
       "paragraphs": [
         "Remove loose debris and blot liquid gently with a clean white absorbent cloth. Do not scrub or pour a solvent directly onto the carpet. Any product should be specifically suitable for the carpet fiber and used exactly as its label directs. Test in an inconspicuous area and inspect for color transfer or texture change before proceeding.",
-        "The Carpet and Rug Institute has separate guidance for <a href='https://carpet-rug.org/spot-solver/ink-india/'>India ink</a> and <a href='https://carpet-rug.org/spot-solver/ink-permanent/'>permanent ink</a>. Those pages explain why prompt action, testing, and careful product selection matter. They should not be treated as permission to use every listed agent on every carpet."
+        "The Carpet and Rug Institute has separate guidance for [India ink](https://carpet-rug.org/spot-solver/ink-india/) and [permanent ink](https://carpet-rug.org/spot-solver/ink-permanent/). Those pages explain why prompt action, testing, and careful product selection matter. They should not be treated as permission to use every listed agent on every carpet."
       ]
     },
     {
