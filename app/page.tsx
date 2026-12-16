@@ -69,8 +69,8 @@ export default function Home() {
         <div className="iccHeroGlow" aria-hidden="true" />
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
-          <h1>Bring your space<br />back to <em>fresh.</em></h1>
-          <p>Professional carpet, upholstery and area rug cleaning, with a considered approach to every surface and every space.</p>
+          <h1>Carpet, upholstery &amp; rug<br />cleaning in <em>Iowa.</em></h1>
+          <p>Professional carpet, upholstery and area rug cleaning for Iowa homes and businesses, with care shaped around each surface and its needs.</p>
           <div className="iccHeroActions">
             <a className="iccButton iccButtonPrimary" href="/contact-us">Request a free quote <span>↗</span></a>
             <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
