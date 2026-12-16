@@ -32,6 +32,12 @@ const blogSeoTitles: Record<string, string> = {
   "prepare-home-for-professional-carpet-cleaning": "Prepare for Professional Carpet Cleaning",
   "carpet-cleaning-move-in-move-out-checklist": "Carpet Cleaning Checklist for Moving",
   "what-to-expect-professional-carpet-cleaning-appointment": "What to Expect from Carpet Cleaning",
+  "iowa-winter-carpet-salt-and-mud-care": "Iowa Winter Carpet Care: Salt & Mud",
+  "carpet-pile-shading-vs-stains": "Carpet Pile Shading vs. Stains: Guide",
+  "carpet-cleaning-stairs-and-steps": "How to Clean Carpeted Stairs Safely",
+  "carpet-cleaning-before-open-house": "Carpet Cleaning Before a Home Showing",
+  "carpet-cleaning-for-home-renovation-dust": "Carpet Care After Renovation Dust",
+  "carpet-cleaning-for-rental-property-turnover": "Rental Property Carpet Cleaning Checklist",
 };
 export function generateStaticParams(){return blogArticles.map(article=>({slug:article.slug}));}
 export async function generateMetadata({params}:Props):Promise<Metadata>{
