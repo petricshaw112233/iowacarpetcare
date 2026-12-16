@@ -171,11 +171,11 @@ export default function Home() {
           <div className="iccEyebrow"><span /> PROUD TO BE IOWA CARPET CARE</div>
           <h2>Local focus.<br /><em>Personal attention.</em></h2>
           <p>Looking for carpet, upholstery or area rug cleaning in Iowa? Explore our service-area directory and contact us to discuss your location and cleaning needs.</p>
-          <Link className="iccButton iccButtonOutline" href="/service-areas">Explore Iowa service areas <span>↗</span></Link>
+          <Link className="iccButton iccButtonOutline" href="/locations">Explore Iowa service areas <span>↗</span></Link>
         </div>
         <div className="iccLocalPanel">
           <div className="iccLocalPanelTop"><span>IOWA</span><b>IA</b></div>
-          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs</strong><small>Residential &amp; commercial enquiries</small><Link href="/service-areas">View service areas ↗</Link></div>
+          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
         </div>
       </section>
 
