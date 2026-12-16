@@ -86,7 +86,8 @@ export default function Home() {
           <h1>Carpet, upholstery &amp; rug<br />cleaning in <em>Iowa.</em></h1>
           <p>Professional carpet, upholstery and area rug cleaning for Iowa homes and businesses, with care shaped around each surface and its needs.</p>
           <div className="iccHeroActions">
-            <a className="iccButton iccButtonPrimary" href="/contact-us">Request a free quote <span>↗</span></a>
+            <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free quote <span>↗</span></a>
+            <a className="iccHeroCall" href="tel:+12282279301">Call now: +1 (228) 227-9301</a>
             <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
           </div>
           <div className="iccHeroTrust">
