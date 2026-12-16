@@ -12,11 +12,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return { title: "Cleaning Services | Iowa Carpet Care" };
   const sub = slug.length > 1 ? service.subServices.find((item) => item.slug === slug[1]) : undefined;
   if (slug.length > 1 && !sub) return { title: "Cleaning Services | Iowa Carpet Care" };
-  const title = sub ? sub.title + " in Iowa | Iowa Carpet Care" : service.title + " in Iowa | Iowa Carpet Care";
+  const title = (sub ? sub.title : service.title) + " in Iowa | Iowa Carpet Care";
   const description = sub
-    ? sub.description + " Learn about " + sub.title.toLowerCase() + " in Iowa and discuss your property's cleaning needs with Iowa Carpet Care."
-    : "Explore " + service.title.toLowerCase() + " in Iowa for residential and commercial spaces. Learn about cleaning options and request service information from Iowa Carpet Care.";
-  return { title, description, alternates: { canonical: "/services/" + slug.join("/") } };
+    ? `${sub.title} in Iowa for homes and businesses. ${sub.description} Contact Iowa Carpet Care to discuss materials, condition, and service availability.`
+    : `${service.title} in Iowa for residential and commercial properties. ${service.description} Explore related services and request information from Iowa Carpet Care.`;
+  const canonical = "/services/" + slug.join("/");
+  return {
+    title,
+    description,
+    alternates: { canonical },
+    openGraph: {
+      type: "website",
+      title,
+      description,
+      url: "https://iowacarpetcare.com" + canonical,
+      siteName: "Iowa Carpet Care",
+      images: [{ url: service.image, alt: service.alt }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [service.image] },
+  };
 }
 export default async function ServicePage({params}:Props){const {slug}=await params;const service=findService(slug[0]);if(!service)notFound();const sub=slug.length>1?service.subServices.find(x=>x.slug===slug[1]):undefined;if(slug.length>1&&!sub)notFound();const isCarpet=service.slug==="carpet-cleaning";
 const isUpholstery=service.slug==="upholstery-cleaning";
