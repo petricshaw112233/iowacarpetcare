@@ -230,3 +230,19 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .serviceCareSection li:before{content:"✓";position:absolute;left:17px;top:15px;color:var(--icc-green);font-weight:900}
 @media(max-width:900px){.serviceOverviewGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.serviceProcessGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.serviceCareSection{grid-template-columns:1fr;gap:25px}}
 @media(max-width:600px){.serviceOverviewSection,.serviceProcessSection,.serviceCareSection{padding:58px 22px}.serviceOverviewGrid,.serviceProcessGrid{grid-template-columns:1fr}}
+
+
+/* Clear call and quote actions */
+.iccHeroCall{display:inline-flex;align-items:center;min-height:48px;padding:0 4px;color:#17624f;font-size:13px;font-weight:800;text-decoration:none}
+.iccHeroCall:hover,.servicePhoneLink:hover,.serviceCtaActions>a:not(.lightBtn):hover,.servicesIndexActions>a:not(.primaryBtn):hover{color:#a17b3e;text-decoration:underline;text-underline-offset:4px}
+.servicePhoneLink{display:inline-flex;align-items:center;color:#17624f;font-size:13px;font-weight:800;text-decoration:none}
+.servicePageActions{row-gap:14px}
+.serviceCtaActions,.servicesIndexActions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.serviceCtaActions>a:not(.lightBtn),.servicesIndexActions>a:not(.primaryBtn){color:#fff;font-size:13px;font-weight:800;text-decoration:none}
+.servicesIndexActions>a:not(.primaryBtn){color:#17624f}
+.contactFormActions{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.contactFormActions button{min-height:48px;padding:0 20px;border:0;border-radius:4px;font:800 12px Manrope,sans-serif;cursor:pointer}
+.contactSubmit{background:#17624f;color:#fff}
+.contactWhatsAppSubmit{background:#e9f1e9;color:#17624f;border:1px solid #cbdccd!important}
+.contactFormActions button:hover{filter:brightness(.96)}
+@media(max-width:600px){.iccHeroCall{min-height:42px}.serviceCtaActions,.servicesIndexActions{align-items:flex-start;flex-direction:column;gap:16px}.contactFormActions{flex-direction:column}.contactFormActions button{width:100%}}
