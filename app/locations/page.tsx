@@ -8,12 +8,12 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "Iowa Carpet Cleaning Service Areas | Iowa Carpet Care",
-  description: "Browse Iowa Carpet Care service areas across 20 Iowa cities. Explore carpet, upholstery, area rug and commercial cleaning information for your location.",
+  description: "Browse Iowa Carpet Care's listed service areas across 20 Iowa cities. Explore carpet, upholstery, area rug and commercial cleaning options, then confirm availability for your address.",
   alternates: { canonical: "/locations" },
   openGraph: {
     type: "website",
     title: "Iowa Carpet Cleaning Service Areas | Iowa Carpet Care",
-    description: "Browse Iowa Carpet Care service areas across 20 Iowa cities. Explore carpet, upholstery, area rug and commercial cleaning information.",
+    description: "Browse listed Iowa Carpet Care service areas across 20 Iowa cities, with carpet, upholstery, area rug and commercial cleaning information.",
     url: "https://iowacarpetcare.com/locations",
     siteName: "Iowa Carpet Care",
   },
