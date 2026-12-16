@@ -2764,6 +2764,344 @@ export const blogArticles:BlogArticle[]=[
     "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Professional cleaning worker operating commercial vacuum equipment in a furnished room."
   }
+],
+  ...[
+  {
+    "slug": "iowa-winter-carpet-salt-and-mud-care",
+    "title": "Iowa Winter Carpet Care: Salt, Mud, Moisture & Entryway Maintenance",
+    "category": "Carpet Cleaning",
+    "excerpt": "A practical Iowa winter guide to tracking road salt, grit and moisture indoors, handling fresh marks, and protecting carpet around busy entrances.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Iowa Carpet Care",
+      "Seasonal Maintenance"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "Iowa winter carpet care",
+    "secondaryKeywords": [
+      "road salt on carpet",
+      "winter carpet cleaning",
+      "muddy carpet entryway"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Cozy home entryway with carpet during winter care season",
+    "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Cleaning equipment used for carpet maintenance",
+    "sections": [
+      {
+        "heading": "Why winter traffic leaves different marks on carpet",
+        "paragraphs": [
+          "Iowa winter conditions can bring slush, wet soil, grit, and de-icing residue inside on shoes and pet paws. Entryways, hallways, stairs, and the paths between doors and living spaces often collect more tracked-in material than quieter rooms. The visible white mark may be residue, while darkening can also come from soil, moisture, or worn pile; appearance alone does not identify the cause.",
+          "A useful first step is to reduce what reaches the carpet: place washable mats at entrances, keep them clean, and remove outdoor shoes where practical. Avoid letting wet mats sit against carpet or flooring without checking the manufacturer's advice."
+        ]
+      },
+      {
+        "heading": "Respond to fresh salt, slush, and muddy spots carefully",
+        "paragraphs": [
+          "Pick up loose grit without grinding it into the pile. For a fresh wet spill, blot with a clean, absorbent, white cloth; avoid aggressive rubbing and do not flood the carpet with water. Follow the carpet maker's spot-cleaning instructions and test any labelled carpet product in an inconspicuous place first.",
+          "Salt residue can be difficult to remove if a treatment is unsuitable or leaves detergent behind. Do not mix household chemicals, use bleach, or assume every carpet fiber can tolerate the same solution. If the mark spreads, color transfers, or the carpet remains damp, stop and seek a material-appropriate assessment."
+        ]
+      },
+      {
+        "heading": "Manage moisture and avoid residue",
+        "paragraphs": [
+          "Drying depends on how much moisture entered the carpet, room conditions, airflow, and the construction beneath it. Keep people away from a wet area where practical, improve ordinary ventilation, and avoid placing furniture back onto damp carpet unless the cleaning instructions allow it. Persistent dampness, a musty smell, or water that reached the backing or subfloor calls for prompt professional assessment rather than repeated surface scrubbing.",
+          "Vacuum once the carpet is fully dry and the equipment is suitable for its pile. For deeper soil or widespread winter traffic marks, compare professional options through [carpet cleaning](/services/carpet-cleaning) rather than repeatedly applying spot products."
+        ]
+      },
+      {
+        "heading": "When a professional cleaning assessment makes sense",
+        "paragraphs": [
+          "Consider an assessment when traffic lanes remain visibly soiled, residue returns after a careful spot treatment, several rooms have accumulated winter soil, or a previous cleaner left the carpet sticky or damp. Share the fiber type if known, the affected areas, any products used, and whether moisture reached the backing.",
+          "See [how often carpet should be professionally cleaned](/blog/how-often-should-you-clean-carpet), [why carpet gets dirty again after cleaning](/blog/why-carpet-gets-dirty-again-after-cleaning), and [how to prepare for a professional carpet cleaning appointment](/blog/prepare-home-for-professional-carpet-cleaning)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carpet-pile-shading-vs-stains",
+    "title": "Carpet Pile Shading vs. Stains: How to Tell What You’re Seeing",
+    "category": "Carpet Cleaning",
+    "excerpt": "Learn why carpet can look light, dark, or patchy from different angles, how pile direction differs from a stain, and when to avoid DIY treatment.",
+    "readTime": "6 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Appearance",
+      "Care Guide"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "carpet pile shading vs stains",
+    "secondaryKeywords": [
+      "carpet looks darker from one direction",
+      "carpet shading marks",
+      "carpet stains identification"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet texture showing pile and surface appearance",
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet being vacuumed to manage everyday surface soil",
+    "sections": [
+      {
+        "heading": "Why carpet can change appearance with viewing angle",
+        "paragraphs": [
+          "Some cut-pile carpets show light and dark areas as the pile bends in different directions. Light reflects differently from upright and flattened fibers, so a footprint, vacuum line, or furniture path can look like a stain even when the color has not changed. This effect is often called pile shading or tracking.",
+          "The effect may become more noticeable after walking across the carpet or moving furniture. It is not automatically a sign that the carpet is dirty, damaged, or incorrectly cleaned. Fiber, pile construction, lighting, and wear influence how visible it becomes."
+        ]
+      },
+      {
+        "heading": "Clues that may help distinguish shading from a spill",
+        "paragraphs": [
+          "Look at the area from more than one direction and under ordinary room lighting. If the apparent light-dark pattern changes as you view it from different angles or gently move the pile with a clean hand, pile direction may be contributing. A true spill or residue can remain in the same location, though appearance alone cannot confirm the cause.",
+          "Avoid scraping, brushing hard, or applying stain remover just because a patch looks darker. If the area feels sticky, has an odor, or followed a known spill, it may need a different response."
+        ]
+      },
+      {
+        "heading": "What to do before trying a cleaning product",
+        "paragraphs": [
+          "Vacuum using a setting appropriate for the carpet and check the manufacturer's care instructions. For a known fresh spill, blot carefully and use only a product labelled for that carpet type. Test in a hidden area and stop if color transfer, texture change, or spreading occurs.",
+          "If the patch is persistent or you cannot identify its cause, a professional can inspect the carpet and discuss realistic options. Read [why carpet still looks dirty after vacuuming](/blog/carpet-still-dirty-after-vacuuming) and [how to choose a carpet cleaning company](/blog/how-to-choose-carpet-cleaning-company)."
+        ]
+      },
+      {
+        "heading": "Cleaning cannot reverse every appearance change",
+        "paragraphs": [
+          "Cleaning may remove soil or residue, but it cannot restore pile that has permanently worn down, reverse fading, or guarantee that shading will disappear. A careful assessment separates removable soil from appearance changes caused by construction, traffic, or age.",
+          "Explore [professional carpet cleaning](/services/carpet-cleaning) and share where the marks appear, how long they have been present, and whether they change with viewing direction."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carpet-cleaning-stairs-and-steps",
+    "title": "How to Care for Carpeted Stairs: Vacuuming, Traffic Wear & Cleaning",
+    "category": "Carpet Cleaning",
+    "excerpt": "Practical advice for maintaining carpeted stairs, managing concentrated foot traffic, and cleaning safely around edges, corners, and narrow steps.",
+    "readTime": "6 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Maintenance",
+      "Stairs"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "carpeted stairs cleaning",
+    "secondaryKeywords": [
+      "how to clean carpet stairs",
+      "carpet stairs vacuuming",
+      "stair carpet traffic wear"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpeted home interior illustrating stair and floor care",
+    "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Routine vacuuming as part of carpet maintenance",
+    "sections": [
+      {
+        "heading": "Why stairs collect concentrated soil and wear",
+        "paragraphs": [
+          "Stairs concentrate foot traffic into a narrow path. The tread edges, nosing, corners, and landings may collect grit and lint, while the pile can flatten where people step most often. Dark areas may be soil, shadow, pile direction, or wear, so inspect before treating them as stains.",
+          "Regular maintenance can help reduce loose soil, but no cleaning routine can reverse carpet fiber loss or repair loose installation. Check for movement, exposed edges, fraying, or trip hazards before using equipment."
+        ]
+      },
+      {
+        "heading": "Vacuum stairs with attention to safety",
+        "paragraphs": [
+          "Use an appropriate stair or upholstery attachment if your vacuum is difficult to control on steps. Keep the machine and cord positioned so they do not create a fall hazard, and work from a stable stance. Follow the vacuum maker's instructions for stair use and avoid carrying a heavy unit in a way that blocks your balance.",
+          "Move slowly across the tread, corners, and visible edges, but do not pull at loose fibers or force a rotating brush into delicate pile. If a stair carpet is loose or damaged, address the installation concern before deep cleaning."
+        ]
+      },
+      {
+        "heading": "Handle spills and marks without over-wetting",
+        "paragraphs": [
+          "Blot fresh liquid with a clean white cloth and work carefully to avoid pushing it toward the carpet edge or beneath the stair covering. Use manufacturer-approved spot care, test first, and never mix cleaners. Stairs can be harder to dry evenly because airflow and access vary.",
+          "Avoid saturating the tread or riser. Excess moisture can remain in carpet backing or nearby materials even after the surface feels dry. Persistent dampness, spreading stains, or odors are reasons to stop and ask for an assessment."
+        ]
+      },
+      {
+        "heading": "When to arrange professional stair cleaning",
+        "paragraphs": [
+          "A professional assessment may help when stair traffic lanes remain soiled after routine vacuuming, spots recur, or the stairs connect to a larger carpeted area needing care. Ask how the method will handle narrow treads, edges, and drying access.",
+          "For a broader cleaning plan, review [high-traffic carpet cleaning](/blog/high-traffic-area-carpet-cleaning-guide), [carpet cleaning](/services/carpet-cleaning), and [what to expect at a professional carpet cleaning appointment](/blog/what-to-expect-professional-carpet-cleaning-appointment)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carpet-cleaning-before-open-house",
+    "title": "Carpet Cleaning Before a Home Showing: A Practical Seller’s Checklist",
+    "category": "Residential Carpet Cleaning",
+    "excerpt": "Plan carpet care before a home showing by checking stains, traffic areas, furniture access, drying time, and realistic expectations for older carpet.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Home Sale",
+      "Residential"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial Investigation",
+    "primaryKeyword": "carpet cleaning before home showing",
+    "secondaryKeywords": [
+      "clean carpet before selling house",
+      "carpet cleaning before open house",
+      "home staging carpet care"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Clean living room carpet in a staged home",
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet vacuuming before a home viewing",
+    "sections": [
+      {
+        "heading": "Start with a realistic carpet inspection",
+        "paragraphs": [
+          "Walk through the home in daylight and note entryways, hallways, stairs, living areas, and rooms where furniture has been moved. Identify visible spills, pet-related spots, odors, flattened pile, and areas that look different from other sections. Carpet appearance can reflect soil, pile shading, wear, fading, or previous treatment; cleaning will not correct every condition.",
+          "Check care labels or manufacturer guidance where available. If the carpet is old, fragile, loose, or has unexplained moisture or odor, seek advice before applying a DIY product or arranging a wet cleaning method."
+        ]
+      },
+      {
+        "heading": "Choose timing around the showing date",
+        "paragraphs": [
+          "Ask the cleaner about the proposed method, likely drying conditions, room access, and what must be moved or protected. Actual drying time depends on carpet construction, moisture used, airflow, temperature, and the condition beneath the carpet; do not schedule a showing based on an assumed universal number of hours.",
+          "Allow time to inspect the result while the carpet is dry. If furniture or rugs will be returned, follow the cleaning instructions for protective tabs, blocks, or other precautions so finishes do not transfer to damp carpet."
+        ]
+      },
+      {
+        "heading": "Prepare rooms and communicate problem areas",
+        "paragraphs": [
+          "Remove small items, toys, loose decor, and breakables from the work area. Tell the provider about heavy furniture, known spills, pet accidents, previous spot products, and any areas that should not be wet cleaned. Do not promise buyers that a stain or odor will disappear unless the outcome is confirmed after treatment.",
+          "Use the [home preparation checklist](/blog/prepare-home-for-professional-carpet-cleaning) and [move-in/move-out carpet cleaning checklist](/blog/carpet-cleaning-move-in-move-out-checklist) to organize access and expectations."
+        ]
+      },
+      {
+        "heading": "What professional cleaning can and cannot improve",
+        "paragraphs": [
+          "Cleaning can help remove soil and some removable stains, but it cannot repair worn pile, fading, carpet ripples, or damage to backing. A provider should explain the limitations they can identify during inspection rather than guarantee a result for every spot.",
+          "For an estimate and discussion of the areas you want cleaned, visit [carpet cleaning services](/services/carpet-cleaning) or [contact Iowa Carpet Care](/contact-us). Share the showing date, rooms, and visible concerns so scheduling and scope can be discussed."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carpet-cleaning-for-home-renovation-dust",
+    "title": "Carpet Care After Renovation: Fine Dust, Debris & When to Clean",
+    "category": "Residential Carpet Cleaning",
+    "excerpt": "How to protect carpet during home improvement work, remove loose renovation debris carefully, and decide when post-project professional cleaning is appropriate.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Renovation",
+      "Carpet Maintenance"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "carpet cleaning after renovation dust",
+    "secondaryKeywords": [
+      "fine dust on carpet after remodeling",
+      "protect carpet during renovation",
+      "post renovation carpet care"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet surface in a residential room after home improvement",
+    "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Vacuuming carpet to remove dry soil",
+    "sections": [
+      {
+        "heading": "Prevent renovation debris from reaching carpet",
+        "paragraphs": [
+          "Fine dust, drywall residue, sawdust, paint particles, and foot traffic can settle into carpet during remodeling. The best protection is to keep work zones separated, cover carpet with a suitable protective material designed for the project, secure it to prevent movement, and remove protection carefully so debris is not shaken onto the pile.",
+          "Do not assume ordinary plastic sheeting is appropriate for every situation; trapped moisture, slipping, or adhesive transfer can create additional problems. Follow contractor and flooring-maker guidance and inspect protection regularly."
+        ]
+      },
+      {
+        "heading": "Remove loose debris before wet cleaning",
+        "paragraphs": [
+          "Once the work is complete, pick up larger debris carefully and use a vacuum appropriate for the material and carpet. If the debris may include hazardous construction dust, sharp fragments, or substances requiring specialist cleanup, do not use a household vacuum; follow the contractor's safety guidance and arrange suitable removal.",
+          "Avoid rubbing powder or grit into the fibers and do not wet unknown residues. Water can make some materials harder to remove or spread them further. If paint, adhesive, plaster, or chemical residue is present, identify the substance and consult its cleanup instructions before treating the carpet."
+        ]
+      },
+      {
+        "heading": "Inspect for fine soil, spots, and moisture",
+        "paragraphs": [
+          "Check traffic paths, edges of protective coverings, and rooms used as access routes. Renovation dust can be distributed widely, while isolated marks may be paint, adhesive, or tracked-in soil and need different treatment. Document the areas and any products already used.",
+          "If carpet or underlay became wet during the project, make sure the source is resolved and the materials are assessed. Do not cover damp carpet with furniture or rugs. Persistent moisture or a musty smell requires prompt attention."
+        ]
+      },
+      {
+        "heading": "Plan post-project cleaning with clear expectations",
+        "paragraphs": [
+          "Professional cleaning may be appropriate after ordinary dry debris has been safely removed and the renovation is finished. Tell the provider what work was completed, which materials may have landed on the carpet, and whether any cleaning chemicals or protective tapes were used.",
+          "Read [carpet cleaning after home renovation](/blog/carpet-cleaning-after-home-renovation) for project-specific considerations, [how to prepare for professional cleaning](/blog/prepare-home-for-professional-carpet-cleaning), and explore [carpet cleaning service options](/services/carpet-cleaning)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carpet-cleaning-for-rental-property-turnover",
+    "title": "Rental Property Carpet Turnover: Inspection, Cleaning & Documentation",
+    "category": "Residential Carpet Cleaning",
+    "excerpt": "A practical guide for landlords and property managers to inspect carpet between tenants, distinguish soil from damage, plan cleaning, and document condition fairly.",
+    "readTime": "8 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Rental Properties",
+      "Turnover"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial Investigation",
+    "primaryKeyword": "rental property carpet cleaning turnover",
+    "secondaryKeywords": [
+      "apartment carpet cleaning between tenants",
+      "landlord carpet inspection",
+      "rental carpet cleaning checklist"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpeted rental living room ready for inspection",
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet maintenance during a property turnover",
+    "sections": [
+      {
+        "heading": "Inspect carpet condition before deciding what work is needed",
+        "paragraphs": [
+          "Walk each room and record visible soil, stains, odors, traffic lanes, seams, loose edges, ripples, and areas of flattened pile. Take dated photos and compare them with move-in documentation where available. Cleaning need, wear, and damage are different issues and should not be treated as interchangeable.",
+          "Check carpet age, manufacturer care instructions, previous cleaning history, and whether any areas were exposed to water or pet accidents. A stain may be removable soil, a dye change, or permanent damage; an inspection helps set realistic expectations."
+        ]
+      },
+      {
+        "heading": "Build a room-by-room turnover plan",
+        "paragraphs": [
+          "List rooms, approximate sizes, stairs, hallways, closets, and any furniture or access constraints. Note which areas need routine vacuuming, spot treatment, or a professional assessment. Coordinate cleaning with repairs, painting, maintenance, and tenant move-in so carpet is not immediately exposed to fresh dust or heavy traffic.",
+          "If several units or shared corridors need attention, discuss a consistent process and record the work completed for each property. For commercial or multi-property enquiries, scope and scheduling should be confirmed rather than assumed."
+        ]
+      },
+      {
+        "heading": "Communicate stains, odors, and prior treatments",
+        "paragraphs": [
+          "Tell the cleaning provider about pet accidents, food or beverage spills, unknown marks, odors, and products already applied. Overlapping chemicals or repeated wet treatments can complicate removal and may affect carpet or backing. Keep product names or photos of labels when possible.",
+          "Do not promise tenants or owners that all stains, odors, or wear will disappear. Cleaning may improve removable soil; permanent discoloration, worn fibers, or damaged backing may remain and could require a different decision."
+        ]
+      },
+      {
+        "heading": "Document the result and plan next steps",
+        "paragraphs": [
+          "After cleaning and drying, inspect the carpet again under normal lighting. Record remaining concerns and follow the provider's instructions about ventilation, furniture placement, and when the rooms can be used. Keep invoices or service records with the property documentation.",
+          "Use the [move-in/move-out carpet checklist](/blog/carpet-cleaning-move-in-move-out-checklist), [commercial carpet quote checklist](/blog/commercial-carpet-cleaning-quote-checklist), and [carpet cleaning service page](/services/carpet-cleaning) to discuss scope. For a quote, include property type, city or ZIP, unit count, and the rooms needing care."
+        ]
+      }
+    ]
+  }
 ]
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
