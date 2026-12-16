@@ -6,7 +6,8 @@ import { serviceData } from "../services-data";
 
 export const metadata: Metadata = {
   title: "Carpet, Upholstery & Area Rug Cleaning Services | Iowa Carpet Care",
-  description: "Explore carpet cleaning, upholstery cleaning, and area rug cleaning options from Iowa Carpet Care. Compare service types and find the right care for your space."
+  description: "Explore carpet cleaning, upholstery cleaning, and area rug cleaning options from Iowa Carpet Care. Compare service types and find the right care for your space.",
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesIndex() {
