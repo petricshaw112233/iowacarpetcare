@@ -74,6 +74,103 @@ const guideParagraphs=isCarpet?[
 "Spills and pet accidents can affect more than the visible surface, depending on the rug's pile and backing. Explain what caused the mark, how long it has been present, and whether a household product has already been used. Previous treatments can change how a stain responds, so sharing that history is more useful than trying several products at home.",
 "For everyday maintenance, vacuum in a way that suits the rug's pile and construction, rotate it when appropriate to distribute wear, and use a rug pad recommended for the floor and rug type. Blot fresh spills carefully and avoid aggressive scrubbing, excess moisture, or untested chemicals."
 ];
+if (sub) {
+  const focusedGuides: Record<string, string[]> = {
+    "residential-carpet-cleaning": [
+      "Residential carpet cleaning enquiries often involve living rooms, bedrooms, stairs, hallways, and family spaces. Before arranging service, make a note of the rooms involved, approximate carpeted area, fiber type if known, and the places where everyday foot traffic is most noticeable.",
+      "Households may have different concerns, including tracked-in soil, food and drink spills, pet accidents, or visible traffic lanes. Explain what caused each mark, how long it has been present, and whether you have already used a spot cleaner. Previous products can affect how a stain responds.",
+      "Prepare by moving small breakable items and personal belongings from the areas being discussed, securing pets, and following any preparation instructions provided when the service is arranged. Keep manufacturer care instructions available and avoid applying additional chemicals immediately before a professional assessment.",
+      "Cleaning outcomes vary with carpet fiber, backing, age, wear, stain source, and previous treatment. Some discoloration, fading, or physical damage cannot be reversed by cleaning, so identify these areas before service and agree on realistic expectations."
+    ],
+    "commercial-carpet-cleaning": [
+      "Commercial carpet cleaning needs depend on the type of workplace, carpeted floor area, daily foot traffic, access arrangements, and business operating hours. Offices, reception areas, corridors, meeting rooms, and customer-facing spaces can have different cleaning priorities.",
+      "When requesting information, share the approximate square footage, number of rooms or floors, carpet condition, access restrictions, and whether the work needs to be planned around staff or customers. Identify high-traffic lanes and any visible spills or recurring concerns.",
+      "A practical service discussion should cover the areas included, furniture or equipment that may need moving, entry arrangements, and the timing that works for the business. Do not assume every commercial carpet or backing can use the same cleaning method.",
+      "Drying expectations and results depend on the carpet construction, soil level, cleaning process, ventilation, and indoor conditions. Discuss access and re-entry expectations before arranging work, especially in spaces that need to remain operational."
+    ],
+    "pet-stain-and-odor-treatment": [
+      "Pet accidents can affect carpet pile, backing, and sometimes the material beneath the carpet. The visible spot does not always show the full extent of the affected area, particularly when liquid has spread or a previous treatment has changed the appearance.",
+      "Share whether the accident is recent or recurring, the approximate location, the type of pet accident if known, and whether you have used enzyme cleaners, deodorizers, or other products. Avoid layering multiple household chemicals because residues can complicate further treatment.",
+      "Odor treatment depends on the source, how far it has penetrated, the carpet and backing materials, and whether the affected area has dried or been treated before. A surface clean may not resolve an issue that has reached the backing or subfloor.",
+      "No service can promise complete removal in every case. Persistent odor, discoloration, or damaged backing may require additional assessment. Point out all known affected areas so the scope and realistic expectations can be discussed."
+    ],
+    "carpet-spot-and-stain-treatment": [
+      "Carpet spot and stain treatment starts with identifying the substance, carpet fiber, and age of the mark. Food, drinks, oils, ink, mud, and other spills can respond differently, so the source of a stain is useful information when known.",
+      "Blot fresh liquid spills gently with a clean, absorbent cloth rather than rubbing. Avoid hot water, aggressive brushing, or combining cleaning products unless the carpet manufacturer specifically recommends them. Record any product already applied.",
+      "Older stains may have bonded with fibers, altered carpet dye, or attracted soil after an earlier cleaning attempt. Some marks are permanent discoloration rather than removable soil, so an assessment should distinguish cleaning opportunities from fiber or dye damage.",
+      "Share a photograph, the approximate date of the spill, the substance involved, and any previous treatment. These details help the team discuss appropriate options and avoid promising that every stain can be completely removed."
+    ],
+    "deep-carpet-cleaning": [
+      "Deep carpet cleaning is often considered when routine vacuuming no longer addresses embedded soil, traffic lanes, or a general buildup in frequently used rooms. The carpet's fiber, pile, backing, and condition should be identified before selecting a cleaning approach.",
+      "Describe the areas that receive the most foot traffic, the approximate age of the carpet, visible spots, pet-related concerns, and any previous professional or rental-machine cleaning. Residue from earlier products can affect the next cleaning process.",
+      "Preparation may include removing small items, clearing access to the carpeted rooms, and identifying furniture that cannot be moved. Follow the instructions provided for your specific appointment rather than assuming all rooms require the same preparation.",
+      "A deeper clean can address some embedded soil, but it cannot restore worn pile, reverse fading, or repair damaged fibers. Results and drying time depend on the material, soil level, method, ventilation, and indoor conditions."
+    ],
+    "sofa-cleaning": [
+      "Sofas collect everyday dust, body oils, food crumbs, pet hair, and spills across seat cushions, arms, backs, and seams. Fabric type and manufacturer care instructions determine which cleaning options should be considered.",
+      "Check the upholstery care code and share it when requesting service. Codes such as W, S, WS, or X indicate different care limitations; a method suitable for water-cleanable fabric may be unsuitable for solvent-only or vacuum-only materials.",
+      "Before service, remove loose items, point out stains and heavily used cushions, and explain any products already applied. Avoid saturating cushions or using a general household cleaner without confirming it is suitable for the fabric.",
+      "Cleaning can improve some removable soil and marks, but it cannot reverse fabric fading, abrasion, pilling, weakened seams, or permanent dye changes. Results depend on the textile, stain history, and previous care."
+    ],
+    "sectional-couch-cleaning": [
+      "Sectional couches contain multiple seating sections, cushions, corners, and fabric panels. Their size and layout can make it useful to plan the work by section and identify the cushions or contact areas that receive the most use.",
+      "Share the sectional configuration, approximate dimensions, number of seats, fabric or care-code information, and whether cushions are fixed or removable. Mention access constraints such as narrow hallways, stairs, or limited room around the furniture.",
+      "Identify spills, pet-related marks, body-oil buildup, and any previous spot treatments. Different panels may have different levels of wear or staining, and the same product should not be applied to every fabric without checking its care instructions.",
+      "Cleaning results depend on fabric construction, dye stability, cushion condition, and stain history. Discuss any delicate trims, leather sections, decorative finishes, or manufacturer restrictions before arranging service."
+    ],
+    "armchair-and-chair-cleaning": [
+      "Armchairs and upholstered chairs can collect soil on armrests, seat pads, headrests, and the areas where hands make regular contact. The frame style, fabric, seams, and cushion construction all influence how the item should be cared for.",
+      "List the number and type of chairs, identify the upholstery material or care code if available, and point out stains, worn areas, or loose trim. Accent chairs and older pieces may have delicate finishes that need to be discussed in advance.",
+      "Vacuum loose dust with a suitable upholstery attachment only when the fabric instructions allow it. Avoid soaking the seat or applying household stain removers before confirming they are compatible with the textile.",
+      "Some marks may be permanent because of dye loss, abrasion, or fabric wear rather than removable soil. Share the item's age and any previous cleaning attempts so expectations can be discussed before service."
+    ],
+    "dining-chair-cleaning": [
+      "Dining chair upholstery is exposed to food crumbs, drink spills, cooking oils, and frequent contact. Seat pads and chair backs may be made from different materials, so identify whether the chairs are fabric, leather, vinyl, or a combination before discussing cleaning.",
+      "Count the chairs, describe whether the seats are fixed or removable, and share any available fabric label or manufacturer care code. Point out the specific stains and explain whether they are recent, dried, or have been treated with a household product.",
+      "For fresh spills, gently remove loose food and blot liquid without rubbing it into the upholstery. Avoid using dish soap, bleach, or multipurpose sprays unless the chair manufacturer confirms they are suitable for the material.",
+      "Older food stains, oil marks, dye transfer, and worn fabric can respond differently. Cleaning cannot repair cracked coatings, frayed seams, or permanent discoloration, so mention any damage as well as the visible spots."
+    ],
+    "mattress-cleaning": [
+      "Mattress cleaning enquiries can involve surface dust, accidental spills, and general freshness concerns. Mattress covers, ticking, foam, latex, springs, and specialty finishes have different care requirements, so identify the mattress type and check its manufacturer instructions first.",
+      "Explain the issue you want addressed, whether the mattress has a removable washable protector, and whether any liquid has penetrated beyond the surface. Mention previous spot treatments or products because moisture and residues can affect later care.",
+      "Avoid over-wetting a mattress or applying strong household chemicals. Excess moisture may be difficult to remove from layered materials and can create drying concerns. Follow the manufacturer's guidance and any preparation instructions provided for the service.",
+      "Not every stain or odor can be removed, particularly if it has penetrated internal layers or caused permanent discoloration. Cleaning should not be presented as a substitute for manufacturer-approved sanitation or repair where those are needed."
+    ],
+    "everyday-area-rug-cleaning": [
+      "Everyday area rugs vary in size, pile, fiber, backing, and construction. Rugs placed near entrances, under dining tables, or in living rooms can collect different types of grit, spills, and tracked-in soil.",
+      "Share the rug dimensions, fiber label if available, backing type, and the floor surface beneath it. Mention whether the rug has fringe, a non-slip backing, color changes, or a history of pet accidents.",
+      "Routine care may include vacuuming with a setting suitable for the pile, rotating the rug when appropriate, and blotting fresh spills carefully. Avoid soaking the rug or applying untested chemicals, especially when the fiber and dye stability are unknown.",
+      "Cleaning options depend on fiber, construction, backing, dye stability, and condition. Some rugs may need specialist assessment, and cleaning cannot reverse sun fading, worn pile, or damage to the backing."
+    ],
+    "oriental-and-persian-rug-cleaning": [
+      "Oriental and Persian rugs can be hand-knotted, handwoven, or machine-made, and may use wool, silk, cotton, synthetic fibers, or blends. Knotting, dyes, fringe, age, and previous repairs are important details when considering cleaning.",
+      "Share any information about the rug's origin, fiber, dimensions, age, and care history. If the rug has loose fringe, color bleeding, fading, moth damage, or previous repairs, point these out before any cleaning method is selected.",
+      "Avoid spot-cleaning an unfamiliar rug with household products. Some dyes can bleed or change when exposed to moisture or unsuitable chemicals, and aggressive brushing can damage pile or fringe. Follow specialist advice for valuable or fragile pieces.",
+      "A careful assessment should consider dye stability, fiber sensitivity, backing, and structural condition. Cleaning may improve removable soil but cannot restore lost color, repair worn knots, or reverse damage from earlier treatments."
+    ],
+    "wool-rug-cleaning": [
+      "Wool is a natural fiber with characteristics that differ from many synthetic rug materials. Pile construction, yarn quality, dyes, backing, and the rug's age all affect how it responds to moisture, agitation, and cleaning products.",
+      "Share the rug's dimensions, whether it is wool or a wool blend, any care label, and concerns such as spills, pet accidents, color changes, or fringe wear. Mention previous cleaning attempts and any known dye bleeding.",
+      "Avoid high heat, harsh alkaline products, vigorous scrubbing, and excess moisture unless a qualified specialist has confirmed they are appropriate. For valuable, handwoven, or older wool rugs, request an assessment before applying any spot treatment.",
+      "Cleaning outcomes depend on fiber condition, dye stability, backing, and the source of the stain. Shrinkage, dye migration, and texture changes are risks when unsuitable methods are used, so care instructions and material assessment matter."
+    ],
+    "synthetic-rug-cleaning": [
+      "Synthetic rugs may use polypropylene, polyester, nylon, or blended fibers, but pile construction, backing, dyes, and adhesives still vary. The fiber label is useful because not every synthetic rug has the same cleaning limits.",
+      "Share the rug's dimensions, fiber information, backing type, and the location of spots or high-traffic soil. Note whether the rug has a rubberized or non-slip backing, which may have its own care restrictions.",
+      "Vacuum with a setting appropriate for the pile and blot fresh spills promptly. Avoid aggressive scrubbing, excessive heat, or strong chemicals that could affect dyes, backing, or adhesives even when the face fiber is synthetic.",
+      "Cleaning options depend on the rug's construction and condition, not only the face fiber. Heat sensitivity, backing deterioration, dye transfer, and previous treatments can affect the result and should be discussed beforehand."
+    ],
+    "rug-stain-and-odor-treatment": [
+      "Rug stains and odors can originate from food, drinks, pets, soil, or products previously used on the rug. A visible mark may be limited to the pile or may have reached the backing, depending on the spill and rug construction.",
+      "Describe what caused the issue, when it happened, whether the area is still damp, and what products have already been applied. Share the rug fiber, backing, dimensions, and any available care instructions.",
+      "Blot fresh liquid gently and avoid rubbing, soaking, or mixing cleaning products. Natural fibers, unstable dyes, delicate fringe, and older rugs may be particularly sensitive to household stain removers.",
+      "Odor and stain results depend on the source, age, fiber, backing, and previous treatment. Some discoloration or odor may be permanent or may require further assessment; no complete-removal guarantee should be assumed."
+    ]
+  };
+  const focusedCopy = focusedGuides[sub.slug];
+  if (focusedCopy) guideParagraphs.splice(0, guideParagraphs.length, ...focusedCopy);
+}
+
 const faqItems=[
 {q:"How do I choose the right "+(sub?.title??service.title)+" option?",a:"Start with the surface or item that needs attention, its material, the size of the area, and the issue you want addressed. Share any care-label details and describe stains or previous treatments so the service can be discussed accurately."},
 {q:"Should I mention stains or previous cleaning attempts?",a:"Yes. Tell us what caused the stain if known, when it happened, and which products or methods have already been tried. This information helps set appropriate expectations and avoid unsuitable repeat treatments."},
