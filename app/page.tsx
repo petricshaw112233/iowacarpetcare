@@ -1,6 +1,20 @@
 import Link from "next/link";
 import SiteHeader from "./components/site-header";
 import SiteFooter from "./components/site-footer";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
+  description: "Looking for carpet cleaning in Iowa? Explore residential and commercial carpet, upholstery and area rug cleaning. Contact Iowa Carpet Care for a quote.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
+    description: "Residential and commercial carpet, upholstery and area rug cleaning information for Iowa homes and businesses.",
+    url: "https://iowacarpetcare.com/",
+    siteName: "Iowa Carpet Care",
+  },
+};
 
 const services = [
   {
