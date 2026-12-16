@@ -25,7 +25,7 @@ const blogSeoTitles: Record<string, string> = {
   "carpet-vs-area-rug-cleaning": "Carpet vs. Area Rug Cleaning",
   "professional-carpet-cleaning-vs-rental-machine": "Professional Cleaning vs. Rental Machines",
   "how-to-choose-carpet-cleaning-company": "Choose a Carpet Cleaner: 9 Questions",
-  "commercial-carpet-cleaning-quote-checklist": "Commercial Carpet Cleaning Quote Checklist",
+  "commercial-carpet-cleaning-quote-checklist": "Commercial Carpet Quote Checklist",
   "when-to-hire-professional-upholstery-cleaning": "When to Hire an Upholstery Cleaner",
   "professional-area-rug-cleaning-what-to-ask": "Area Rug Cleaning: Questions to Ask",
   "how-long-does-carpet-take-to-dry": "Carpet Drying Time After Cleaning",
