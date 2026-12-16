@@ -2643,7 +2643,7 @@ export const blogArticles:BlogArticle[]=[
     "category": "Commercial Cleaning",
     "excerpt": "A facility-focused guide to school carpet zones, daily soil control, spill response, planned cleaning, and coordinating work around school operations.",
     "readTime": "8 min read",
-    "service": "commercial-cleaning",
+    "service": "carpet-cleaning",
     "tags": [
       "Commercial Cleaning",
       "School facilities"
@@ -2677,7 +2677,7 @@ export const blogArticles:BlogArticle[]=[
         "heading": "How should schools schedule professional carpet cleaning?",
         "paragraphs": [
           "Set the schedule according to traffic, visible soil, carpet construction, manufacturer instructions, and the facility's ability to close a room while it dries. High-traffic routes may need interim attention more often than classrooms or offices used less intensively. Restorative cleaning should be planned before soil becomes difficult to remove, not only after carpet looks heavily soiled.",
-          "Ask a provider to explain the proposed method, expected drying conditions, furniture handling, product suitability, and how rooms will be returned to use. Schedule work during breaks, evenings, or other low-occupancy periods only when ventilation, access, and safety requirements can be met. For service planning, see [commercial carpet cleaning](/services/commercial-cleaning), [office carpet maintenance](/blog/office-carpet-maintenance-guide), and the [commercial quote checklist](/blog/commercial-carpet-cleaning-quote-checklist)."
+          "Ask a provider to explain the proposed method, expected drying conditions, furniture handling, product suitability, and how rooms will be returned to use. Schedule work during breaks, evenings, or other low-occupancy periods only when ventilation, access, and safety requirements can be met. For service planning, see [commercial carpet cleaning](/services/carpet-cleaning/commercial-carpet-cleaning), [office carpet maintenance](/blog/office-carpet-maintenance-guide), and the [commercial quote checklist](/blog/commercial-carpet-cleaning-quote-checklist)."
         ]
       }
     ],
@@ -2709,7 +2709,7 @@ export const blogArticles:BlogArticle[]=[
     "category": "Commercial Cleaning",
     "excerpt": "A practical carpet-care plan for restaurants, including entry soil, food and drink spills, service timing, and coordination with daily cleaning.",
     "readTime": "7 min read",
-    "service": "commercial-cleaning",
+    "service": "carpet-cleaning",
     "tags": [
       "Commercial Cleaning",
       "Restaurant facilities"
@@ -2743,7 +2743,7 @@ export const blogArticles:BlogArticle[]=[
         "heading": "How can professional cleaning fit around restaurant service?",
         "paragraphs": [
           "Plan cleaning windows around reservations, deliveries, staff shifts, and the time required for the carpet to dry. Ask the provider whether the proposed process is appropriate for the carpet and soil load, how much disruption to expect, what ventilation is needed, and when the area can safely reopen. Do not promise guests or staff a fixed reopening time until the actual process and site conditions are known.",
-          "Use a combination of frequent routine care, prompt spill response, and scheduled professional maintenance. Keep a simple floor plan that identifies entrances, dining areas, waiting spaces, and recurring problem spots. For help planning a commercial service, visit [commercial carpet cleaning](/services/commercial-cleaning) and review the [commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist) and [hot water extraction vs. low-moisture cleaning](/blog/hot-water-extraction-vs-low-moisture-carpet-cleaning)."
+          "Use a combination of frequent routine care, prompt spill response, and scheduled professional maintenance. Keep a simple floor plan that identifies entrances, dining areas, waiting spaces, and recurring problem spots. For help planning a commercial service, visit [commercial carpet cleaning](/services/carpet-cleaning/commercial-carpet-cleaning) and review the [commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist) and [hot water extraction vs. low-moisture cleaning](/blog/hot-water-extraction-vs-low-moisture-carpet-cleaning)."
         ]
       }
     ],
