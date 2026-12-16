@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteHeader from "../components/site-header";
+import SiteFooter from "../components/site-footer";
 import "./products.css";
 
 export const metadata: Metadata = {
@@ -64,6 +66,8 @@ const products = [
 
 export default function ProductsPage() {
   return (
+    <>
+    <SiteHeader />
     <main className="productsPage">
       <section className="productsHero">
         <span className="productsEyebrow">CARE FOR CARPETS & FABRICS</span>
@@ -109,5 +113,7 @@ export default function ProductsPage() {
         <Link href="/contact-us">Contact Iowa Carpet Care <span>↗</span></Link>
       </section>
     </main>
+    <SiteFooter />
+    </>
   );
 }
