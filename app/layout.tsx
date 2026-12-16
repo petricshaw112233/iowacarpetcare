@@ -27,5 +27,18 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Iowa Carpet Care",
+    url: "https://iowacarpetcare.com",
+    email: "info@iowacarpetcare.com",
+    telephone: "+1-228-227-9301",
+    areaServed: { "@type": "State", name: "Iowa" },
+    knowsAbout: ["Carpet cleaning", "Upholstery cleaning", "Area rug cleaning", "Commercial carpet cleaning"],
+  };
+  return <html lang="en"><body>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
+    {children}
+  </body></html>;
 }
