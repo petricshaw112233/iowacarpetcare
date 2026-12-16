@@ -8,10 +8,24 @@ export const revalidate=86400;
 export async function generateStaticParams(){return allInternationalPaths().map(location=>({location}));}
 type Props={params:Promise<{location:string[]}>};
 export async function generateMetadata({params}:Props):Promise<Metadata>{
- const {location}=await params;const item=getInternationalLocation(location);if(!item)return {title:"International Service Areas | Iowa Carpet Care"};
- if(item.level==="country")return {title:`Carpet & Upholstery Cleaning Service Areas in ${item.country.name} | Iowa Carpet Care`,description:`Explore listed regions and city service-area information in ${item.country.name}. Contact Iowa Carpet Care to confirm availability for your address.`};
- if(item.level==="region")return {title:`Carpet Cleaning Service Areas in ${item.region.name}, ${item.country.name} | Iowa Carpet Care`,description:`Browse listed cities and carpet, upholstery, and area rug cleaning options in ${item.region.name}, ${item.country.name}.`};
- return {title:`Carpet & Upholstery Cleaning in ${item.city.name}, ${item.region.name} | Iowa Carpet Care`,description:`Explore carpet, upholstery, and area rug cleaning information for ${item.city.name}, ${item.region.name}, ${item.country.name}. Confirm availability for your address.`};
+ const {location}=await params;
+ const item=getInternationalLocation(location);
+ if(!item)return {title:"International Service Areas | Iowa Carpet Care",robots:{index:false,follow:true}};
+ let title:string;
+ let description:string;
+ if(item.level==="country"){
+  title=`Carpet & Upholstery Cleaning Areas in ${item.country.name} | Iowa Carpet Care`;
+  description=`Browse listed regions and city cleaning information in ${item.country.name}. Contact Iowa Carpet Care to confirm service availability for your address.`;
+ }else if(item.level==="region"){
+  title=`Carpet Cleaning Areas in ${item.region.name}, ${item.country.name} | Iowa Carpet Care`;
+  description=`Explore listed cities and carpet, upholstery and area rug cleaning information for ${item.region.name}, ${item.country.name}. Confirm availability by address.`;
+ }else{
+  title=`Carpet & Upholstery Cleaning in ${item.city.name} | Iowa Carpet Care`;
+  description=`Explore carpet, upholstery and area rug cleaning information for ${item.city.name}, ${item.region.name}. Contact Iowa Carpet Care to check availability for your address.`;
+ }
+ const canonical="/service-areas/"+location.join("/");
+ const url="https://iowacarpetcare.com"+canonical;
+ return {title,description,alternates:{canonical},openGraph:{type:"website",title,description,url,siteName:"Iowa Carpet Care"},twitter:{card:"summary",title,description}};
 }
 export default async function InternationalLocationPage({params}:Props){
  const {location}=await params;const item=getInternationalLocation(location);if(!item)notFound();const country=item.country;
