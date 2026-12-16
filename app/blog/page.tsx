@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "../components/site-header";
 import SiteFooter from "../components/site-footer";
 import { blogArticles } from "../blog-data";
-export const metadata:Metadata={title:"Carpet, Upholstery & Rug Cleaning Guides | Iowa Carpet Care",description:"Explore complete carpet, upholstery and area rug cleaning guides, followed by organized topic-cluster articles and practical service advice."};
+export const metadata:Metadata={title:"Carpet, Upholstery & Rug Cleaning Guides | Iowa Carpet Care",description:"Explore complete carpet, upholstery and area rug cleaning guides, followed by organized topic-cluster articles and practical service advice.",alternates:{canonical:"/blog"}};
 const funnelCounts={TOFU:blogArticles.filter(a=>a.funnel==="TOFU").length,MOFU:blogArticles.filter(a=>a.funnel==="MOFU").length,BOFU:blogArticles.filter(a=>a.funnel==="BOFU").length};
 const pillars=blogArticles.filter(a=>a.contentType==="pillar");
 export default function BlogIndex(){return <><SiteHeader/><main className="blogPage">
