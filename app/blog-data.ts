@@ -2142,7 +2142,629 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Carpet maintenance in a home, illustrating careful spot care.",
   "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Professional carpet extraction equipment used during deep cleaning."
-}
+},
+[
+  {
+    "slug": "how-to-remove-coffee-stains-from-carpet",
+    "title": "How to Remove Coffee Stains from Carpet Without Spreading Them",
+    "category": "Carpet Cleaning",
+    "excerpt": "Learn what to do after a coffee spill, why milk and sweeteners change the cleanup, and when repeated blotting is no longer the safest option.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Coffee stain care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to remove coffee stains from carpet",
+    "secondaryKeywords": [
+      "coffee stain carpet removal",
+      "fresh coffee spill on carpet",
+      "dried coffee stain carpet"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "What should you do immediately after a coffee spill?",
+        "paragraphs": [
+          "Start by lifting the cup and removing any solid pieces or loose debris without pushing them into the pile. Use a clean, white, absorbent towel to press on the spill. Lift the towel, move to a dry section, and repeat. Work from the outside toward the center so the wet area is less likely to spread. Do not scrub: friction can distort the pile and make the mark larger.",
+          "Once most of the liquid has transferred, check the carpet manufacturer's care instructions. If the fiber and dye are known to tolerate water, a small amount of cool water on a white cloth may help dilute what remains. Blot again rather than pouring water onto the carpet. The goal is controlled transfer, not soaking the backing or pad."
+        ]
+      },
+      {
+        "heading": "Does coffee with milk or sugar need different care?",
+        "paragraphs": [
+          "Yes. Black coffee primarily leaves a colored residue, while milk adds proteins and fats and sweetened drinks can leave sticky material behind. A stain that looks lighter while damp may become more noticeable after drying if residue remains. Avoid assuming that one household mixture is suitable for every carpet fiber, dye, and backing.",
+          "Use only a carpet product whose label says it is appropriate for the identified fiber, and test it in an inconspicuous area first. Apply the product to a cloth if its directions allow, use the smallest directed amount, and blot gently. Follow the label's rinse or removal instructions so cleaner is not left behind."
+        ]
+      },
+      {
+        "heading": "Why can a coffee mark return after it dries?",
+        "paragraphs": [
+          "A brown ring that appears later can be caused by liquid or residue wicking back toward the surface as the carpet dries. It may also indicate that some of the drink reached deeper into the pile or backing. Adding more cleaner repeatedly can increase moisture and leave additional residue, so pause if the spot keeps returning.",
+          "If the spill is large, has soaked through, contains milk, or remains visible after a careful first response, arrange an assessment rather than experimenting with stronger chemicals. Tell the cleaner what was spilled, when it happened, and what products have already been used. For general spill technique, read [how to blot a carpet spill without spreading it](/blog/blot-carpet-spill-without-spreading) and explore [carpet cleaning](/services/carpet-cleaning)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent guidance on blotting spills, testing spot cleaners, and avoiding abrasive scrubbing."
+      },
+      {
+        "label": "Sherwin-Williams: Carpet and Rug Stain Removal Guide",
+        "url": "https://www.sherwin-williams.com/property-facility-managers/floorcovering/floorcovering-education/floorcovering-care-stain",
+        "reason": "Reference guidance includes a coffee-stain section and controlled blotting steps."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/8055186/pexels-photo-8055186.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet vacuuming in a shared modern living room, illustrating routine maintenance.",
+    "inlineImage": "https://images.pexels.com/photos/17264275/pexels-photo-17264275.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Leather sofa with visible upholstery panels and cushions, illustrating different furniture materials."
+  },
+  {
+    "slug": "how-to-remove-candle-wax-from-carpet",
+    "title": "How to Remove Candle Wax from Carpet Without Damaging the Fibers",
+    "category": "Carpet Cleaning",
+    "excerpt": "A careful guide to hardened wax, loose flakes, colored-candle residue, and why heat or solvents can damage some carpet fibers.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Wax stain care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to remove candle wax from carpet",
+    "secondaryKeywords": [
+      "candle wax on carpet",
+      "remove hardened wax from carpet",
+      "colored candle wax carpet"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Let the wax cool before trying to lift it",
+        "paragraphs": [
+          "Do not wipe or rub warm candle wax. Soft wax can spread across a larger patch and work farther into the pile. Let it cool and harden fully. Once solid, gently lift loose pieces from the surface with a blunt edge, taking care not to cut, pull, or snag the carpet yarn. Vacuum up detached flakes before they are pressed back into the pile.",
+          "Work slowly and stop if the carpet fibers begin to pull or fuzz. A dense, looped, wool, antique, or otherwise delicate carpet may need a professional assessment before any scraping or heat is attempted. Check the manufacturer's care guidance whenever it is available."
+        ]
+      },
+      {
+        "heading": "What about the thin wax film left behind?",
+        "paragraphs": [
+          "The remaining film is more difficult because wax is not simply a water-soluble spill. Online advice often recommends applying heat through absorbent paper, but that is not safe for every carpet. Some synthetic fibers can soften, melt, glaze, or change texture when exposed to heat; wool and specialty fibers can also be damaged by unsuitable temperature or friction.",
+          "Do not place a hot iron directly on carpet, and do not use a heated method unless the carpet manufacturer specifically permits it for the identified fiber and construction. Avoid pouring solvents onto the pile. Solvents can affect dyes, backing, adhesives, and indoor air, and they may create a second problem beyond the wax."
+        ]
+      },
+      {
+        "heading": "How do you deal with colored wax or a remaining mark?",
+        "paragraphs": [
+          "Colored candles may leave dye after the solid wax has been removed. Treating wax and treating dye are separate tasks. A carpet-safe product intended for the particular stain should be tested in a hidden area and used only as directed. Do not combine spotters, bleach, alcohol, or other household chemicals in an attempt to speed up removal.",
+          "If wax has spread, is embedded near the backing, or leaves a colored patch, stop repeated DIY attempts. Photograph the area and note the candle color and any products or heat already used. A professional can inspect the fiber and decide whether a targeted treatment is appropriate, although complete stain removal cannot be promised. See [carpet cleaning service options](/services/carpet-cleaning) and the general [spill-blotting guide](/blog/blot-carpet-spill-without-spreading)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "BISSELL: How to Get Wax Out of Carpet",
+        "url": "https://www.bissell.com/en-us/blog/how-to-get-wax-out-of-carpet-a-step-by-step-guide/",
+        "reason": "Manufacturer guidance explains why hardened wax and leftover colored residue need separate attention."
+      },
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent carpet care guidance on spot testing and avoiding damaging scrubbing."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Person arranging sofa cushions during everyday fabric sofa care.",
+    "inlineImage": "https://images.pexels.com/photos/4401535/pexels-photo-4401535.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Technician using a cleaning tool on a fabric sofa seat, illustrating careful cushion cleaning."
+  },
+  {
+    "slug": "how-to-clean-a-microfiber-couch",
+    "title": "How to Clean a Microfiber Couch: Care Codes, Vacuuming and Spot Care",
+    "category": "Upholstery Cleaning",
+    "excerpt": "Understand microfiber upholstery, locate the furniture care code, remove loose soil safely, and avoid water marks or texture damage.",
+    "readTime": "7 min read",
+    "service": "upholstery-cleaning",
+    "tags": [
+      "Upholstery Cleaning",
+      "Microfiber sofa care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to clean a microfiber couch",
+    "secondaryKeywords": [
+      "microfiber couch cleaning",
+      "clean microfiber sofa",
+      "microfiber sofa care code"
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Identify the microfiber and read its care label first",
+        "paragraphs": [
+          "Microfiber describes a very fine synthetic textile, but couches sold as microfiber do not all have identical finishes or cleaning instructions. Some have a water-based care code, some specify solvent-based products, and others are marked for vacuuming or dry brushing only. Look for the manufacturer's tag under cushions or on the furniture frame before applying moisture.",
+          "Common upholstery codes include W, S, WS or SW, and X. The exact wording on the manufacturer's label takes priority. If the tag is missing, unreadable, or conflicts with the furniture documentation, do not assume water is safe. A small hidden-area test can reveal color transfer or texture change, but it does not replace the care instructions."
+        ]
+      },
+      {
+        "heading": "How should you remove everyday dust and loose debris?",
+        "paragraphs": [
+          "Start with a vacuum and an upholstery attachment set to a suitable suction level. Work over the seat, back, arms, seams, and the areas beneath removable cushions. Use gentle passes and avoid catching the fabric with a sharp attachment edge. This dry step removes loose particles before any spot treatment is considered.",
+          "Check the care label before using a brush or grooming tool. Some microfiber finishes can develop a different appearance when rubbed against the nap. If the manufacturer permits brushing, use a clean, soft tool and follow the fabric direction rather than pressing hard or repeatedly working one small area."
+        ]
+      },
+      {
+        "heading": "How do you approach a small spot without creating a ring?",
+        "paragraphs": [
+          "First lift solids and blot fresh liquid with a clean white cloth. Follow the care code and the product label; use only the approved cleaning type and apply a small amount rather than saturating the cushion. Work from the edge inward where appropriate, and use a separate clean cloth to lift loosened soil. Never mix upholstery chemicals.",
+          "Do not assume a water-based spotter is suitable just because microfiber feels synthetic. Excess moisture can reach cushion filling and take a long time to dry. If a spot spreads, the color transfers, the fabric becomes stiff, or the care code is X, stop and ask a professional to assess it. Review [upholstery cleaning options](/services/upholstery-cleaning) and [upholstery codes explained](/blog/upholstery-cleaning-codes-explained)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Lowe's: How to Clean a Microfiber Couch",
+        "url": "https://www.lowes.com/n/how-to/clean-microfiber-couch",
+        "reason": "Practical reference for vacuuming, checking the furniture care tag, and matching products to the code."
+      },
+      {
+        "label": "IICRC S300: Professional Upholstery Cleaning",
+        "url": "https://iicrc.org/s300/",
+        "reason": "Professional reference for evaluating upholstery materials and cleaning procedures."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/4098780/pexels-photo-4098780.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Person in protective clothing cleaning a couch, illustrating upholstery fabric care.",
+    "inlineImage": "https://images.pexels.com/photos/28428694/pexels-photo-28428694.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Colorful traditional carpets displayed together, illustrating variation in rug materials and patterns."
+  },
+  {
+    "slug": "leather-sofa-cleaning-and-care",
+    "title": "Leather Sofa Cleaning: Safe Everyday Care and What to Avoid",
+    "category": "Upholstery Cleaning",
+    "excerpt": "Learn how to identify leather upholstery, remove routine dust, respond to small spills, and avoid products that can harm finishes.",
+    "readTime": "7 min read",
+    "service": "upholstery-cleaning",
+    "tags": [
+      "Upholstery Cleaning",
+      "Leather furniture care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to clean a leather sofa",
+    "secondaryKeywords": [
+      "leather couch cleaning",
+      "leather sofa care",
+      "clean leather upholstery"
+    ],
+    "parentSlug": "upholstery-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Identify the leather finish before cleaning",
+        "paragraphs": [
+          "Leather furniture may be protected, pigmented, aniline, semi-aniline, suede, nubuck, or a coated leather-like material. These surfaces do not all respond the same way to moisture, cleaners, or conditioners. Check the furniture maker's care guide and product label rather than treating every sofa described as leather as identical.",
+          "Suede and nubuck have a different surface from smooth finished leather and should not be treated with a general leather wipe or household detergent. If the furniture is valuable, vintage, peeling, cracked, or has an unknown finish, seek advice from a specialist before applying a product."
+        ]
+      },
+      {
+        "heading": "What routine care can help keep a leather sofa presentable?",
+        "paragraphs": [
+          "Remove loose dust with a soft, clean cloth or a vacuum attachment that will not scratch the surface. Pay attention to seams and creases, where crumbs and grit can collect. Keep sharp objects, abrasive pads, and rough cloths away from the finish, and avoid aggressive rubbing that may polish or abrade a small patch.",
+          "Follow the manufacturer's directions for any approved cleaner or conditioner. More product is not necessarily better: excess material can leave a film or change the appearance. Keep the sofa away from prolonged direct sunlight and heat sources when possible, since the furniture maker may warn that these conditions can contribute to fading or drying."
+        ]
+      },
+      {
+        "heading": "How should you respond to a spill or sticky mark?",
+        "paragraphs": [
+          "Lift solid material carefully and blot fresh liquid promptly with a clean, dry, soft cloth. Do not scrub, flood the surface with water, or use household degreasers, alcohol, disinfectants, or multipurpose sprays unless the manufacturer explicitly approves them. These products can affect color, protective coatings, or the feel of the leather.",
+          "If the spill leaves a dark patch, color transfer, tackiness, or a change in sheen, stop and contact a leather-care specialist. Share the furniture brand if known, the type of spill, and any product already used. For fabric-covered seating, see the [upholstery cleaning service](/services/upholstery-cleaning) and our [upholstery care guide](/blog/upholstery-cleaning-guide); leather may require a different specialist process."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Leather Working Group: Consumer Guidance",
+        "url": "https://www.leatherworkinggroup.com/",
+        "reason": "Industry resource for leather production and material information; use furniture-maker care instructions for cleaning specifics."
+      },
+      {
+        "label": "IICRC S300: Professional Upholstery Cleaning",
+        "url": "https://iicrc.org/s300/",
+        "reason": "Professional reference covering upholstery materials, inspection, and cleaning considerations."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/4401538/pexels-photo-4401538.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of a cleaner vacuuming a sofa chair, illustrating cushion and upholstery care.",
+    "inlineImage": "https://images.pexels.com/photos/6969791/pexels-photo-6969791.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Textured upholstered chair beside a patterned floor rug, illustrating delicate textile surfaces."
+  },
+  {
+    "slug": "pet-urine-on-area-rugs",
+    "title": "Pet Urine on Area Rugs: First Steps and When to Call a Rug Cleaner",
+    "category": "Area Rug Cleaning",
+    "excerpt": "Understand why urine can travel below the rug pile, how to limit further damage, and why wool, fringe, dyes and rug backing need special care.",
+    "readTime": "8 min read",
+    "service": "area-rug-cleaning",
+    "tags": [
+      "Area Rug Cleaning",
+      "Pet accident care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "pet urine on area rug",
+    "secondaryKeywords": [
+      "dog urine on area rug",
+      "cat urine rug cleaning",
+      "pet odor area rug"
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Why is pet urine different on an area rug?",
+        "paragraphs": [
+          "An area rug is a layered textile, not just a surface of pile. Liquid can pass through the face yarn into the foundation, backing, fringe, and floor beneath. A rug pad may also absorb some of the spill. Cleaning only the visible spot can leave material deeper in the construction, which may contribute to a recurring odor as the rug dries or conditions change.",
+          "Fiber and dye matter. Wool, cotton, silk, synthetic yarns, natural dyes, and hand-knotted or hand-tufted constructions have different moisture and chemical tolerances. A treatment that is suitable for one washable synthetic rug may be unsuitable for a valuable wool or silk rug."
+        ]
+      },
+      {
+        "heading": "What should you do immediately after an accident?",
+        "paragraphs": [
+          "Remove solid material carefully and blot fresh liquid with a clean, white absorbent towel. Press and lift rather than rubbing. If the rug can be moved safely, protect the floor underneath and check whether the pad is wet. Avoid rolling or storing a damp rug in a way that traps moisture.",
+          "Do not flood the area, use hot water, apply a strong enzyme product without checking fiber compatibility, or combine cleaners. Some products can affect natural dyes, wool, backing adhesives, or fringe. If the rug is valuable, hand-made, has unstable colors, or the urine has soaked through, stop after blotting and arrange a specialist assessment."
+        ]
+      },
+      {
+        "heading": "Can a surface spray remove the odor completely?",
+        "paragraphs": [
+          "Not necessarily. A spray may treat the visible pile while contamination remains in the foundation, backing, rug pad, or floor. The correct approach depends on the rug's construction and the depth and age of the accident. Some rugs may need a controlled cleaning process beyond an on-the-spot treatment; others may have permanent dye or material changes.",
+          "Before requesting service, note whether the rug is wool or synthetic if known, its approximate size, how many areas are affected, whether the pad is involved, and what products have been used. Ask the provider how they assess fiber, dye stability, backing, and drying. Explore [area rug cleaning](/services/area-rug-cleaning), read [wool rug cleaning mistakes](/blog/wool-rug-cleaning-mistakes), and review [pet accident guidance for carpet](/blog/pet-accidents-carpet-guide) for installed flooring."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "IICRC: On-Site Area Rug Care Tips",
+        "url": "https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Onsite-Area-Rugs.pdf",
+        "reason": "Industry guidance explains rug construction, on-location considerations, and careful handling."
+      },
+      {
+        "label": "IICRC S100: Textile Floor Covering Cleaning Standard",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard includes evaluation and cleaning considerations for carpets and area rugs."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/35930285/pexels-photo-35930285.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Ornate Persian rug in a sunlit interior, illustrating rug patterns and materials.",
+    "inlineImage": "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Traditional patterned rug in a historic interior, illustrating Persian and Oriental rug care."
+  },
+  {
+    "slug": "how-to-clean-area-rug-fringe",
+    "title": "How to Clean Area Rug Fringe Without Pulling or Fraying It",
+    "category": "Area Rug Cleaning",
+    "excerpt": "Learn why rug fringe needs gentle handling, how to remove loose dust safely, and when discoloration or tangled fibers need specialist attention.",
+    "readTime": "6 min read",
+    "service": "area-rug-cleaning",
+    "tags": [
+      "Area Rug Cleaning",
+      "Rug fringe care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to clean area rug fringe",
+    "secondaryKeywords": [
+      "clean rug fringe",
+      "area rug tassel care",
+      "how to vacuum rug fringe"
+    ],
+    "parentSlug": "area-rug-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Why is rug fringe easy to damage?",
+        "paragraphs": [
+          "Fringe may be part of the rug's original foundation or may be a separately attached decorative finish. The construction varies, so a loose tassel is not always just a decorative thread that can be pulled or trimmed. Aggressive brushing, a rotating vacuum beater bar, or tugging at a knot can loosen fibers and worsen existing wear.",
+          "Older, hand-knotted, silk, wool, or repaired rugs deserve particular caution. Before cleaning, inspect whether the fringe is secure, brittle, stained, tangled, or already separating from the rug edge. If it is damaged, avoid trying to straighten it by force."
+        ]
+      },
+      {
+        "heading": "How can you remove routine dust from fringe?",
+        "paragraphs": [
+          "Use gentle suction and a vacuum attachment appropriate for the rug. Keep the tool away from loose ends and avoid catching tassels in a rotating brush. Work carefully from the rug body toward the edge only if the construction and care guidance permit it. A soft hand-held tool may help lift loose surface dust, but it should not pull or snag the strands.",
+          "Do not soak fringe to make it easier to comb, and do not apply bleach, stain remover, or laundry detergent without confirming that the fiber and dye can tolerate it. Fringe can absorb moisture and dry differently from the rug body, which may leave uneven color or shape."
+        ]
+      },
+      {
+        "heading": "When should a professional clean or repair the fringe?",
+        "paragraphs": [
+          "Ask for specialist help if fringe is yellowed, heavily soiled, tangled into knots, unraveling, or attached to a valuable rug. Cleaning and repair are different services: cleaning may improve removable soil, while damaged or missing foundation threads may need repair. A cleaner should inspect the rug before promising a particular result.",
+          "Take clear photos of both ends and the full rug, and mention the fiber if known. Ask how the provider protects the edge during cleaning and whether fringe repair is offered separately. Read the [area rug cleaning guide](/blog/area-rug-cleaning-guide) and explore [area rug cleaning service information](/services/area-rug-cleaning) before booking."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/",
+        "reason": "Includes gentle vacuuming guidance for area rugs with fringe and advice on delicate rug care."
+      },
+      {
+        "label": "IICRC: On-Site Area Rug Care Tips",
+        "url": "https://iicrc.org/wp-content/uploads/2023/01/Tip-Sheet-Onsite-Area-Rugs.pdf",
+        "reason": "Professional guidance on area rug construction and appropriate cleaning handling."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/6634455/pexels-photo-6634455.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of handmade wool textile fibers showing rug texture.",
+    "inlineImage": "https://images.pexels.com/photos/32072732/pexels-photo-32072732.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Area rug positioned on a wood floor in a home interior, illustrating rug placement and floor protection."
+  },
+  {
+    "slug": "carpet-cleaning-after-home-renovation",
+    "title": "Carpet Cleaning After a Home Renovation: Dust, Debris and Safe Next Steps",
+    "category": "Carpet Cleaning",
+    "excerpt": "A practical sequence for protecting carpet during remodeling, removing loose construction dust, and deciding when a professional carpet assessment is needed.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Post-renovation care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "carpet cleaning after renovation",
+    "secondaryKeywords": [
+      "clean carpet after remodeling",
+      "construction dust in carpet",
+      "post renovation carpet cleaning"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Protect carpet before the renovation work begins",
+        "paragraphs": [
+          "The easiest post-project cleanup is the one prevented by good containment. Where possible, keep carpeted rooms outside the work zone, close doors, and use durable floor protection that is suitable for the carpet and will not transfer adhesive or color. Ask contractors how they will control dust and where materials and tools will be moved.",
+          "Do not leave protective film or coverings in place longer than the product instructions allow. Trapped moisture, adhesive transfer, grit under a cover, or an unsuitable tape can damage carpet. If the home was built before 1978 and renovation work may disturb old painted surfaces, follow the applicable lead-safe requirements and use qualified professionals rather than disturbing suspect material yourself."
+        ]
+      },
+      {
+        "heading": "What order should cleanup follow after the work is finished?",
+        "paragraphs": [
+          "Wait until dusty work is complete and loose construction debris has been removed from the room. Pick up larger pieces by hand without dragging them across the pile. Clean high surfaces and hard surfaces in a sequence that prevents settled dust from falling onto carpet again. Keep the work area ventilated as appropriate for the materials and products used.",
+          "Vacuum carpet slowly with a machine suitable for its fiber and construction. Use multiple controlled passes rather than aggressive brushing, and empty the vacuum as directed. Do not use a household wet/dry method to chase fine plaster, drywall compound, paint, adhesive, or unknown renovation residue into the pile. Those materials may need different handling from ordinary household dust."
+        ]
+      },
+      {
+        "heading": "When is professional carpet cleaning appropriate?",
+        "paragraphs": [
+          "An assessment may be useful when fine dust remains after careful vacuuming, paint or adhesive has contacted the carpet, traffic has ground debris into the pile, or a protective covering has left residue. Tell the cleaner what materials were used and whether any solvent, paint remover, adhesive remover, or other chemical has already been applied.",
+          "Not every renovation mark is removable soil. Paint, dyes, adhesives, heat, and abrasion can permanently alter fibers or color. A responsible provider should inspect the material and explain limitations before treatment. See [professional carpet cleaning](/services/carpet-cleaning), [how carpet can remain dirty after vacuuming](/blog/carpet-still-dirty-after-vacuuming), and the [professional cleaning appointment guide](/blog/what-to-expect-professional-carpet-cleaning-appointment)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "U.S. EPA: Lead-Safe Renovation, Repair and Painting",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "reason": "Official guidance for renovation work that may disturb lead-based paint in covered buildings."
+      },
+      {
+        "label": "American Lung Association: New Construction and Remodeling Tips",
+        "url": "https://www.lung.org/clean-air/indoor-air/building-type-air-resources/at-home/new-construction-remodeling-tips",
+        "reason": "Guidance on containing dust and protecting occupants during remodeling."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/14337369/pexels-photo-14337369.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of a traditional Persian rug with detailed patterns.",
+    "inlineImage": "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Close-up of a vacuum head on a patterned area rug, illustrating textile surface differences."
+  },
+  {
+    "slug": "hot-water-extraction-vs-low-moisture-carpet-cleaning",
+    "title": "Hot Water Extraction vs. Low-Moisture Carpet Cleaning: Key Differences",
+    "category": "Carpet Cleaning",
+    "excerpt": "Compare two broad carpet-cleaning approaches, what each is designed to do, and which carpet, soil and operating conditions should guide the choice.",
+    "readTime": "8 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Cleaning methods"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "primaryKeyword": "hot water extraction vs low moisture carpet cleaning",
+    "secondaryKeywords": [
+      "low moisture carpet cleaning vs steam cleaning",
+      "carpet cleaning methods comparison",
+      "hot water extraction carpet cleaning"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "What is hot water extraction?",
+        "paragraphs": [
+          "Hot water extraction applies cleaning solution and water to carpet, then uses extraction equipment to recover soil and moisture. It is commonly called steam cleaning, although the process is not necessarily based on steam. The exact temperature, chemistry, agitation, water volume, and extraction performance vary by equipment and technician.",
+          "Because this method introduces moisture, preparation and recovery matter. The carpet must be compatible with the process, excess moisture should be recovered, and the area needs suitable drying conditions. Over-wetting, unsuitable chemistry, or incomplete recovery can create problems, so the method name alone does not guarantee a good result."
+        ]
+      },
+      {
+        "heading": "What does low-moisture cleaning mean?",
+        "paragraphs": [
+          "Low-moisture is an umbrella term for approaches that use less water than conventional restorative extraction. Depending on the system, this can include encapsulation, absorbent compound methods, or other interim-maintenance processes. These systems are often used to manage appearance between deeper cleans, particularly when a facility needs a shorter interruption to normal use.",
+          "Low-moisture does not mean no moisture, no residue, or that every soil type can be removed. Performance depends on carpet construction, the kind of soil, product selection, equipment, agitation, and the operator's process. A surface refresh may be suitable for routine maintenance but may not replace restorative cleaning when soil is embedded."
+        ]
+      },
+      {
+        "heading": "How should a homeowner or facility manager choose?",
+        "paragraphs": [
+          "Start with the carpet manufacturer's care instructions and the carpet's condition. Consider the fiber, backing, previous cleaning history, amount and type of soil, access to the area, ventilation, and how long the room can remain out of use. A heavily used entrance, a lightly used office, and a residential bedroom may need different maintenance plans.",
+          "Ask the provider what method is proposed and why, what preparation is required, how moisture and residue are managed, what drying conditions are expected, and what results are realistic for existing stains or wear. Avoid choosing solely by the words 'steam' or 'low moisture'. Review [carpet cleaning service options](/services/carpet-cleaning), [office carpet maintenance](/blog/office-carpet-maintenance-guide), and the [commercial carpet quote checklist](/blog/commercial-carpet-cleaning-quote-checklist)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Explains the CRI residential and commercial carpet maintenance standards."
+      },
+      {
+        "label": "IICRC S100: Professional Cleaning of Textile Floor Coverings",
+        "url": "https://iicrc.org/s100/",
+        "reason": "Professional standard covers carpet and rug methods, evaluation, soil management and inspection."
+      },
+      {
+        "label": "CRI 204 Commercial Carpet Standard",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-204-Commercial.pdf",
+        "reason": "Technical reference distinguishes routine, interim and restorative commercial carpet maintenance."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/10409984/pexels-photo-10409984.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Collection of Persian rugs displayed indoors, illustrating rug placement and protection.",
+    "inlineImage": "https://images.pexels.com/photos/5591455/pexels-photo-5591455.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Homeowner operating a carpet-cleaning machine on a rug, illustrating a DIY cleaning approach."
+  },
+  {
+    "slug": "school-carpet-cleaning-maintenance-plan",
+    "title": "School Carpet Cleaning: Building a Practical Maintenance Plan",
+    "category": "Commercial Cleaning",
+    "excerpt": "A facility-focused guide to school carpet zones, daily soil control, spill response, planned cleaning, and coordinating work around school operations.",
+    "readTime": "8 min read",
+    "service": "commercial-cleaning",
+    "tags": [
+      "Commercial Cleaning",
+      "School facilities"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "primaryKeyword": "school carpet cleaning",
+    "secondaryKeywords": [
+      "school carpet maintenance",
+      "carpet cleaning for schools",
+      "school carpet cleaning schedule"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Why do school carpeted areas need a zone-based plan?",
+        "paragraphs": [
+          "A school does not experience the same soil load in every room. Entrances, corridors, libraries, classrooms, offices, and staff areas have different traffic patterns, spill sources, furniture layouts, and access windows. Treating the whole building as one cleaning zone can leave the busiest areas under-maintained while low-use rooms receive unnecessary attention.",
+          "Start by mapping carpeted spaces and recording their use, traffic, known spill patterns, carpet type, and manufacturer maintenance instructions. Include walk-off mats at entrances and keep them maintained. The Carpet and Rug Institute's commercial standard emphasizes routine soil control and more frequent attention to areas such as entries, reception spaces, corridors, and food-service-adjacent locations."
+        ]
+      },
+      {
+        "heading": "What should happen between professional cleaning visits?",
+        "paragraphs": [
+          "Routine vacuuming and prompt spot response are the foundation of a school carpet plan. Assign responsibility for checking entrances, corridors, classroom activity areas, and places where food or drinks are permitted. Use equipment and products approved for the carpet, and train staff to blot spills rather than scrub them.",
+          "Create a simple incident record for larger spills: location, time, material involved, product applied, and whether moisture reached the backing. This helps the cleaning provider understand what has happened and reduces the chance of incompatible products being applied later. Do not treat a routine carpet spotter as a disinfectant or assume that carpet cleaning replaces the facility's separate infection-control procedures."
+        ]
+      },
+      {
+        "heading": "How should schools schedule professional carpet cleaning?",
+        "paragraphs": [
+          "Set the schedule according to traffic, visible soil, carpet construction, manufacturer instructions, and the facility's ability to close a room while it dries. High-traffic routes may need interim attention more often than classrooms or offices used less intensively. Restorative cleaning should be planned before soil becomes difficult to remove, not only after carpet looks heavily soiled.",
+          "Ask a provider to explain the proposed method, expected drying conditions, furniture handling, product suitability, and how rooms will be returned to use. Schedule work during breaks, evenings, or other low-occupancy periods only when ventilation, access, and safety requirements can be met. For service planning, see [commercial carpet cleaning](/services/commercial-cleaning), [office carpet maintenance](/blog/office-carpet-maintenance-guide), and the [commercial quote checklist](/blog/commercial-carpet-cleaning-quote-checklist)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Commercial Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/",
+        "reason": "Independent commercial carpet guidance on routine vacuuming, prompt spot treatment, and deep cleaning."
+      },
+      {
+        "label": "Carpet and Rug Institute: Carpet Maintenance for School Facilities",
+        "url": "https://carpet-rug.org/wp-content/uploads/2018/08/Carpet-Maintenance-For-School-Facilities.pdf",
+        "reason": "School-specific planning resource for maintaining carpet in educational facilities."
+      },
+      {
+        "label": "Carpet and Rug Institute: Cleaning Standards",
+        "url": "https://carpet-rug.org/resources/cleaning-standards/",
+        "reason": "Reference to the current CRI residential and commercial maintenance standards."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/4107278/pexels-photo-4107278.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Person vacuuming a floral area carpet, illustrating differences in floor textile care.",
+    "inlineImage": "https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaner in protective clothing deep-cleaning a carpet with extraction equipment."
+  },
+  {
+    "slug": "restaurant-carpet-cleaning-maintenance",
+    "title": "Restaurant Carpet Cleaning: Managing Entrances, Dining Areas and Spills",
+    "category": "Commercial Cleaning",
+    "excerpt": "A practical carpet-care plan for restaurants, including entry soil, food and drink spills, service timing, and coordination with daily cleaning.",
+    "readTime": "7 min read",
+    "service": "commercial-cleaning",
+    "tags": [
+      "Commercial Cleaning",
+      "Restaurant facilities"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial investigation",
+    "primaryKeyword": "restaurant carpet cleaning",
+    "secondaryKeywords": [
+      "commercial carpet cleaning restaurant",
+      "restaurant carpet maintenance",
+      "cleaning carpet in dining areas"
+    ],
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "contentType": "cluster",
+    "sections": [
+      {
+        "heading": "Which restaurant carpet zones need the most attention?",
+        "paragraphs": [
+          "Restaurant carpeted spaces can include entryways, waiting areas, private dining rooms, corridors, and carpeted offices. These zones collect different soils. Entrances bring in outdoor grit and moisture, while dining areas may receive food, beverages, oils, and frequent chair movement. A useful plan identifies each area instead of assigning one frequency to the entire premises.",
+          "Entry mats are an important first line of soil control, particularly in wet or snowy weather. They need to be large enough for the traffic pattern and cleaned or replaced when saturated with soil. The Carpet and Rug Institute notes that entry foyers and areas adjacent to food service are among the locations that can require more frequent routine maintenance."
+        ]
+      },
+      {
+        "heading": "How should staff handle food and drink spills?",
+        "paragraphs": [
+          "Remove solid food carefully without grinding it into the pile. Blot liquids with a clean, white absorbent cloth and work carefully so the spill does not spread. Follow the carpet manufacturer's spot-care instructions and use only a product labelled for that fiber. Do not scrub with a stiff brush or combine chemicals.",
+          "Keep a record of recurring spills and the products used. Grease, sauces, coffee, and colored beverages do not all respond to the same treatment. If a spill is large, has soaked through, or remains after the approved first response, isolate the area as needed and arrange a professional assessment. Carpet spot cleaning should not be confused with sanitizing food-contact surfaces or meeting kitchen hygiene requirements."
+        ]
+      },
+      {
+        "heading": "How can professional cleaning fit around restaurant service?",
+        "paragraphs": [
+          "Plan cleaning windows around reservations, deliveries, staff shifts, and the time required for the carpet to dry. Ask the provider whether the proposed process is appropriate for the carpet and soil load, how much disruption to expect, what ventilation is needed, and when the area can safely reopen. Do not promise guests or staff a fixed reopening time until the actual process and site conditions are known.",
+          "Use a combination of frequent routine care, prompt spill response, and scheduled professional maintenance. Keep a simple floor plan that identifies entrances, dining areas, waiting spaces, and recurring problem spots. For help planning a commercial service, visit [commercial carpet cleaning](/services/commercial-cleaning) and review the [commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist) and [hot water extraction vs. low-moisture cleaning](/blog/hot-water-extraction-vs-low-moisture-carpet-cleaning)."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Commercial Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/",
+        "reason": "Guidance on routine commercial carpet care, prompt spill response, and appropriate cleaning products."
+      },
+      {
+        "label": "CRI 204 Commercial Carpet Standard",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-204-Commercial.pdf",
+        "reason": "Technical reference for traffic-based maintenance, interim cleaning, and restorative cleaning."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Homeowner vacuuming a carpet, illustrating a DIY carpet-cleaning approach.",
+    "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaning worker operating commercial vacuum equipment in a furnished room."
+  }
+]
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
