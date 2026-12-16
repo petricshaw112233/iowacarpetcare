@@ -6,25 +6,8 @@ export default function ContactForm() {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    const data = new FormData(form);
-    const fields = [
-      ["Name", data.get("name")],
-      ["Email", data.get("email")],
-      ["Phone", data.get("phone") || "Not provided"],
-      ["Service", data.get("service")],
-      ["Property type", data.get("propertyType")],
-      ["City / ZIP code", data.get("location")],
-      ["Approximate size", data.get("size") || "Not provided"],
-      ["Cleaning details", data.get("message")],
-    ];
-    const body = fields.map(([label, value]) => label + ": " + String(value ?? "")).join("\n");
-    const subject = encodeURIComponent("Iowa Carpet Care — Cleaning Enquiry");
-    window.location.href = "mailto:info@iowacarpetcare.com?subject=" + subject + "&body=" + encodeURIComponent(body);
-  }
+    if (!form.reportValidity()) return;
 
-  function handleWhatsApp() {
-    const form = document.querySelector<HTMLFormElement>("#contact-form form");
-    if (!form || !form.reportValidity()) return;
     const data = new FormData(form);
     const fields = [
       ["Name", data.get("name")],
@@ -36,8 +19,11 @@ export default function ContactForm() {
       ["Approximate size", data.get("size") || "Not provided"],
       ["Cleaning details", data.get("message")],
     ];
-    const body = fields.map(([label, value]) => label + ": " + String(value ?? "")).join("\\n");
-    window.open("https://wa.me/12282279301?text=" + encodeURIComponent("Hello Iowa Carpet Care, I'd like to request a quote.\\n\\n" + body), "_blank", "noopener,noreferrer");
+    const details = fields
+      .map(([label, value]) => label + ": " + String(value ?? ""))
+      .join("\n");
+    const message = "Hello Iowa Carpet Care, I'd like to request a cleaning quote.\n\n" + details;
+    window.location.href = "https://wa.me/12282279301?text=" + encodeURIComponent(message);
   }
 
   return <form onSubmit={handleSubmit}>
@@ -51,7 +37,7 @@ export default function ContactForm() {
       <div className="contactField contactFieldFull"><label htmlFor="contact-size">Approximate area, rooms, or item size</label><input id="contact-size" name="size" placeholder="e.g. 3 rooms, one sectional sofa, 8 × 10 ft rug" /></div>
       <div className="contactField contactFieldFull"><label htmlFor="contact-message">Tell us a little more *</label><textarea id="contact-message" name="message" placeholder="Describe the material, stains, odors, condition, or any questions you have..." required /></div>
     </div>
-    <div className="contactFormActions"><button className="contactSubmit" type="submit">Prepare my email enquiry <span>↗</span></button><button className="contactWhatsAppSubmit" type="button" onClick={handleWhatsApp}>Send enquiry on WhatsApp <span>↗</span></button></div>
-    <p className="contactFormNote">Choose email or WhatsApp. Your selected app opens with the enquiry details filled in; review the message and press Send to contact us.</p>
+    <div className="contactFormActions"><button className="contactWhatsAppSubmit" type="submit">Send quote request on WhatsApp <span>↗</span></button></div>
+    <p className="contactFormNote">Your WhatsApp chat will open with the details filled in. Review the message and tap Send to deliver your quote request.</p>
   </form>;
 }
