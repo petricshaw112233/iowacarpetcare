@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data) return { title: "Iowa Cleaning Services | Iowa Carpet Care", robots: { index: false, follow: true } };
 
   const title = `${data.title} in ${data.city}, IA | Iowa Carpet Care`;
-  const description = `${data.title} in ${data.city}, Iowa for homes and businesses. Explore service details, care considerations, and request information from Iowa Carpet Care.`;
+  const description = `Need ${data.title.toLowerCase()} in ${data.city}, IA? Review service details and care considerations for your home or business, then contact Iowa Carpet Care to confirm address availability.`;
   const canonical = `/locations/${citySlug}/${serviceSlug}`;
 
   return {
