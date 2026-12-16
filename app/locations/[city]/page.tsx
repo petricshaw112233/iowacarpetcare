@@ -14,7 +14,16 @@ type Props={params:Promise<{city:string}>};
 export async function generateMetadata({params}:Props):Promise<Metadata>{
  const {city:slug}=await params;const city=await findCity(slug);
  if(!city)return {title:"Iowa Carpet Cleaning Service Areas | Iowa Carpet Care"};
- return {title:`Carpet Cleaning in ${city}, IA | Iowa Carpet Care`,description:`Carpet cleaning, upholstery care and area rug services in ${city}, Iowa. Contact Iowa Carpet Care to discuss residential or commercial cleaning.`,alternates:{canonical:`/locations/${slug}`}};
+ const title=`Carpet Cleaning in ${city}, IA | Iowa Carpet Care`;
+ const description=`Looking for carpet cleaning in ${city}, Iowa? Explore carpet, upholstery and area rug care for homes and businesses. Contact Iowa Carpet Care to discuss your needs.`;
+ const canonical=`/locations/${slug}`;
+ return {
+  title,
+  description,
+  alternates:{canonical},
+  openGraph:{type:"website",title,description,url:`https://iowacarpetcare.com${canonical}`,siteName:"Iowa Carpet Care"},
+  twitter:{card:"summary",title,description},
+ };
 }
 export default async function CityLocationPage({params}:Props){
  const {city:slug}=await params;const city=await findCity(slug);if(!city)notFound();
@@ -26,7 +35,14 @@ export default async function CityLocationPage({params}:Props){
   {q:`Can I combine carpet, sofa, and rug cleaning?`,a:`You can include multiple items in one enquiry. Share the rooms, furniture pieces, rug details, and any particular stains or concerns so the requested work can be discussed together.`},
   {q:`How do I confirm service availability for my address?`,a:`Call or email Iowa Carpet Care with your city, ZIP code, property type, and the cleaning services you are interested in. Availability and scheduling can then be confirmed.`}
  ];
+ const canonical=`https://iowacarpetcare.com/locations/${slug}`;
+ const serviceSchema={"@context":"https://schema.org","@type":"Service","name":`Carpet, upholstery and area rug cleaning information in ${city}, Iowa`,"serviceType":["Carpet Cleaning","Upholstery Cleaning","Area Rug Cleaning"],"areaServed":{"@type":"City","name":city,"containedInPlace":{"@type":"State","name":"Iowa"}},"provider":{"@type":"Organization","name":"Iowa Carpet Care","url":"https://iowacarpetcare.com"},"url":canonical};
+ const breadcrumbSchema={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://iowacarpetcare.com/"},{"@type":"ListItem","position":2,"name":"Iowa Service Areas","item":"https://iowacarpetcare.com/locations"},{"@type":"ListItem","position":3,"name":city,"item":canonical}]};
+ const faqSchema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faqs.map(item=>({"@type":"Question","name":item.q,"acceptedAnswer":{"@type":"Answer","text":item.a}}))};
  return <><SiteHeader/><main className="cityLocationPage">
+  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(serviceSchema)}}/>
+  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbSchema)}}/>
+  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}}/>
   <section className="cityLocationHero cityProfileHero">
    <div className="eyebrow"><span/> IOWA CARPET CARE · LOCAL SERVICE AREA</div>
    <p className="cityBreadcrumb"><Link href="/">Home</Link> / <Link href="/service-areas">Service Areas</Link> / {city}, Iowa</p>
