@@ -5,12 +5,12 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-  description: "Looking for carpet cleaning in Iowa? Explore residential and commercial carpet, upholstery and area rug cleaning. Contact Iowa Carpet Care for a quote.",
+  description: "Need carpet cleaning in Iowa? Explore carpet, upholstery and area rug cleaning for homes and businesses. Contact Iowa Carpet Care to discuss your needs.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-    description: "Residential and commercial carpet, upholstery and area rug cleaning information for Iowa homes and businesses.",
+    description: "Carpet cleaning, upholstery cleaning and area rug care for Iowa homes and businesses. Contact Iowa Carpet Care about your cleaning needs.",
     url: "https://iowacarpetcare.com/",
     siteName: "Iowa Carpet Care",
   },
