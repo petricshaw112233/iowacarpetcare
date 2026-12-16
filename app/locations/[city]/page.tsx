@@ -45,7 +45,7 @@ export default async function CityLocationPage({params}:Props){
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqSchema)}}/>
   <section className="cityLocationHero cityProfileHero">
    <div className="eyebrow"><span/> IOWA CARPET CARE · LOCAL SERVICE AREA</div>
-   <p className="cityBreadcrumb"><Link href="/">Home</Link> / <Link href="/service-areas">Service Areas</Link> / {city}, Iowa</p>
+   <p className="cityBreadcrumb"><Link href="/">Home</Link> / <Link href="/locations">Iowa Service Areas</Link> / {city}, Iowa</p>
    <h1>Carpet cleaning &amp; upholstery services in <em>{city}, Iowa.</em></h1>
    <p className="cityLocationLead">Iowa Carpet Care helps homeowners, property managers, and businesses explore professional carpet, upholstery, and area rug cleaning in {city}. Review the services available in our directory and contact our team to confirm options for your property and address.</p>
    <div className="serviceAreasActions"><Link className="primaryBtn" href="/contact-us#contact-form">Request a Quote <span>↗</span></Link><a href="tel:+12282279301">Call +1 (228) 227-9301</a></div>
