@@ -2762,8 +2762,7 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Homeowner vacuuming a carpet, illustrating a DIY carpet-cleaning approach.",
     "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Professional cleaning worker operating commercial vacuum equipment in a furnished room."
-  }
-],
+  },
   ...[
   {
     "slug": "iowa-winter-carpet-salt-and-mud-care",
