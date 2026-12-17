@@ -114,6 +114,14 @@ export default function Home() {
         <span>CARPET CLEANING</span><b>✳</b><span>UPHOLSTERY CARE</span><b>✳</b><span>AREA RUG CLEANING</span><b>✳</b><span>COMMERCIAL SPACES</span>
       </div>
 
+      <section className="iccProofStrip" aria-label="Iowa Carpet Care service overview">
+        <div className="iccProofIntro"><span>CARE THAT COVERS</span><strong>Everyday spaces.<br />Every kind of surface.</strong></div>
+        <div className="iccProofMetric"><b>04</b><span>Cleaning services</span><small>Carpet · Upholstery · Rugs · Commercial</small></div>
+        <div className="iccProofMetric"><b>02</b><span>Property types</span><small>Residential &amp; commercial</small></div>
+        <div className="iccProofMetric"><b>03</b><span>Simple steps</span><small>Tell us · Discuss · Plan</small></div>
+        <div className="iccProofMetric"><b>IA</b><span>Iowa-focused care</span><small>Contact us about your location</small></div>
+      </section>
+
       <section className="iccServices sectionPad" id="iccServices">
         <div className="iccSectionIntro">
           <div>
