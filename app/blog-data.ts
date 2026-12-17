@@ -2775,7 +2775,7 @@ export const blogArticles:BlogArticle[]=[
       "Iowa Carpet Care",
       "Seasonal Maintenance"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "Iowa winter carpet care",
     "secondaryKeywords": [
