@@ -217,3 +217,26 @@
   .iccServiceCard:hover,.iccServiceCard:focus-within{transform:none}
   .iccServiceCard:hover .iccServiceImage img,.iccServiceCard:focus-within .iccServiceImage img{transform:none}
 }
+
+/* Premium motion polish: homepage hero entrance, image drift and interactive service cards */
+@keyframes iccFadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes iccSoftReveal{from{opacity:0;clip-path:inset(0 0 12% 0)}to{opacity:1;clip-path:inset(0)}}
+.iccHome .iccHeroCopy{animation:iccFadeUp .75s cubic-bezier(.2,.7,.25,1) both}
+.iccHome .iccHeroVisual{animation:iccSoftReveal .9s .12s ease-out both}
+.iccHome .iccHeroTrust span{animation:iccFadeUp .55s ease-out both}
+.iccHome .iccHeroTrust span:nth-child(2){animation-delay:.12s}
+.iccHome .iccHeroTrust span:nth-child(3){animation-delay:.24s}
+.iccHome .iccHeroImageMain img{transition:transform .9s cubic-bezier(.2,.7,.25,1),filter .5s}
+.iccHome .iccHeroImageMain:hover img{transform:scale(1.035);filter:saturate(1.04)}
+.iccHome .iccApproachImage img,.iccHome .iccJournalImage img{transition:transform .8s cubic-bezier(.2,.7,.25,1)}
+.iccHome .iccApproachImage:hover img,.iccHome .iccJournalImage:hover img{transform:scale(1.025)}
+.iccHome .iccButton,.iccHome .iccHeroCall,.iccHome .iccTextLink{transition:transform .25s ease,box-shadow .25s ease,color .25s ease}
+.iccHome .iccButton:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(23,107,91,.18)}
+@supports(animation-timeline:view()){
+ .iccHome .iccApproach,.iccHome .iccProcess,.iccHome .iccJournal,.iccHome .iccFaq{animation:iccFadeUp .7s ease-out both;animation-timeline:view();animation-range:entry 0% entry 28%}
+}
+@media(prefers-reduced-motion:reduce){
+ .iccHome .iccHeroCopy,.iccHome .iccHeroVisual,.iccHome .iccHeroTrust span,.iccHome .iccApproach,.iccHome .iccProcess,.iccHome .iccJournal,.iccHome .iccFaq{animation:none!important}
+ .iccHome .iccHeroImageMain img,.iccHome .iccApproachImage img,.iccHome .iccJournalImage img,.iccHome .iccButton{transition:none!important}
+ .iccHome .iccHeroImageMain:hover img,.iccHome .iccApproachImage:hover img,.iccHome .iccJournalImage:hover img{transform:none}
+}
