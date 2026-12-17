@@ -110,9 +110,9 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="iccServiceTicker" aria-label="Cleaning services">
-        <span>CARPET CLEANING</span><b>✳</b><span>UPHOLSTERY CARE</span><b>✳</b><span>AREA RUG CLEANING</span><b>✳</b><span>COMMERCIAL SPACES</span>
-      </div>
+      <nav className="iccServiceTicker" aria-label="Explore cleaning services">
+        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link>
+      </nav>
 
       <section className="iccProofStrip" aria-label="Iowa Carpet Care service overview">
         <div className="iccProofIntro"><span>CARE THAT COVERS</span><strong>Everyday spaces.<br />Every kind of surface.</strong></div>
