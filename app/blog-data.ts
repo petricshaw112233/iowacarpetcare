@@ -3511,6 +3511,210 @@ export const blogArticles:BlogArticle[]=[
   "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Professional carpet cleaning equipment on carpet"
 }
+{
+  "slug": "commercial-carpet-tile-cleaning-maintenance",
+  "title": "Commercial Carpet Tile Cleaning: Maintenance, Spots & Replacement Decisions",
+  "category": "Commercial Carpet Cleaning",
+  "excerpt": "A practical guide to maintaining carpet tiles in offices and facilities, handling spills, planning cleaning around traffic, and knowing when a damaged tile needs attention.",
+  "readTime": "7 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Commercial Cleaning",
+    "Carpet Tiles"
+  ],
+  "funnel": "MOFU",
+  "intent": "Informational",
+  "primaryKeyword": "commercial carpet tile cleaning",
+  "secondaryKeywords": [
+    "carpet tile maintenance",
+    "cleaning office carpet tiles",
+    "carpet tiles stain removal"
+  ],
+  "parentSlug": "office-carpet-maintenance-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Why carpet tiles need a location-based maintenance plan",
+      "paragraphs": [
+        "Carpet tiles are often used in commercial spaces because individual modules can sometimes be lifted or replaced, but cleaning needs still depend on fiber, backing, adhesive or installation system, and manufacturer instructions. A tile floor in a quiet office will collect soil differently from an entrance, corridor, breakroom, or reception area.",
+        "Start with a floor plan and mark the busiest routes, spill-prone areas, and rooms with limited access. The Carpet and Rug Institute's commercial maintenance standard recommends tailoring routine care and restorative cleaning to traffic and soil conditions rather than treating every space identically."
+      ]
+    },
+    {
+      "heading": "Routine vacuuming and prompt spill response",
+      "paragraphs": [
+        "Use vacuum equipment and settings approved for the installed carpet tile. Keep entrance mats and adjacent hard floors clean so grit and residue are not continually tracked onto carpet. Vacuum high-traffic routes more frequently than lightly used offices, and remove loose debris before it is ground into the pile.",
+        "For a spill, lift solids carefully and blot liquid with a clean absorbent cloth. Follow the tile maker's cleaning directions and spot-test any cleaner in an inconspicuous area. Avoid scrubbing aggressively, flooding seams, or mixing chemicals; these can damage fibers or leave residue."
+      ]
+    },
+    {
+      "heading": "Interim cleaning and deeper cleaning",
+      "paragraphs": [
+        "A maintenance plan can combine daily or scheduled vacuuming, prompt spotting, periodic interim cleaning, and restorative cleaning when soil levels call for it. Frequency charts published by CRI and carpet manufacturers are examples—not a universal schedule for every Iowa office. Traffic, weather tracked indoors, facility use, and carpet condition should guide the plan.",
+        "Before using moisture or a low-moisture system, confirm the method is compatible with the carpet tile, backing, adhesive, and installation. Discuss dry time, access restrictions, and how the work will be staged so areas can return to use safely."
+      ]
+    },
+    {
+      "heading": "When cleaning may not solve the problem",
+      "paragraphs": [
+        "A tile with frayed edges, curling, loose adhesive, backing damage, or permanent discoloration may need a flooring professional to assess it. Cleaning removes soil; it does not repair installation defects or restore damaged backing.",
+        "Keep spare tiles and installation details if available, and ask the facility or installer whether a replacement tile can be matched. For broader facility upkeep, see [office carpet maintenance](/blog/office-carpet-maintenance-guide), [the commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist), and [commercial cleaning options](/commercial-cleaning)."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Commercial Cleaning Standards",
+      "url": "https://carpet-rug.org/resources/cleaning-standards/",
+      "reason": "Industry maintenance standards and program guidance."
+    },
+    {
+      "label": "Shaw Contract: Commercial Carpet Maintenance",
+      "url": "https://qmsview.shawinc.com/Shaw-Contract-Group-PDMS/SCG-Product-Care/Carpet/SHG-Printed-Carpet-Maintenance",
+      "reason": "Manufacturer traffic-based care frequency examples."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpeted commercial office floor illustrating carpet tile maintenance",
+  "inlineImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Commercial carpet surface being inspected for maintenance"
+},
+{
+  "slug": "upholstery-cleaning-before-professional-appointment",
+  "title": "How to Prepare Your Sofa for Professional Upholstery Cleaning",
+  "category": "Upholstery Cleaning",
+  "excerpt": "A simple preparation checklist for sofa and chair cleaning: fabric labels, loose items, stain history, room access, and questions about drying and care.",
+  "readTime": "6 min read",
+  "service": "upholstery-cleaning",
+  "tags": [
+    "Upholstery Cleaning",
+    "Appointment Preparation"
+  ],
+  "funnel": "MOFU",
+  "intent": "Commercial Investigation",
+  "primaryKeyword": "prepare sofa for professional upholstery cleaning",
+  "secondaryKeywords": [
+    "upholstery cleaning preparation",
+    "before sofa cleaning appointment",
+    "professional couch cleaning checklist"
+  ],
+  "parentSlug": "upholstery-cleaning-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Find the care label and identify the material",
+      "paragraphs": [
+        "Before the appointment, locate the furniture manufacturer's tag or care instructions if possible. Upholstery may contain natural fibers, synthetics, blends, leather, specialty finishes, or mixed components; one cleaning method is not suitable for every piece.",
+        "Photograph the label and share it with the cleaner. If it is missing, mention that rather than guessing. Manufacturer codes and instructions can help determine whether a water-based, solvent-based, or other approach is permitted."
+      ]
+    },
+    {
+      "heading": "Clear the furniture and make the work area accessible",
+      "paragraphs": [
+        "Remove throws, loose cushions, toys, remotes, and small objects from the sofa or chair. Keep pets and children away from the work area while equipment, cleaning solutions, or damp upholstery are present, following the provider's and product's safety instructions.",
+        "Move nearby lightweight items if practical, but do not try to lift heavy furniture alone. Tell the provider about tight access, stairs, delicate flooring, or pieces that cannot be moved so the work can be planned safely."
+      ]
+    },
+    {
+      "heading": "Share stain, odor, and previous-treatment details",
+      "paragraphs": [
+        "Point out spills, pet accidents, heavily used armrests, fading, worn seams, loose threads, and any areas that concern you. Explain what caused a stain if known, when it happened, and which sprays or home remedies have already been applied.",
+        "This history matters: residue from previous products, dye transfer, fabric wear, and old stains can respond differently from fresh soil. Avoid applying another cleaner just before the visit, because it may complicate assessment or leave extra residue."
+      ]
+    },
+    {
+      "heading": "Ask about method, drying, and realistic results",
+      "paragraphs": [
+        "Ask how the fabric will be inspected, whether a discreet colorfastness test is appropriate, what cleaning method is proposed, and how much moisture is expected. Drying depends on fabric, construction, method, room airflow, and conditions; request guidance rather than assuming a fixed time.",
+        "Cleaning may improve removable soil but cannot promise to reverse fading, abrasion, permanent dye changes, or structural damage. Read [upholstery cleaning codes explained](/blog/upholstery-cleaning-codes-explained), [when to hire an upholstery cleaner](/blog/when-to-hire-professional-upholstery-cleaning), and explore [upholstery cleaning](/services/upholstery-cleaning)."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "La-Z-Boy: Fabric and Leather Care",
+      "url": "https://www.la-z-boy.com/content/CustomerCare/fabric-and-leather-care/",
+      "reason": "Furniture-maker guidance on upholstery cleaning codes and fabric care."
+    },
+    {
+      "label": "IKEA: Upholstery Cleaning Guide",
+      "url": "https://www.ikea.com/ch/en/product-guides/cleaning-upholstery-pub5ec022a0/",
+      "reason": "Manufacturer guidance on upholstery materials and cautious cleaning."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Sofa and cushions in a living room before upholstery cleaning",
+  "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Upholstery cleaning tool on fabric sofa"
+},
+{
+  "slug": "commercial-carpet-cleaning-business-hours-vs-after-hours",
+  "title": "Commercial Carpet Cleaning During Business Hours or After Hours?",
+  "category": "Commercial Carpet Cleaning",
+  "excerpt": "Compare daytime and after-hours carpet cleaning for offices and facilities, including access, disruption, drying, safety, and how to plan work in stages.",
+  "readTime": "6 min read",
+  "service": "carpet-cleaning",
+  "tags": [
+    "Commercial Cleaning",
+    "Scheduling"
+  ],
+  "funnel": "MOFU",
+  "intent": "Commercial Investigation",
+  "primaryKeyword": "commercial carpet cleaning after hours",
+  "secondaryKeywords": [
+    "office carpet cleaning business hours",
+    "commercial carpet cleaning schedule",
+    "carpet cleaning office disruption"
+  ],
+  "parentSlug": "office-carpet-maintenance-guide",
+  "contentType": "cluster",
+  "sections": [
+    {
+      "heading": "Choose a schedule around building use",
+      "paragraphs": [
+        "Daytime cleaning may suit areas that are already quiet or can be temporarily closed, while after-hours work may reduce interruptions in busy offices. The best timing depends on tenant schedules, access rules, security procedures, and which rooms can be taken out of use.",
+        "Instead of assuming the entire building must be cleaned at once, consider separating entrances, corridors, meeting rooms, and private offices into planned zones. A staged plan can help keep unaffected areas available, subject to the cleaning method and site conditions."
+      ]
+    },
+    {
+      "heading": "What to coordinate before the visit",
+      "paragraphs": [
+        "Confirm who can unlock rooms, move light items, approve access to restricted areas, and report spills or sensitive flooring. Identify alarm and security procedures, elevator or loading access, parking, and any building rules for contractors.",
+        "Agree on which areas will be cleaned, the proposed method, estimated work window, ventilation needs, expected drying guidance, and how wet or temporarily closed areas will be marked. Ask the provider to clarify any equipment noise or odors associated with the method."
+      ]
+    },
+    {
+      "heading": "Consider drying, ventilation, and safe reopening",
+      "paragraphs": [
+        "Carpet drying time varies with cleaning method, fiber and backing, moisture removal, airflow, temperature, and room conditions. A late-night appointment does not automatically mean carpet will be dry by opening time; ask for realistic guidance based on the proposed process.",
+        "Follow instructions about foot traffic, furniture placement, ventilation, and protective tabs. Keep people away from damp areas when needed, and do not cover carpet or move heavy furniture back before the provider says it is appropriate."
+      ]
+    },
+    {
+      "heading": "Plan recurring maintenance by traffic and soil",
+      "paragraphs": [
+        "A commercial program can combine routine vacuuming, prompt spotting, interim cleaning, and periodic restorative cleaning. CRI 204 and manufacturer guidance emphasize adapting frequency to traffic and soil; entrances and corridors generally need more attention than lightly used rooms.",
+        "For planning, use [office carpet maintenance](/blog/office-carpet-maintenance-guide), [high-traffic carpet cleaning](/blog/high-traffic-area-carpet-cleaning-guide), and [commercial carpet cleaning quote checklist](/blog/commercial-carpet-cleaning-quote-checklist). You can also review [commercial cleaning services](/commercial-cleaning) and discuss the site's operating hours when requesting an estimate."
+      ]
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Commercial Cleaning Standards",
+      "url": "https://carpet-rug.org/resources/cleaning-standards/",
+      "reason": "Commercial carpet maintenance standard and planning guidance."
+    },
+    {
+      "label": "Carpet and Rug Institute: Commercial Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-business/cleaning-and-maintenance/",
+      "reason": "Routine care, spotting, and cleaning program information."
+    }
+  ],
+  "mainImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Commercial office carpet and work area suitable for scheduled maintenance",
+  "inlineImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Commercial carpet floor being maintained"
+}
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
