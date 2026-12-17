@@ -2143,7 +2143,6 @@ export const blogArticles:BlogArticle[]=[
   "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Professional carpet extraction equipment used during deep cleaning."
 },
-[
   {
     "slug": "how-to-remove-coffee-stains-from-carpet",
     "title": "How to Remove Coffee Stains from Carpet Without Spreading Them",
