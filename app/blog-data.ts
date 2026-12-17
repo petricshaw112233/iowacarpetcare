@@ -3122,7 +3122,7 @@ export const blogArticles:BlogArticle[]=[
     "furniture marks in carpet"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why furniture leaves dents in carpet",
