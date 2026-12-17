@@ -3065,7 +3065,7 @@ export const blogArticles:BlogArticle[]=[
       "rental carpet cleaning checklist"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpeted rental living room ready for inspection",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -3113,7 +3113,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Maintenance",
     "Furniture"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "how to remove furniture dents from carpet",
   "secondaryKeywords": [
