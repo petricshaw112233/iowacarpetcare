@@ -2789,6 +2789,7 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Cozy home entryway with carpet during winter care season",
     "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Cleaning equipment used for carpet maintenance",
+    "externalLinks": [],
     "sections": [
       {
         "heading": "Why winter traffic leaves different marks on carpet",
