@@ -14,7 +14,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Cleaning",
       "Pillar guide"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "carpet cleaning guide",
     "secondaryKeywords": [
@@ -22,7 +22,7 @@ export const blogArticles:BlogArticle[]=[
       "professional carpet cleaning",
       "carpet stain removal"
     ],
-    "contentType": "pillar",
+    "contentType": "pillar" as const,
     "sections": [
       {
         "heading": "Understand your carpet before cleaning",
@@ -75,7 +75,7 @@ export const blogArticles:BlogArticle[]=[
       "Upholstery Cleaning",
       "Pillar guide"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "upholstery cleaning guide",
     "secondaryKeywords": [
@@ -83,7 +83,7 @@ export const blogArticles:BlogArticle[]=[
       "upholstery fabric care",
       "professional upholstery cleaning"
     ],
-    "contentType": "pillar",
+    "contentType": "pillar" as const,
     "sections": [
       {
         "heading": "Identify the fabric before cleaning",
@@ -136,7 +136,7 @@ export const blogArticles:BlogArticle[]=[
       "Area Rug Cleaning",
       "Pillar guide"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "area rug cleaning guide",
     "secondaryKeywords": [
@@ -145,7 +145,7 @@ export const blogArticles:BlogArticle[]=[
       "Persian rug care",
       "rug fiber types"
     ],
-    "contentType": "pillar",
+    "contentType": "pillar" as const,
     "sections": [
       {
         "heading": "Identify rug fiber and construction",
@@ -225,7 +225,7 @@ export const blogArticles:BlogArticle[]=[
       "professional carpet cleaning frequency",
       "how often to deep clean carpet"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -240,7 +240,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Woman vacuuming a patterned carpet as part of regular home maintenance.",
     "inlineImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -278,7 +278,7 @@ export const blogArticles:BlogArticle[]=[
       "carpet looks dirty after cleaning",
       "carpet traffic lane soil"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -293,7 +293,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet vacuuming in a home, illustrating soil and maintenance concerns.",
     "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -331,7 +331,7 @@ export const blogArticles:BlogArticle[]=[
       "how to blot carpet stains",
       "carpet spot cleaning tips"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -346,7 +346,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/9462133/pexels-photo-9462133.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Vacuum cleaner positioned on a carpet, illustrating carpet surface care.",
     "inlineImage": "https://images.pexels.com/photos/4107276/pexels-photo-4107276.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -384,7 +384,7 @@ export const blogArticles:BlogArticle[]=[
       "how to remove pet urine smell from carpet",
       "pet stain and odor treatment"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -399,7 +399,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/27176671/pexels-photo-27176671.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Homeowner cleaning a living room, illustrating household carpet care.",
     "inlineImage": "https://images.pexels.com/photos/4107284/pexels-photo-4107284.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -437,7 +437,7 @@ export const blogArticles:BlogArticle[]=[
       "office carpet cleaning",
       "commercial carpet maintenance"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "externalLinks": [
       {
@@ -452,7 +452,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/8055186/pexels-photo-8055186.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet vacuuming in a shared modern living room, illustrating routine maintenance.",
     "inlineImage": "https://images.pexels.com/photos/13043795/pexels-photo-13043795.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -490,7 +490,7 @@ export const blogArticles:BlogArticle[]=[
       "how to clean fabric sofa",
       "sofa cleaning tips"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -505,7 +505,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person arranging sofa cushions during everyday fabric sofa care.",
     "inlineImage": "https://images.pexels.com/photos/8381830/pexels-photo-8381830.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -543,7 +543,7 @@ export const blogArticles:BlogArticle[]=[
       "what do W S WS X mean on couch",
       "sofa fabric cleaning code"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "externalLinks": [
       {
@@ -558,7 +558,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4098780/pexels-photo-4098780.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person in protective clothing cleaning a couch, illustrating upholstery fabric care.",
     "inlineImage": "https://images.pexels.com/photos/17264275/pexels-photo-17264275.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -596,7 +596,7 @@ export const blogArticles:BlogArticle[]=[
       "how to clean sofa cushions",
       "upholstery cleaning service"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -611,7 +611,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4401538/pexels-photo-4401538.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a cleaner vacuuming a sofa chair, illustrating cushion and upholstery care.",
     "inlineImage": "https://images.pexels.com/photos/4401535/pexels-photo-4401535.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -649,7 +649,7 @@ export const blogArticles:BlogArticle[]=[
       "wool vs synthetic rug cleaning",
       "area rug fiber types"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -664,7 +664,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/35930285/pexels-photo-35930285.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Ornate Persian rug in a sunlit interior, illustrating rug patterns and materials.",
     "inlineImage": "https://images.pexels.com/photos/28428694/pexels-photo-28428694.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -702,7 +702,7 @@ export const blogArticles:BlogArticle[]=[
       "professional wool rug cleaning",
       "how to clean a wool rug"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -717,7 +717,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6634455/pexels-photo-6634455.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of handmade wool textile fibers showing rug texture.",
     "inlineImage": "https://images.pexels.com/photos/6969791/pexels-photo-6969791.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -755,7 +755,7 @@ export const blogArticles:BlogArticle[]=[
       "Persian rug cleaning",
       "how to care for Persian rug"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -770,7 +770,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/14337369/pexels-photo-14337369.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a traditional Persian rug with detailed patterns.",
     "inlineImage": "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -808,7 +808,7 @@ export const blogArticles:BlogArticle[]=[
       "do you need a rug pad",
       "rug pad maintenance"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "externalLinks": [
       {
@@ -823,7 +823,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/10409984/pexels-photo-10409984.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Collection of Persian rugs displayed indoors, illustrating rug placement and protection.",
     "inlineImage": "https://images.pexels.com/photos/32072732/pexels-photo-32072732.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -861,7 +861,7 @@ export const blogArticles:BlogArticle[]=[
       "area rug cleaning service",
       "professional carpet cleaning"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "externalLinks": [
       {
@@ -876,7 +876,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4107278/pexels-photo-4107278.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person vacuuming a floral area carpet, illustrating differences in floor textile care.",
     "inlineImage": "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -889,7 +889,7 @@ export const blogArticles:BlogArticle[]=[
     "excerpt": "Compare DIY rental machines and professional carpet cleaning by equipment, time, moisture, stain type, and realistic results.",
     "readTime": "7 min read",
     "service": "carpet-cleaning",
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "primaryKeyword": "professional carpet cleaning vs rental machine",
     "secondaryKeywords": [
@@ -932,7 +932,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Homeowner vacuuming a carpet, illustrating a DIY carpet-cleaning approach.",
     "inlineImage": "https://images.pexels.com/photos/5591455/pexels-photo-5591455.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -945,7 +945,7 @@ export const blogArticles:BlogArticle[]=[
     "excerpt": "A homeowner's checklist for comparing carpet cleaning companies, service scope, methods, insurance, reviews, and written estimates.",
     "readTime": "8 min read",
     "service": "carpet-cleaning",
-    "funnel": "BOFU",
+    "funnel": "BOFU" as const,
     "intent": "Transactional / service selection",
     "primaryKeyword": "best carpet cleaning company",
     "secondaryKeywords": [
@@ -988,7 +988,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/7484843/pexels-photo-7484843.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Person vacuuming a rug in a bright living room, illustrating carpet care decisions.",
     "inlineImage": "https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1001,7 +1001,7 @@ export const blogArticles:BlogArticle[]=[
     "excerpt": "A practical buyer's checklist for comparing commercial carpet cleaning proposals, access plans, schedules, and ongoing maintenance.",
     "readTime": "7 min read",
     "service": "carpet-cleaning",
-    "funnel": "BOFU",
+    "funnel": "BOFU" as const,
     "intent": "Transactional / quote evaluation",
     "primaryKeyword": "commercial carpet cleaning services",
     "secondaryKeywords": [
@@ -1044,7 +1044,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4107275/pexels-photo-4107275.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Overhead view of carpet vacuuming, illustrating cleaning maintenance work.",
     "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1057,7 +1057,7 @@ export const blogArticles:BlogArticle[]=[
     "excerpt": "Learn when routine sofa care is no longer enough, what fabric details to prepare, and how to evaluate a professional upholstery cleaning service.",
     "readTime": "7 min read",
     "service": "upholstery-cleaning",
-    "funnel": "BOFU",
+    "funnel": "BOFU" as const,
     "intent": "Transactional / service selection",
     "primaryKeyword": "professional upholstery cleaning service",
     "secondaryKeywords": [
@@ -1100,7 +1100,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/4577383/pexels-photo-4577383.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Decorative cushions on a sofa, illustrating fabric upholstery condition and care.",
     "inlineImage": "https://images.pexels.com/photos/7587779/pexels-photo-7587779.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1113,7 +1113,7 @@ export const blogArticles:BlogArticle[]=[
     "excerpt": "Compare rug cleaning providers by fiber knowledge, dye testing, construction, fringe care, handling, and service expectations.",
     "readTime": "7 min read",
     "service": "area-rug-cleaning",
-    "funnel": "BOFU",
+    "funnel": "BOFU" as const,
     "intent": "Transactional / service selection",
     "primaryKeyword": "professional area rug cleaning",
     "secondaryKeywords": [
@@ -1156,7 +1156,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/41010875/pexels-photo-41010875.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Close-up of a rolled Persian rug showing its pattern, pile and tassel construction.",
     "inlineImage": "https://images.pexels.com/photos/2029665/pexels-photo-2029665.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -1173,7 +1173,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Drying guide"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "how long does carpet take to dry after cleaning",
   "secondaryKeywords": [
@@ -1182,7 +1182,7 @@ export const blogArticles:BlogArticle[]=[
     "professional carpet cleaning drying"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why carpet drying time varies",
@@ -1248,7 +1248,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Preparation checklist"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial investigation",
   "primaryKeyword": "how to prepare for professional carpet cleaning",
   "secondaryKeywords": [
@@ -1257,7 +1257,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet cleaning appointment checklist"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Confirm the service details in advance",
@@ -1323,7 +1323,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Moving checklist"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial investigation",
   "primaryKeyword": "carpet cleaning move in move out",
   "secondaryKeywords": [
@@ -1332,7 +1332,7 @@ export const blogArticles:BlogArticle[]=[
     "rental carpet cleaning checklist"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Decide when cleaning should happen",
@@ -1398,7 +1398,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Service guide"
   ],
-  "funnel": "BOFU",
+  "funnel": "BOFU" as const,
   "intent": "Transactional / service selection",
   "primaryKeyword": "professional carpet cleaning appointment",
   "secondaryKeywords": [
@@ -1407,7 +1407,7 @@ export const blogArticles:BlogArticle[]=[
     "book carpet cleaning service"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Start with a conversation about your carpet",
@@ -1474,7 +1474,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Winter care"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "how to remove road salt stains from carpet",
   "secondaryKeywords": [
@@ -1483,7 +1483,7 @@ export const blogArticles:BlogArticle[]=[
     "Iowa winter carpet care"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why does road salt leave marks on carpet?",
@@ -1542,7 +1542,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Stain troubleshooting"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "why carpet stains reappear after cleaning",
   "secondaryKeywords": [
@@ -1551,7 +1551,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet cleaning residue"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What is carpet wicking?",
@@ -1610,7 +1610,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Stain removal"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "cleaning wine stains from carpet",
   "secondaryKeywords": [
@@ -1619,7 +1619,7 @@ export const blogArticles:BlogArticle[]=[
     "wine spill on carpet"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What should you do immediately after a wine spill?",
@@ -1678,7 +1678,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Stain removal"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "cleaning blood stains from carpet",
   "secondaryKeywords": [
@@ -1687,7 +1687,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet blood stain removal"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What is the safest first response to a fresh blood spot?",
@@ -1746,7 +1746,7 @@ export const blogArticles:BlogArticle[]=[
     "Upholstery Cleaning",
     "Dining chair care"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "cleaning dining room chairs upholstery",
   "secondaryKeywords": [
@@ -1755,7 +1755,7 @@ export const blogArticles:BlogArticle[]=[
     "upholstery spot cleaning"
   ],
   "parentSlug": "upholstery-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why should you identify the chair fabric first?",
@@ -1814,7 +1814,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "High-traffic maintenance"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Informational / commercial investigation",
   "primaryKeyword": "high traffic area carpet cleaning",
   "secondaryKeywords": [
@@ -1823,7 +1823,7 @@ export const blogArticles:BlogArticle[]=[
     "commercial high traffic carpet maintenance"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Which parts of a building need extra carpet attention?",
@@ -1882,7 +1882,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Cleaning methods"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "does steam cleaning carpet remove stains",
   "secondaryKeywords": [
@@ -1891,7 +1891,7 @@ export const blogArticles:BlogArticle[]=[
     "professional carpet stain removal"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Does steam cleaning remove every carpet stain?",
@@ -1950,7 +1950,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Maintenance troubleshooting"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "carpet gets dirty again after cleaning",
   "secondaryKeywords": [
@@ -1959,7 +1959,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet cleaning residue"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What does rapid re-soiling look like?",
@@ -2018,7 +2018,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Food stain care"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "how to remove greasy food stains from carpet",
   "secondaryKeywords": [
@@ -2027,7 +2027,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet grease spot removal"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What should you do when greasy food lands on carpet?",
@@ -2086,7 +2086,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Cleaning",
     "Ink stain care"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "how to remove ink stains from carpet",
   "secondaryKeywords": [
@@ -2095,7 +2095,7 @@ export const blogArticles:BlogArticle[]=[
     "pen ink on carpet"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why does ink need a cautious cleaning approach?",
@@ -2154,7 +2154,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Cleaning",
       "Coffee stain care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "how to remove coffee stains from carpet",
     "secondaryKeywords": [
@@ -2163,7 +2163,7 @@ export const blogArticles:BlogArticle[]=[
       "dried coffee stain carpet"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "What should you do immediately after a coffee spill?",
@@ -2215,7 +2215,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Cleaning",
       "Wax stain care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "how to remove candle wax from carpet",
     "secondaryKeywords": [
@@ -2224,7 +2224,7 @@ export const blogArticles:BlogArticle[]=[
       "colored candle wax carpet"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Let the wax cool before trying to lift it",
@@ -2276,7 +2276,7 @@ export const blogArticles:BlogArticle[]=[
       "Upholstery Cleaning",
       "Microfiber sofa care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "how to clean a microfiber couch",
     "secondaryKeywords": [
@@ -2285,7 +2285,7 @@ export const blogArticles:BlogArticle[]=[
       "microfiber sofa care code"
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Identify the microfiber and read its care label first",
@@ -2337,7 +2337,7 @@ export const blogArticles:BlogArticle[]=[
       "Upholstery Cleaning",
       "Leather furniture care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "how to clean a leather sofa",
     "secondaryKeywords": [
@@ -2346,7 +2346,7 @@ export const blogArticles:BlogArticle[]=[
       "clean leather upholstery"
     ],
     "parentSlug": "upholstery-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Identify the leather finish before cleaning",
@@ -2398,7 +2398,7 @@ export const blogArticles:BlogArticle[]=[
       "Area Rug Cleaning",
       "Pet accident care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "pet urine on area rug",
     "secondaryKeywords": [
@@ -2407,7 +2407,7 @@ export const blogArticles:BlogArticle[]=[
       "pet odor area rug"
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Why is pet urine different on an area rug?",
@@ -2459,7 +2459,7 @@ export const blogArticles:BlogArticle[]=[
       "Area Rug Cleaning",
       "Rug fringe care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "how to clean area rug fringe",
     "secondaryKeywords": [
@@ -2468,7 +2468,7 @@ export const blogArticles:BlogArticle[]=[
       "how to vacuum rug fringe"
     ],
     "parentSlug": "area-rug-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Why is rug fringe easy to damage?",
@@ -2520,7 +2520,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Cleaning",
       "Post-renovation care"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "carpet cleaning after renovation",
     "secondaryKeywords": [
@@ -2529,7 +2529,7 @@ export const blogArticles:BlogArticle[]=[
       "post renovation carpet cleaning"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Protect carpet before the renovation work begins",
@@ -2581,7 +2581,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Cleaning",
       "Cleaning methods"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "primaryKeyword": "hot water extraction vs low moisture carpet cleaning",
     "secondaryKeywords": [
@@ -2590,7 +2590,7 @@ export const blogArticles:BlogArticle[]=[
       "hot water extraction carpet cleaning"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "What is hot water extraction?",
@@ -2647,7 +2647,7 @@ export const blogArticles:BlogArticle[]=[
       "Commercial Cleaning",
       "School facilities"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "primaryKeyword": "school carpet cleaning",
     "secondaryKeywords": [
@@ -2656,7 +2656,7 @@ export const blogArticles:BlogArticle[]=[
       "school carpet cleaning schedule"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Why do school carpeted areas need a zone-based plan?",
@@ -2713,7 +2713,7 @@ export const blogArticles:BlogArticle[]=[
       "Commercial Cleaning",
       "Restaurant facilities"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial investigation",
     "primaryKeyword": "restaurant carpet cleaning",
     "secondaryKeywords": [
@@ -2722,7 +2722,7 @@ export const blogArticles:BlogArticle[]=[
       "cleaning carpet in dining areas"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "sections": [
       {
         "heading": "Which restaurant carpet zones need the most attention?",
@@ -2832,7 +2832,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Appearance",
       "Care Guide"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "carpet pile shading vs stains",
     "secondaryKeywords": [
@@ -2841,7 +2841,7 @@ export const blogArticles:BlogArticle[]=[
       "carpet stains identification"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet texture showing pile and surface appearance",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -2888,7 +2888,7 @@ export const blogArticles:BlogArticle[]=[
       "Carpet Maintenance",
       "Stairs"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "carpeted stairs cleaning",
     "secondaryKeywords": [
@@ -2897,7 +2897,7 @@ export const blogArticles:BlogArticle[]=[
       "stair carpet traffic wear"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpeted home interior illustrating stair and floor care",
     "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -2944,7 +2944,7 @@ export const blogArticles:BlogArticle[]=[
       "Home Sale",
       "Residential"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial Investigation",
     "primaryKeyword": "carpet cleaning before home showing",
     "secondaryKeywords": [
@@ -2953,7 +2953,7 @@ export const blogArticles:BlogArticle[]=[
       "home staging carpet care"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Clean living room carpet in a staged home",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -3000,7 +3000,7 @@ export const blogArticles:BlogArticle[]=[
       "Renovation",
       "Carpet Maintenance"
     ],
-    "funnel": "TOFU",
+    "funnel": "TOFU" as const,
     "intent": "Informational",
     "primaryKeyword": "carpet cleaning after renovation dust",
     "secondaryKeywords": [
@@ -3009,7 +3009,7 @@ export const blogArticles:BlogArticle[]=[
       "post renovation carpet care"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet surface in a residential room after home improvement",
     "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
@@ -3056,7 +3056,7 @@ export const blogArticles:BlogArticle[]=[
       "Rental Properties",
       "Turnover"
     ],
-    "funnel": "MOFU",
+    "funnel": "MOFU" as const,
     "intent": "Commercial Investigation",
     "primaryKeyword": "rental property carpet cleaning turnover",
     "secondaryKeywords": [
@@ -3181,7 +3181,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Maintenance",
     "Carpet Installation"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "carpet ripples and bubbles",
   "secondaryKeywords": [
@@ -3190,7 +3190,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet wrinkles causes"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "How carpet ripples develop",
@@ -3249,7 +3249,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Odor",
     "Moisture"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "musty smell in carpet",
   "secondaryKeywords": [
@@ -3258,7 +3258,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet odor moisture"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What a musty carpet odor can indicate",
@@ -3317,7 +3317,7 @@ export const blogArticles:BlogArticle[]=[
     "Residential Cleaning",
     "Seasonal"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial Investigation",
   "primaryKeyword": "carpet cleaning before holiday guests",
   "secondaryKeywords": [
@@ -3326,7 +3326,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet cleaning guest room"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Prioritize rooms guests will use",
@@ -3385,7 +3385,7 @@ export const blogArticles:BlogArticle[]=[
     "Residential Cleaning",
     "Family Homes"
   ],
-  "funnel": "TOFU",
+  "funnel": "TOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "carpet cleaning for kids playroom",
   "secondaryKeywords": [
@@ -3394,7 +3394,7 @@ export const blogArticles:BlogArticle[]=[
     "kids carpet stain cleaning"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Manage crumbs, grit, and everyday soil",
@@ -3453,7 +3453,7 @@ export const blogArticles:BlogArticle[]=[
     "Carpet Protection",
     "Professional Cleaning"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial Investigation",
   "primaryKeyword": "carpet protector after cleaning",
   "secondaryKeywords": [
@@ -3462,7 +3462,7 @@ export const blogArticles:BlogArticle[]=[
     "does carpet protector work"
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "What carpet protector is intended to do",
@@ -3521,7 +3521,7 @@ export const blogArticles:BlogArticle[]=[
     "Commercial Cleaning",
     "Carpet Tiles"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Informational",
   "primaryKeyword": "commercial carpet tile cleaning",
   "secondaryKeywords": [
@@ -3530,7 +3530,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet tiles stain removal"
   ],
   "parentSlug": "office-carpet-maintenance-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Why carpet tiles need a location-based maintenance plan",
@@ -3589,7 +3589,7 @@ export const blogArticles:BlogArticle[]=[
     "Upholstery Cleaning",
     "Appointment Preparation"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial Investigation",
   "primaryKeyword": "prepare sofa for professional upholstery cleaning",
   "secondaryKeywords": [
@@ -3598,7 +3598,7 @@ export const blogArticles:BlogArticle[]=[
     "professional couch cleaning checklist"
   ],
   "parentSlug": "upholstery-cleaning-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Find the care label and identify the material",
@@ -3657,7 +3657,7 @@ export const blogArticles:BlogArticle[]=[
     "Commercial Cleaning",
     "Scheduling"
   ],
-  "funnel": "MOFU",
+  "funnel": "MOFU" as const,
   "intent": "Commercial Investigation",
   "primaryKeyword": "commercial carpet cleaning after hours",
   "secondaryKeywords": [
@@ -3666,7 +3666,7 @@ export const blogArticles:BlogArticle[]=[
     "carpet cleaning office disruption"
   ],
   "parentSlug": "office-carpet-maintenance-guide",
-  "contentType": "cluster",
+  "contentType": "cluster" as const,
   "sections": [
     {
       "heading": "Choose a schedule around building use",
