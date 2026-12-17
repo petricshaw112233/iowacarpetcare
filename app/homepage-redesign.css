@@ -1,242 +1,44 @@
-/* Final Iowa Carpet Care homepage system — inspired by the two supplied PureWeave references */
-:root{--icc-home-bg:#071b1a;--icc-home-panel:#0d2725;--icc-home-panel-2:#123331;--icc-home-teal:#51d0c2;--icc-home-teal-soft:#a7e8df;--icc-home-cream:#f6f7f1;--icc-home-paper:#edf2ec;--icc-home-ink:#102522;--icc-home-muted:#a8bfba;--icc-home-line:rgba(178,220,211,.16)}
-.iccHome{background:var(--icc-home-bg);color:#f4f8f4;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
-.iccHome a{transition:color .2s,background .2s,border-color .2s,transform .2s}
-.iccHome .topBar{background:#041211;border-color:#183532;color:#a5c2bc}
-.iccHome .topContactLinks a{color:var(--icc-home-teal-soft)}
-.iccHome .siteHeader{background:rgba(6,25,24,.96);border-color:#1b3c38}
-.iccHome .brandType strong{color:#f5f8f2}
-.iccHome .brandType>span{color:var(--icc-home-teal)}
-.iccHome .mainNav{color:#d3e3dd}
-.iccHome .mainNav a:hover{color:var(--icc-home-teal)}
-.iccHome .mainNav a:after{background:var(--icc-home-teal)}
-.iccHome .headerCta{background:var(--icc-home-teal);border-color:var(--icc-home-teal);color:#06211f;border-radius:3px}
-.iccHome .headerCta:hover{background:#8ce3d8;border-color:#8ce3d8}
-.iccHome .mobileMenu summary{border-color:#36736b}
-.iccHome .mobileMenu summary span{background:var(--icc-home-teal)}
-.iccHome .mobileMenu nav{background:#0d2926;border-color:#2b5c55}
-.iccHome .mobileMenu nav a{color:#e9f4ef}
-.iccHero{position:relative;min-height:680px;padding:86px clamp(22px,8vw,128px) 78px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:5vw;background:radial-gradient(ellipse at 77% 43%,#16433e 0%,#0d2b29 38%,#071b1a 78%);border-bottom:1px solid #1a4540}
-.iccHeroGlow{position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-180px;background:radial-gradient(circle,rgba(81,208,194,.12),transparent 68%);pointer-events:none}
-.iccHeroCopy{position:relative;z-index:2;max-width:650px}
-.iccEyebrow{display:flex;align-items:center;gap:10px;color:var(--icc-home-teal);font-size:9px;font-weight:800;letter-spacing:.19em;line-height:1.5}
-.iccEyebrow>span{width:25px;height:2px;background:var(--icc-home-teal);display:inline-block;flex:0 0 25px}
-.iccHero h1{font:800 clamp(52px,6vw,82px)/.99 Arial,Helvetica,sans-serif;letter-spacing:-.065em;color:#f5f7f1;margin:26px 0 22px}
-.iccHero h1 em,.iccSectionIntro h2 em,.iccApproach h2 em,.iccCommercial h2 em,.iccLocal h2 em,.iccJournal h2 em,.iccFaq h2 em,.iccFinalCta h2 em{font-style:normal;color:var(--icc-home-teal)}
-.iccHeroCopy>p{max-width:520px;color:#c0d3ce;font-size:15px;line-height:1.9;margin:0}
-.iccHeroActions{display:flex;align-items:center;gap:28px;margin-top:34px}
-.iccButton{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:16px 21px;font-size:11px;font-weight:800;letter-spacing:.04em;text-decoration:none;border:1px solid transparent;border-radius:3px}
-.iccButton span{font-size:17px}
-.iccButtonPrimary{background:var(--icc-home-teal);border-color:var(--icc-home-teal);color:#062321}
-.iccButtonPrimary:hover{background:#a2eee4;border-color:#a2eee4;color:#062321;transform:translateY(-2px)}
-.iccTextLink{color:#e0eeea;font-size:11px;font-weight:700}
-.iccTextLink span{margin-left:8px;color:var(--icc-home-teal)}
-.iccHeroTrust{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:38px;padding-top:22px;border-top:1px solid var(--icc-home-line)}
-.iccHeroTrust span{display:flex;align-items:center;gap:7px;color:#b8ccc6;font-size:9px;font-weight:600}
-.iccHeroTrust i{font-style:normal;width:16px;height:16px;display:grid;place-items:center;border-radius:50%;background:#174b45;color:var(--icc-home-teal);font-size:10px}
-.iccHeroVisual{height:490px;max-width:620px;width:100%;justify-self:end;position:relative}
-.iccHeroOutline{position:absolute;width:78%;height:88%;right:3%;top:3%;border:1px solid rgba(81,208,194,.34);border-radius:48% 48% 4px 4px;transform:rotate(5deg)}
-.iccHeroImageMain{position:absolute;z-index:1;right:8%;top:6%;width:72%;height:84%;overflow:hidden;border-radius:48% 48% 4px 4px;background:#1a3935;box-shadow:0 30px 75px #0008}
-.iccHeroImageMain:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(3,17,16,.45))}
-.iccHeroImageMain img,.iccHeroImageFloat img,.iccServiceImage img,.iccApproachImage>img,.iccCommercialVisual img,.iccJournalImage img{width:100%;height:100%;object-fit:cover;display:block}
-.iccImageCaption{position:absolute;z-index:2;left:16px;right:16px;bottom:16px;display:flex;align-items:center;gap:11px;padding:13px;background:rgba(5,27,25,.94);border:1px solid rgba(133,221,209,.2)}
-.iccCaptionMark{width:34px;height:34px;display:grid;place-items:center;background:#164b45;color:var(--icc-home-teal);font-size:17px}
-.iccImageCaption strong,.iccImageCaption small{display:block}
-.iccImageCaption strong{font-size:11px;color:#f4f8f4}
-.iccImageCaption small{font-size:9px;color:#a9c4bd;margin-top:4px}
-.iccHeroImageFloat{position:absolute;z-index:3;left:0;top:16%;width:35%;height:36%;border:5px solid #0d2c29;box-shadow:0 18px 45px #0008;transform:rotate(-5deg);overflow:hidden;background:#183a36}
-.iccHeroImageFloat span{position:absolute;bottom:0;left:0;right:0;padding:9px 5px;background:#06201e;color:var(--icc-home-teal);text-align:center;font-size:7px;font-weight:800;letter-spacing:.14em}
-.iccHeroSeal{position:absolute;z-index:4;right:0;bottom:0;width:105px;height:105px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--icc-home-teal);color:#062321;box-shadow:0 14px 35px #0006;transform:rotate(5deg)}
-.iccHeroSeal span{font-size:9px;font-weight:900;line-height:1.4;letter-spacing:.13em}
-.iccHeroSeal b{font-size:17px;margin-top:4px}
-.iccServiceTicker{min-height:62px;display:flex;align-items:center;justify-content:center;gap:clamp(15px,4vw,52px);padding:12px 20px;background:var(--icc-home-teal);color:#052421;font-size:9px;font-weight:900;letter-spacing:.16em;white-space:nowrap;overflow:hidden}
-.iccServiceTicker b{font-size:16px;color:#fff}
-.sectionPad{padding:100px clamp(22px,8vw,128px)}
-.iccServices{background:var(--icc-home-cream);color:var(--icc-home-ink)}
-.iccServices .iccEyebrow,.iccProcess .iccEyebrow,.iccFaq .iccEyebrow{color:#177d73}
-.iccServices .iccEyebrow>span,.iccProcess .iccEyebrow>span,.iccFaq .iccEyebrow>span{background:#177d73}
-.iccSectionIntro{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:44px}
-.iccSectionIntro h2,.iccApproach h2,.iccCommercial h2,.iccLocal h2,.iccJournal h2,.iccFaq h2,.iccFinalCta h2{font:800 clamp(38px,4.5vw,60px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:18px 0 0}
-.iccServices .iccSectionIntro h2{color:#102522}
-.iccServices .iccSectionIntro h2 em{color:#148b80}
-.iccSectionIntro>p{max-width:390px;margin:0 0 5px;color:#61736d;font-size:13px;line-height:1.9}
-.iccServiceGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.iccServiceCard{background:#fff;border:1px solid #dfe8e1;box-shadow:0 12px 32px rgba(9,47,41,.06);transition:transform .25s,box-shadow .25s,border-color .25s}
-.iccServiceCard:hover{transform:translateY(-6px);border-color:#80cfc4;box-shadow:0 20px 42px rgba(9,47,41,.12)}
-.iccServiceImage{height:220px;display:block;position:relative;overflow:hidden;background:#dce7df}
-.iccServiceImage img{transition:transform .6s}
-.iccServiceCard:hover .iccServiceImage img{transform:scale(1.05)}
-.iccServiceNumber{position:absolute;top:13px;left:13px;padding:8px 10px;background:#062724;color:#71e0d2;font-size:9px;font-weight:800}
-.iccServiceArrow{position:absolute;right:13px;bottom:13px;width:34px;height:34px;display:grid;place-items:center;background:var(--icc-home-teal);color:#062724;font-size:16px}
-.iccServiceBody{padding:21px 19px 22px}
-.iccServiceBody h3{font-size:17px;line-height:1.3;margin:0 0 10px;color:#102522}
-.iccServiceBody h3 a:hover{color:#13877d}
-.iccServiceBody p{min-height:67px;margin:0;color:#64756f;font-size:11px;line-height:1.8}
-.iccInlineLink{display:inline-flex;gap:12px;align-items:center;margin-top:16px;color:#087d73;font-size:10px;font-weight:800}
-.iccInlineLink span{font-size:15px}
-.iccApproach{padding:100px clamp(22px,9vw,140px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(48px,8vw,110px);background:#0c2523}
-.iccApproachImage{height:500px;position:relative;border:1px solid #2d5b55}
-.iccApproachImage:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(3,18,17,.68))}
-.iccApproachImageLabel{position:absolute;z-index:2;left:22px;bottom:22px}
-.iccApproachImageLabel span{display:block;color:var(--icc-home-teal);font-size:8px;font-weight:800;letter-spacing:.18em;margin-bottom:12px}
-.iccApproachImageLabel strong{font-size:32px;line-height:1.05;letter-spacing:-.04em;color:#fff}
-.iccApproachCopy h2{color:#f4f8f4}
-.iccApproachCopy>p{max-width:500px;color:#b4cbc5;font-size:13px;line-height:1.95;margin:19px 0 15px}
-.iccApproachPoints{margin:23px 0 28px}
-.iccApproachPoints>div{display:flex;gap:17px;padding:17px 0;border-bottom:1px solid var(--icc-home-line)}
-.iccApproachPoints>div>b{color:var(--icc-home-teal);font-size:11px;padding-top:2px}
-.iccApproachPoints strong,.iccApproachPoints small{display:block}
-.iccApproachPoints strong{font-size:12px;color:#f0f7f3;margin-bottom:5px}
-.iccApproachPoints small{font-size:10px;color:#a9c3bc}
-.iccButtonOutline{background:transparent;border-color:#4a8d83;color:#a9eee4}
-.iccButtonOutline:hover{background:#123e39;border-color:var(--icc-home-teal);color:#fff;transform:translateY(-2px)}
-.iccProcess{background:var(--icc-home-paper);color:var(--icc-home-ink)}
-.iccProcess .iccSectionIntro h2{color:#102522}
-.iccProcess .iccSectionIntro h2 em{color:#16877d}
-.iccProcess .iccSectionIntro>p{color:#62736d}
-.iccProcessGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.iccProcessGrid article{position:relative;min-height:240px;padding:25px;background:#fff;border:1px solid #dce6de}
-.iccProcessGrid article>span{font-size:10px;font-weight:900;color:#13877d;letter-spacing:.1em}
-.iccStepIcon{width:43px;height:43px;display:grid;place-items:center;margin:20px 0 18px;background:#e0f5ef;color:#087b71;font-size:19px}
-.iccProcessGrid h3{font-size:16px;color:#112b27;margin:0 0 9px}
-.iccProcessGrid p{font-size:11px;line-height:1.8;color:#64746e;margin:0}
-.iccCommercial{padding:88px clamp(22px,9vw,140px);display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:7vw;background:#12322f}
-.iccCommercialVisual{height:365px;overflow:hidden;border:1px solid #39645d}
-.iccCommercialCopy h2{color:#f4f8f4}
-.iccCommercialCopy>p{max-width:480px;color:#bad0ca;font-size:13px;line-height:1.9;margin:20px 0 27px}
-.iccLocal{display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:8vw;background:#f5f7f1;color:#102522}
-.iccLocal .iccEyebrow{color:#167e73}
-.iccLocal .iccEyebrow>span{background:#167e73}
-.iccLocal h2{color:#102522}
-.iccLocal h2 em{color:#148b80}
-.iccLocalCopy>p{max-width:500px;color:#63746d;font-size:13px;line-height:1.95;margin:20px 0 25px}
-.iccLocal .iccButtonOutline{color:#087c72;border-color:#76bdb3}
-.iccLocal .iccButtonOutline:hover{background:#e2f4ef;color:#075c55}
-.iccLocalPanel{min-height:310px;padding:29px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 75% 20%,#1c5850,#0b2825 68%);color:#f2f8f4;box-shadow:0 22px 55px rgba(11,53,47,.15)}
-.iccLocalPanelTop{display:flex;align-items:flex-start;justify-content:space-between}
-.iccLocalPanelTop span{font-size:9px;font-weight:900;letter-spacing:.2em;color:#8ee5d9}
-.iccLocalPanelTop b{font-size:104px;line-height:.9;color:rgba(119,224,211,.22);letter-spacing:-.08em}
-.iccLocalPanelBottom strong,.iccLocalPanelBottom small{display:block}
-.iccLocalPanelBottom strong{font-size:13px;color:#f4f8f4}
-.iccLocalPanelBottom small{margin-top:7px;color:#b0cbc4;font-size:10px}
-.iccLocalPanelBottom a{display:inline-block;margin-top:19px;color:#81e4d8;font-size:10px;font-weight:800}
-.iccJournal{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:7vw;padding:85px clamp(22px,9vw,140px);background:#0a201e}
-.iccJournalImage{height:350px;overflow:hidden;border:1px solid #31534d}
-.iccJournalCopy h2{color:#f3f7f2}
-.iccJournalCopy>p{max-width:480px;color:#b1c9c2;font-size:13px;line-height:1.9;margin:19px 0 25px}
-.iccFaq{display:grid;grid-template-columns:.75fr 1.25fr;gap:8vw;background:#f5f7f1;color:#112a26}
-.iccFaqIntro h2{color:#102522}
-.iccFaqIntro h2 em{color:#148b80}
-.iccFaqIntro>p{max-width:300px;color:#63746d;font-size:12px;line-height:1.9}
-.iccFaqIntro>a{display:inline-block;margin-top:12px;color:#087d73;font-size:11px;font-weight:800}
-.iccFaqList details{border-bottom:1px solid #d8e2da;padding:19px 0}
-.iccFaqList details:first-child{border-top:1px solid #d8e2da}
-.iccFaqList summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;color:#15332e;font-size:13px;font-weight:800}
-.iccFaqList summary::-webkit-details-marker{display:none}
-.iccFaqList summary span{color:#16877d;font-size:20px;font-weight:400;transition:transform .2s}
-.iccFaqList details[open] summary span{transform:rotate(45deg)}
-.iccFaqList details p{max-width:680px;color:#63746d;font-size:11px;line-height:1.9;margin:13px 30px 0 0}
-.iccFinalCta{padding:76px clamp(22px,9vw,140px);display:flex;align-items:center;justify-content:space-between;gap:40px;background:var(--icc-home-teal);color:#062522}
-.iccFinalCta .iccEyebrow{color:#075d55}
-.iccFinalCta .iccEyebrow>span{background:#075d55}
-.iccFinalCta h2{color:#062522}
-.iccFinalCta h2 em{color:#0b7168}
-.iccFinalCta p{max-width:520px;color:#155c55;font-size:12px;line-height:1.9}
-.iccFinalActions{display:flex;flex-direction:column;align-items:flex-start;gap:18px;flex-shrink:0}
-.iccButtonLight{background:#062522;border-color:#062522;color:#e9faf5}
-.iccButtonLight:hover{background:#0d3934;border-color:#0d3934;color:#fff;transform:translateY(-2px)}
-.iccFinalActions>a:last-child{font-size:12px;font-weight:800;color:#064c45}
-.iccHome .siteFooter{background:#041211;border-color:#183532}
-.iccHome .footerMain{background:#041211}
-.iccHome .footerBrand .brandType strong{color:#f4f8f4}
-.iccHome .footerBrand .brandType>span{color:var(--icc-home-teal)}
-.iccHome .footerLinks h3,.iccHome .footerContact h3{color:#8ee5d9}
-.iccHome .footerLinks a,.iccHome .footerIdentity>p,.iccHome .footerContact>p{color:#a9c0ba}
-.iccHome .footerQuote,.iccHome .footerContactCta,.iccHome .footerBottom a{color:var(--icc-home-teal)}
-.iccHome .footerContactLine strong{color:#e4f1ec}
-.iccHome .footerBottom{border-color:#183532;color:#809d95}
-@media(max-width:1100px){.iccHero{grid-template-columns:1fr;padding-top:70px}.iccHeroCopy{max-width:760px}.iccHeroVisual{width:min(100%,620px);justify-self:center;margin-top:18px}.iccServiceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.iccSectionIntro{align-items:flex-start;flex-direction:column;gap:18px}.iccSectionIntro>p{max-width:650px}.iccApproach{gap:45px}.iccCommercial{gap:45px}}
-@media(max-width:850px){.iccApproach{grid-template-columns:1fr}.iccApproachImage{height:400px}.iccCommercial{grid-template-columns:1fr}.iccCommercialVisual{height:330px}.iccLocal{gap:45px}.iccJournal{gap:45px}.iccFaq{gap:45px}}
-@media(max-width:600px){.iccHero{min-height:0;padding:57px 22px 48px;grid-template-columns:1fr;gap:15px}.iccHero h1{font-size:clamp(46px,12vw,62px)}.iccHeroCopy>p{font-size:13px}.iccHeroActions{align-items:flex-start;flex-direction:column;gap:18px;margin-top:26px}.iccHeroTrust{gap:10px 13px;margin-top:28px}.iccHeroTrust span{font-size:8px}.iccHeroVisual{height:355px;margin-top:8px}.iccHeroImageMain{height:84%;width:76%;right:7%;top:5%}.iccHeroImageFloat{width:37%;height:34%;top:17%;left:0}.iccHeroSeal{width:83px;height:83px;right:0;bottom:0}.iccHeroSeal span{font-size:7px}.iccHeroOutline{height:84%;width:78%}.iccServiceTicker{justify-content:flex-start;overflow-x:auto;min-height:55px;font-size:8px;gap:18px}.sectionPad{padding:70px 21px}.iccSectionIntro h2,.iccApproach h2,.iccCommercial h2,.iccLocal h2,.iccJournal h2,.iccFaq h2,.iccFinalCta h2{font-size:40px}.iccServiceGrid{grid-template-columns:1fr;gap:16px}.iccServiceImage{height:230px}.iccServiceBody p{min-height:0}.iccApproach{padding:70px 22px;gap:35px}.iccApproachImage{height:340px}.iccApproachImageLabel strong{font-size:27px}.iccProcessGrid{grid-template-columns:1fr;gap:12px}.iccProcessGrid article{min-height:0;padding:22px}.iccStepIcon{margin:14px 0}.iccCommercial{padding:65px 22px;gap:30px}.iccCommercialVisual{height:250px}.iccLocal{padding:70px 22px;grid-template-columns:1fr;gap:35px}.iccLocalPanel{min-height:250px}.iccLocalPanelTop b{font-size:85px}.iccJournal{padding:65px 22px;grid-template-columns:1fr;gap:30px}.iccJournalImage{height:250px}.iccFaq{padding:70px 22px;grid-template-columns:1fr;gap:30px}.iccFaqIntro>p{max-width:520px}.iccFaqList summary{font-size:12px}.iccFinalCta{padding:65px 22px;align-items:flex-start;flex-direction:column;gap:24px}.iccHome .footerMain{grid-template-columns:1fr;gap:34px;padding:52px 22px 40px}.iccHome .footerBottom{align-items:flex-start;flex-direction:column;gap:9px;padding:17px 22px}}
-@media(prefers-reduced-motion:reduce){.iccHome *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-
-
-/* Subtle hover motion for the What We Clean service cards */
-.iccServiceCard{
-  position:relative;
-  transform:translateY(0) scale(1);
-  transform-origin:center bottom;
-  transition:transform .38s cubic-bezier(.2,.75,.25,1),box-shadow .38s ease,border-color .3s ease;
-  will-change:transform;
+/* Floating premium glass header — Solensa-inspired, adapted to Iowa Carpet Care */
+.iccHome .topBar{display:none}
+.iccHome .siteHeader{
+  position:absolute;top:16px;left:50%;transform:translateX(-50%);
+  width:min(calc(100% - 42px),1240px);height:68px;padding:7px 13px 7px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  border:1px solid rgba(210,226,220,.48);border-radius:999px;
+  background:rgba(15,34,31,.72);color:#f3f7f2;
+  backdrop-filter:blur(18px) saturate(135%);-webkit-backdrop-filter:blur(18px) saturate(135%);
+  box-shadow:0 8px 34px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.08);
+  z-index:60;animation:iccHeaderFloatIn .7s .05s cubic-bezier(.2,.7,.25,1) both;
 }
-.iccServiceCard:hover,
-.iccServiceCard:focus-within{
-  transform:translateY(-10px) scale(1.012);
-  border-color:#71cfc1;
-  box-shadow:0 24px 48px rgba(9,47,41,.16);
+@keyframes iccHeaderFloatIn{from{opacity:0;transform:translate(-50%,-12px)}to{opacity:1;transform:translate(-50%,0)}}
+.iccHome .siteHeader .brand{gap:9px;min-width:0}
+.iccHome .siteHeader .brandMark{width:43px!important;height:43px!important;flex:0 0 43px!important;border-radius:50%;padding:3px;background:rgba(225,236,230,.1);border:1px solid rgba(215,231,224,.4);filter:none}
+.iccHome .siteHeader .brandType strong{font-size:13px!important;letter-spacing:.13em!important;color:#f4f8f3}
+.iccHome .siteHeader .brandType>span{font-size:10px!important;letter-spacing:.22em!important;color:#86d8c9!important}
+.iccHome .siteHeader .brandType small{font-size:6px!important;color:#b6c9c1!important;letter-spacing:.1em!important}
+.iccHome .siteHeader .mainNav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.7vw,25px);flex:1;color:#dce9e2;font-size:11px}
+.iccHome .siteHeader .mainNav a{white-space:nowrap}
+.iccHome .siteHeader .mainNav a:hover{color:#7ee1d2}
+.iccHome .siteHeader .mainNav a:after{height:1px;bottom:-6px}
+.iccHome .siteHeader .headerCta{display:inline-flex;align-items:center;gap:13px;white-space:nowrap;padding:12px 17px;border-radius:999px;background:#dce7e1;color:#102522;border-color:#dce7e1;font-size:10px}
+.iccHome .siteHeader .headerCta span{color:#102522}
+.iccHome .siteHeader .headerCta:hover{background:#8ce3d8;border-color:#8ce3d8;transform:translateY(-1px)}
+.iccHome .siteHeader .mobileMenu>summary span{background:#e1eee7}
+.iccHome .siteHeader .mobileMenu nav{border-radius:16px;background:rgba(8,30,27,.97);border-color:#42645a;backdrop-filter:blur(16px)}
+.iccHome .siteHeader .mobileMenu nav a{color:#edf6f0;border-color:#28463e}
+@media(max-width:1050px){
+ .iccHome .siteHeader{width:calc(100% - 30px);gap:12px;padding-left:12px}
+ .iccHome .siteHeader .brandType small{display:none}
+ .iccHome .siteHeader .mainNav{gap:12px;font-size:10px}
+ .iccHome .siteHeader .headerCta{padding:11px 13px}
 }
-.iccServiceImage img{
-  transition:transform .7s cubic-bezier(.2,.75,.25,1),filter .5s ease;
+@media(max-width:760px){
+ .iccHome .siteHeader{top:12px;height:60px;width:calc(100% - 24px);padding:6px 9px 6px 12px;gap:8px}
+ .iccHome .siteHeader .brandMark{width:38px!important;height:38px!important;flex-basis:38px!important}
+ .iccHome .siteHeader .brandType strong{font-size:11px!important}
+ .iccHome .siteHeader .brandType>span{font-size:9px!important}
+ .iccHome .siteHeader .mainNav{display:none}
+ .iccHome .siteHeader .headerCta{font-size:9px;padding:10px 12px;margin-left:auto}
+ .iccHome .siteHeader .mobileMenu{display:block;margin-left:2px}
 }
-.iccServiceCard:hover .iccServiceImage img,
-.iccServiceCard:focus-within .iccServiceImage img{
-  transform:scale(1.075);
-  filter:saturate(1.06);
-}
-.iccServiceArrow{
-  transition:transform .35s cubic-bezier(.2,.75,.25,1),background-color .3s ease;
-}
-.iccServiceCard:hover .iccServiceArrow,
-.iccServiceCard:focus-within .iccServiceArrow{
-  transform:translate(3px,-3px) rotate(5deg);
-  background:#8ce8dc;
-}
-.iccServiceBody h3 a,
-.iccInlineLink{
-  transition:color .25s ease;
-}
-.iccServiceCard:hover .iccServiceBody h3 a,
-.iccServiceCard:focus-within .iccServiceBody h3 a{
-  color:#087d73;
-}
-.iccInlineLink span{
-  display:inline-block;
-  transition:transform .3s ease;
-}
-.iccServiceCard:hover .iccInlineLink span,
-.iccServiceCard:focus-within .iccInlineLink span{
-  transform:translate(4px,-3px);
-}
-@media(hover:none){
-  .iccServiceCard:hover{transform:none}
-}
-@media(prefers-reduced-motion:reduce){
-  .iccServiceCard,.iccServiceImage img,.iccServiceArrow,.iccServiceBody h3 a,.iccInlineLink,.iccInlineLink span{
-    transition:none!important;
-  }
-  .iccServiceCard:hover,.iccServiceCard:focus-within{transform:none}
-  .iccServiceCard:hover .iccServiceImage img,.iccServiceCard:focus-within .iccServiceImage img{transform:none}
-}
-
-/* Premium motion polish: homepage hero entrance, image drift and interactive service cards */
-@keyframes iccFadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-@keyframes iccSoftReveal{from{opacity:0;clip-path:inset(0 0 12% 0)}to{opacity:1;clip-path:inset(0)}}
-.iccHome .iccHeroCopy{animation:iccFadeUp .75s cubic-bezier(.2,.7,.25,1) both}
-.iccHome .iccHeroVisual{animation:iccSoftReveal .9s .12s ease-out both}
-.iccHome .iccHeroTrust span{animation:iccFadeUp .55s ease-out both}
-.iccHome .iccHeroTrust span:nth-child(2){animation-delay:.12s}
-.iccHome .iccHeroTrust span:nth-child(3){animation-delay:.24s}
-.iccHome .iccHeroImageMain img{transition:transform .9s cubic-bezier(.2,.7,.25,1),filter .5s}
-.iccHome .iccHeroImageMain:hover img{transform:scale(1.035);filter:saturate(1.04)}
-.iccHome .iccApproachImage img,.iccHome .iccJournalImage img{transition:transform .8s cubic-bezier(.2,.7,.25,1)}
-.iccHome .iccApproachImage:hover img,.iccHome .iccJournalImage:hover img{transform:scale(1.025)}
-.iccHome .iccButton,.iccHome .iccHeroCall,.iccHome .iccTextLink{transition:transform .25s ease,box-shadow .25s ease,color .25s ease}
-.iccHome .iccButton:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(23,107,91,.18)}
-@supports(animation-timeline:view()){
- .iccHome .iccApproach,.iccHome .iccProcess,.iccHome .iccJournal,.iccHome .iccFaq{animation:iccFadeUp .7s ease-out both;animation-timeline:view();animation-range:entry 0% entry 28%}
-}
-@media(prefers-reduced-motion:reduce){
- .iccHome .iccHeroCopy,.iccHome .iccHeroVisual,.iccHome .iccHeroTrust span,.iccHome .iccApproach,.iccHome .iccProcess,.iccHome .iccJournal,.iccHome .iccFaq{animation:none!important}
- .iccHome .iccHeroImageMain img,.iccHome .iccApproachImage img,.iccHome .iccJournalImage img,.iccHome .iccButton{transition:none!important}
- .iccHome .iccHeroImageMain:hover img,.iccHome .iccApproachImage:hover img,.iccHome .iccJournalImage:hover img{transform:none}
-}
+@media(prefers-reduced-motion:reduce){.iccHome .siteHeader{animation:none!important}}
