@@ -2784,7 +2784,7 @@ export const blogArticles:BlogArticle[]=[
       "muddy carpet entryway"
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
-    "contentType": "cluster",
+    "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Cozy home entryway with carpet during winter care season",
     "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
