@@ -3510,7 +3510,7 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Carpet surface being assessed for maintenance",
   "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Professional carpet cleaning equipment on carpet"
-}
+},
 {
   "slug": "commercial-carpet-tile-cleaning-maintenance",
   "title": "Commercial Carpet Tile Cleaning: Maintenance, Spots & Replacement Decisions",
