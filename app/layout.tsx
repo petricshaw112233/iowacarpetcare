@@ -32,7 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     "@type": "Organization",
     name: "Iowa Carpet Care",
     url: "https://iowacarpetcare.com",
-    email: "info@iowacarpetcare.com",
+    email: ["info@iowacarpetcare.com", "iowaacarpetcare@gmail.com"],
     telephone: "+1-228-227-9301",
     areaServed: { "@type": "State", name: "Iowa" },
     knowsAbout: ["Carpet cleaning", "Upholstery cleaning", "Area rug cleaning", "Commercial carpet cleaning"],
