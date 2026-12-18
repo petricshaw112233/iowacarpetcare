@@ -42,9 +42,9 @@ const blogSeoTitles: Record<string, string> = {
 export function generateStaticParams(){return blogArticles.map(article=>({slug:article.slug}));}
 export async function generateMetadata({params}:Props):Promise<Metadata>{
  const {slug}=await params;const article=getBlogArticle(slug);
- if(!article)return {title:"Cleaning Guide | Iowa Carpet Care"};
+ if(!article)return {title:"Cleaning Guide | Iowa Carpet Care",description:"Carpet, upholstery and rug cleaning advice from Iowa Carpet Care.",robots:{index:false,follow:true}};
  const seoTitle = blogSeoTitles[article.slug] ?? article.title;
- return {title:seoTitle+" | Iowa Carpet Care",description:article.excerpt,alternates:{canonical:"/blog/"+article.slug},openGraph:{type:"article",title:seoTitle,description:article.excerpt,url:"https://iowacarpetcare.com/blog/"+article.slug,images:[{url:article.mainImage,alt:article.mainImageAlt}]}};
+ const fullTitle=seoTitle+" | Iowa Carpet Care";const metaDescription=article.excerpt.length<=160?article.excerpt:article.excerpt.slice(0,157).trimEnd()+"...";return {title:fullTitle.length<=60?fullTitle:seoTitle.slice(0,60),description:metaDescription,alternates:{canonical:"/blog/"+article.slug},openGraph:{type:"article",title:fullTitle.length<=60?fullTitle:seoTitle.slice(0,60),description:metaDescription,url:"https://iowacarpetcare.com/blog/"+article.slug,images:[{url:article.mainImage,alt:article.mainImageAlt}]}};
 }
 function renderLinkedText(text:string){
  const parts=text.split(/(\[[^\]]+\]\([^)]+\))/g);
