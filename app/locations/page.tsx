@@ -8,7 +8,7 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "Iowa Carpet Cleaning Service Areas | Iowa Carpet Care",
-  description: "Browse Iowa Carpet Care's listed service areas across 20 Iowa cities. Explore carpet, upholstery, area rug and commercial cleaning options, then confirm availability for your address.",
+  description: "Browse Iowa Carpet Care's listed service areas across 20 Iowa cities. Explore carpet, upholstery, area rug and commercial cleaning options, then confirm avai...",
   alternates: { canonical: "/locations" },
   openGraph: {
     type: "website",
