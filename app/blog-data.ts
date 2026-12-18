@@ -3714,6 +3714,220 @@ export const blogArticles:BlogArticle[]=[
   "inlineImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Commercial carpet floor being maintained"
 }
-];
+,[
+  {
+    "slug": "how-often-should-carpet-be-professionally-cleaned",
+    "title": "How Often Should Carpet Be Professionally Cleaned? A Room-by-Room Guide",
+    "category": "Carpet Cleaning",
+    "excerpt": "Learn what affects carpet cleaning frequency, how to assess busy rooms, and how routine vacuuming and spill care fit into a practical maintenance plan.",
+    "readTime": "7 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Maintenance",
+      "Home Care"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how often should carpet be professionally cleaned",
+    "secondaryKeywords": [
+      "carpet cleaning frequency",
+      "when to deep clean carpet",
+      "carpet maintenance schedule"
+    ],
+    "contentType": "cluster",
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "sections": [
+      {
+        "heading": "There is no single cleaning schedule for every carpet",
+        "paragraphs": [
+          "How often carpet needs professional cleaning depends on household activity, carpet type, indoor conditions, and the amount of soil being tracked inside. A quiet guest room and a busy entry hallway experience very different levels of wear, so a room-by-room plan is more useful than applying one interval to the entire home.",
+          "Manufacturer care instructions and any carpet warranty guidance should take priority over generic schedules. If you are unsure about the fiber or recommended method, check the carpet documentation or ask a qualified cleaning professional before choosing a process."
+        ]
+      },
+      {
+        "heading": "Pay closer attention to high-traffic rooms",
+        "paragraphs": [
+          "Entryways, hallways, stairs, family rooms, and frequently used living areas tend to collect more tracked-in soil. These areas may show traffic lanes sooner than bedrooms or spaces used occasionally. Vacuuming regularly and using suitable entry mats can help manage everyday debris between professional visits.",
+          "Homes with children, pets, frequent visitors, or outdoor access may need a more attentive maintenance plan. The important question is not only how often a room is used, but whether soil, spills, or odors are accumulating faster than routine care can address."
+        ]
+      },
+      {
+        "heading": "Signs your carpet may need more than vacuuming",
+        "paragraphs": [
+          "Look for persistent dullness, visible soil in traffic lanes, recurring spots, or odors that remain after routine care. These signs do not automatically mean the carpet needs an aggressive treatment; they are reasons to identify the fiber, stain source, and previous products before deciding what to do.",
+          "Vacuuming removes loose surface debris, but it may not address all soil embedded deeper in the pile. A professional assessment can help discuss suitable cleaning options and realistic expectations, particularly when carpet is older, worn, or has a history of spot treatments."
+        ]
+      },
+      {
+        "heading": "Build a practical between-visit routine",
+        "paragraphs": [
+          "Vacuum with equipment and settings appropriate for the carpet, blot fresh spills gently rather than rubbing, and use only products that the carpet manufacturer recommends. Avoid combining household cleaners or saturating carpet with excess moisture.",
+          "Keep notes about recurring stains, pet accidents, and products used. This history can help a cleaner understand what has already been tried and reduce the chance of repeating an unsuitable treatment."
+        ]
+      },
+      {
+        "heading": "Plan cleaning around carpet condition and use",
+        "paragraphs": [
+          "Instead of relying on a fixed calendar alone, consider the room's foot traffic, visible soil, household needs, and carpet care instructions together. Ask about the scope of service, preparation, drying expectations, and any limitations before booking.",
+          "Iowa Carpet Care can discuss your carpeted rooms, visible problem areas, and service needs. Share the carpet type if known and explain which areas receive the most use when requesting a quote."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "The Carpet and Rug Institute: Carpet Cleaning",
+        "url": "https://carpet-rug.org/",
+        "reason": "Industry guidance and carpet care resources."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Vacuuming carpet as part of regular floor care",
+    "inlineImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet care equipment used for routine home maintenance"
+  },
+  {
+    "slug": "how-to-remove-fresh-spills-from-carpet-safely",
+    "title": "How to Handle Fresh Carpet Spills Without Making the Stain Worse",
+    "category": "Carpet Cleaning",
+    "excerpt": "A careful first-response guide for fresh carpet spills, including blotting, product caution, stain details, and when to seek professional help.",
+    "readTime": "6 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Stain Removal",
+      "Spill Care",
+      "Carpet Cleaning"
+    ],
+    "funnel": "TOFU",
+    "intent": "Informational",
+    "primaryKeyword": "how to remove fresh spills from carpet",
+    "secondaryKeywords": [
+      "blot carpet stain",
+      "carpet spill cleanup",
+      "safe carpet spot treatment"
+    ],
+    "contentType": "cluster",
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "sections": [
+      {
+        "heading": "Start by identifying the spill",
+        "paragraphs": [
+          "If you can, identify what was spilled before choosing a cleaning product. Water-based drinks, oily food, ink, mud, and other substances behave differently, and the carpet fiber or dye may limit which treatments are suitable.",
+          "Check any carpet care label or manufacturer guidance. If the material is unknown, delicate, or has a history of color changes, avoid experimenting with strong cleaners and seek appropriate advice."
+        ]
+      },
+      {
+        "heading": "Blot gently instead of rubbing",
+        "paragraphs": [
+          "For a fresh liquid spill, remove excess liquid with a clean, absorbent cloth or paper towel. Press gently and work from the outside toward the center where practical, replacing the cloth as it absorbs liquid. Rubbing can spread the spill and disturb carpet fibers.",
+          "For solid material, lift or scoop it carefully without pushing it deeper into the pile. Avoid scraping aggressively or using a tool that could pull or damage the fibers."
+        ]
+      },
+      {
+        "heading": "Be cautious with household cleaning products",
+        "paragraphs": [
+          "Do not mix cleaning products, use bleach, or apply an unlabelled chemical to carpet. A product that works on one material may affect another's dye, texture, or backing. Follow the product label and carpet manufacturer's directions, and test only where the instructions recommend it.",
+          "Avoid excessive water or soaking the carpet. Moisture that remains in carpet or backing can create additional concerns, and some spills may have reached beyond the visible surface."
+        ]
+      },
+      {
+        "heading": "Keep a record of what happened",
+        "paragraphs": [
+          "Note the spill source, approximate time, location, and any product used. If a mark remains, these details are useful when asking about professional stain treatment. A photo can help document the appearance before further cleaning attempts.",
+          "Repeatedly applying different products may leave residue or alter the stain, making later treatment more difficult. If the carpet changes color, feels damaged, or the spill is large, stop and ask about a suitable next step."
+        ]
+      },
+      {
+        "heading": "When professional assessment may help",
+        "paragraphs": [
+          "Older stains, unknown substances, pet accidents, dye transfer, and spills that reach the backing may need a more careful assessment. Cleaning can remove some soil and staining, but it cannot guarantee reversal of permanent dye changes or fiber damage.",
+          "When requesting carpet spot or stain treatment, share the carpet type, stain source if known, age of the spill, and any products already applied. Iowa Carpet Care can discuss the service options and expectations for your situation."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "The Carpet and Rug Institute",
+        "url": "https://carpet-rug.org/",
+        "reason": "Carpet care and cleaning guidance."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet cleaning tools and carpet surface",
+    "inlineImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Routine carpet care in a home"
+  },
+  {
+    "slug": "carpet-cleaning-preparation-checklist-for-homeowners",
+    "title": "Carpet Cleaning Preparation Checklist: What to Do Before Your Appointment",
+    "category": "Carpet Cleaning",
+    "excerpt": "Prepare rooms, identify problem areas, review care instructions, and make your carpet cleaning appointment easier to plan.",
+    "readTime": "6 min read",
+    "service": "carpet-cleaning",
+    "tags": [
+      "Carpet Cleaning",
+      "Appointment Preparation",
+      "Home Care"
+    ],
+    "funnel": "MOFU",
+    "intent": "Commercial Investigation",
+    "primaryKeyword": "carpet cleaning preparation checklist",
+    "secondaryKeywords": [
+      "prepare for professional carpet cleaning",
+      "before carpet cleaner arrives",
+      "carpet cleaning appointment"
+    ],
+    "contentType": "cluster",
+    "parentSlug": "complete-carpet-cleaning-guide",
+    "sections": [
+      {
+        "heading": "Make a list of rooms and areas",
+        "paragraphs": [
+          "Before your appointment, identify which rooms, stairs, hallways, or carpeted areas need attention. Note approximate sizes, furniture arrangements, and the places where traffic lanes or visible spots are most noticeable.",
+          "A clear scope helps you discuss what is included and whether any areas require separate attention. If you are requesting service for several rooms, share the details in advance rather than assuming the same treatment is appropriate everywhere."
+        ]
+      },
+      {
+        "heading": "Point out stains, odors, and previous treatments",
+        "paragraphs": [
+          "Walk through the space and identify spills, pet accidents, recurring odors, and marks that concern you. Explain what caused them if known, when they happened, and whether you tried a rental machine or household spot cleaner.",
+          "Previous products and treatments can affect how a stain responds. Avoid applying additional chemicals just before the visit unless you have been advised to do so."
+        ]
+      },
+      {
+        "heading": "Check carpet information and care guidance",
+        "paragraphs": [
+          "If available, keep the carpet manufacturer's care instructions or fiber information handy. Fiber, pile, backing, age, and condition can all influence suitable cleaning methods and drying expectations.",
+          "Mention loose seams, damaged areas, fading, or any concern about the carpet's condition. Cleaning may improve removable soil but cannot repair wear or reverse permanent color changes."
+        ]
+      },
+      {
+        "heading": "Clear access and follow service instructions",
+        "paragraphs": [
+          "Move small breakable items, toys, and personal belongings away from the areas being discussed. Ask in advance whether furniture moving is included and what should remain in place, especially large or fragile items.",
+          "Secure pets and plan access to the rooms. Follow the specific preparation and safety instructions provided for your appointment, because requirements can vary with the cleaning process and property."
+        ]
+      },
+      {
+        "heading": "Discuss expectations before work begins",
+        "paragraphs": [
+          "Ask what areas are included, how problem spots will be assessed, what preparation is needed, and what drying or re-entry guidance applies. Ventilation, humidity, carpet construction, and cleaning method can influence drying time.",
+          "Share your questions before the service starts. Iowa Carpet Care can discuss your carpet cleaning needs and help you understand the next steps when you request a quote."
+        ]
+      }
+    ],
+    "externalLinks": [
+      {
+        "label": "The Carpet and Rug Institute",
+        "url": "https://carpet-rug.org/",
+        "reason": "Carpet maintenance and cleaning resources."
+      }
+    ],
+    "mainImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Professional cleaning in a furnished home interior",
+    "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet cleaning equipment being used on a floor"
+  }
+]];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
