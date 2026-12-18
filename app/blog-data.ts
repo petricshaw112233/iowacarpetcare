@@ -4180,7 +4180,7 @@ export const blogArticles:BlogArticle[]=[
   "category": "Commercial Carpet Cleaning",
   "excerpt": "Build a sensible office carpet maintenance plan around entrances, corridors, work areas, spills, and facility schedules without relying on one-size-fits-all intervals.",
   "readTime": "8 min read",
-  "service": "commercial-cleaning",
+  "service": "commercial-carpet-cleaning",
   "tags": [
     "Commercial Cleaning",
     "Facility Maintenance"
@@ -4224,7 +4224,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "Plan access and compare provider scopes",
       "paragraphs": [
         "Coordinate cleaning with occupancy, security, furniture, access hours, ventilation, and drying or re-entry instructions. A quote should specify included areas, spot treatment expectations, furniture handling, method, preparation, schedule, and how exceptions or persistent stains will be communicated.",
-        "Keep records of recurring problem areas and compare condition and scope at each review. For commercial carpet cleaning options, visit [commercial cleaning services](/services/commercial-cleaning) and share the facility type, approximate areas, traffic patterns, and scheduling constraints when requesting information."
+        "Keep records of recurring problem areas and compare condition and scope at each review. For commercial carpet cleaning options, visit [commercial cleaning services](/services/commercial-carpet-cleaning) and share the facility type, approximate areas, traffic patterns, and scheduling constraints when requesting information."
       ]
     }
   ],
@@ -4298,7 +4298,7 @@ export const blogArticles:BlogArticle[]=[
   "category": "Commercial Carpet Cleaning",
   "excerpt": "Create a practical spill-reporting and first-response process for offices and shared spaces, while separating routine spot care from specialized cleanup.",
   "readTime": "7 min read",
-  "service": "commercial-cleaning",
+  "service": "commercial-carpet-cleaning",
   "tags": [
     "Commercial Cleaning",
     "Spill Care"
@@ -4342,7 +4342,7 @@ export const blogArticles:BlogArticle[]=[
       "heading": "Use records to improve maintenance and reduce repeat issues",
       "paragraphs": [
         "A simple log can reveal recurring spill locations, entrance soil, food areas, or spots that repeatedly return. Those patterns help facility managers plan mats, signage, furniture layouts, staff reminders, and targeted professional cleaning without inventing a fixed schedule for every space.",
-        "For shared workplaces, coordinate the response plan with facility policy and any industry-specific safety requirements. Learn about [commercial cleaning service options](/services/commercial-cleaning) and share the building's traffic patterns, spill-prone zones, access needs, and existing procedures when discussing a maintenance plan."
+        "For shared workplaces, coordinate the response plan with facility policy and any industry-specific safety requirements. Learn about [commercial cleaning service options](/services/commercial-carpet-cleaning) and share the building's traffic patterns, spill-prone zones, access needs, and existing procedures when discussing a maintenance plan."
       ]
     }
   ],
