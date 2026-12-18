@@ -33,6 +33,7 @@ export default function ContactUsPage() {
             <p>Choose the contact method that works best for you. You can call, email, or message us about your cleaning requirements.</p>
             <a className="contactDetailLine" href="tel:+12282279301"><span>Call our team</span><strong>+1 (228) 227-9301</strong></a>
             <a className="contactDetailLine" href="mailto:info@iowacarpetcare.com"><span>Email</span><strong>info@iowacarpetcare.com</strong></a>
+            <a className="contactDetailLine" href="mailto:iowaacarpetcare@gmail.com"><span>Additional Email</span><strong>iowaacarpetcare@gmail.com</strong></a>
             <a className="contactWhatsApp" href="https://wa.me/12282279301?text=Hi%20I%27d%20like%20to%20ask%20about%20your%20cleaning%20services." target="_blank" rel="noopener noreferrer">Message us on WhatsApp ↗</a>
           </aside>
         </section>
