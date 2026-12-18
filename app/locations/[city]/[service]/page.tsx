@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = await getPageData(citySlug, serviceSlug);
   if (!data) return { title: "Iowa Cleaning Services | Iowa Carpet Care", robots: { index: false, follow: true } };
 
-  const title = `${data.title} in ${data.city}, IA | Iowa Carpet Care`;
+  const title = `${data.title} in ${data.city}, IA | Iowa Carpet Care`;const metaTitle=title.length<=60?title:`${data.title} in ${data.city}, IA`;
   const description = `Need ${data.title.toLowerCase()} in ${data.city}, IA? Review service details and care considerations for your home or business, then contact Iowa Carpet Care to confirm address availability.`;
   const canonical = `/locations/${citySlug}/${serviceSlug}`;
 
