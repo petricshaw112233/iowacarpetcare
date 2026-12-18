@@ -7,6 +7,16 @@ import SiteFooter from "../../components/site-footer";
 import { blogArticles,getBlogArticle,getRelatedArticles } from "../../blog-data";
 type Props={params:Promise<{slug:string}>};
 const blogSeoTitles: Record<string, string> = {
+  "basement-carpet-moisture-problems": "Basement Carpet Moisture Warning Signs",
+  "area-rug-color-bleeding-cleaning": "Area Rug Color Bleeding: Causes & Care",
+  "carpet-dust-allergen-routine-care": "Carpet Dust & Allergen Maintenance",
+  "upholstery-water-rings-and-cleaning-marks": "Water Rings on Upholstery: Care Guide",
+  "commercial-carpet-maintenance-traffic-zones": "Commercial Carpet Maintenance Plan",
+  "carpet-after-water-leak-cleaning-vs-restoration": "Carpet After a Water Leak: Next Steps",
+  "commercial-carpet-cleaning-spill-response-plan": "Commercial Carpet Spill Response",
+  "vacuum-carpet-pile-and-brush-settings": "How to Vacuum Carpet Safely",
+  "area-rug-cleaning-after-pet-accident": "Pet Urine on Area Rugs: First Steps",
+  "carpet-cleaning-residue-and-sticky-feel": "Sticky Carpet After Cleaning: Causes",
   "complete-carpet-cleaning-guide": "Carpet Cleaning Guide: Care & Stains",
   "upholstery-cleaning-guide": "Upholstery Cleaning Guide & Sofa Care",
   "area-rug-cleaning-guide": "Area Rug Cleaning Guide & Fiber Care",
