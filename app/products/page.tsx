@@ -59,7 +59,7 @@ const products = [
     alt: "Scotchgard rug and carpet protector spray can",
     category: "Protective treatment",
     price: "$28.00",
-    description: "A fabric-protection spray option intended to help make some treated surfaces easier to maintain. Confirm fabric compatibility and ventilation requirements on the label.",
+    description: "A fabric-protection spray option intended to help make some treated surfaces easier to maintain. Confirm fabric compatibility and ventilation requirements on...",
     note: "Estimated upper-end retail example",
   },
 ];
