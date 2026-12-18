@@ -3741,6 +3741,7 @@ export const blogArticles:BlogArticle[]=[
       {
         "heading": "There is no single cleaning schedule for every carpet",
         "paragraphs": [
+          "For a broader overview, read the [Complete Carpet Cleaning Guide](/blog/complete-carpet-cleaning-guide). You can also explore [Carpet Cleaning Services](/services/carpet-cleaning) to discuss professional care. See our related guide: [how-often-should-you-clean-carpet](/blog/how-often-should-you-clean-carpet).",
           "How often carpet needs professional cleaning depends on household activity, carpet type, indoor conditions, and the amount of soil being tracked inside. A quiet guest room and a busy entry hallway experience very different levels of wear, so a room-by-room plan is more useful than applying one interval to the entire home.",
           "Manufacturer care instructions and any carpet warranty guidance should take priority over generic schedules. If you are unsure about the fiber or recommended method, check the carpet documentation or ask a qualified cleaning professional before choosing a process."
         ]
@@ -3812,6 +3813,7 @@ export const blogArticles:BlogArticle[]=[
       {
         "heading": "Start by identifying the spill",
         "paragraphs": [
+          "For a broader overview, read the [Complete Carpet Cleaning Guide](/blog/complete-carpet-cleaning-guide). You can also explore [Carpet Cleaning Services](/services/carpet-cleaning) to discuss professional care. See our related guide: [blot-carpet-spill-without-spreading](/blog/blot-carpet-spill-without-spreading).",
           "If you can, identify what was spilled before choosing a cleaning product. Water-based drinks, oily food, ink, mud, and other substances behave differently, and the carpet fiber or dye may limit which treatments are suitable.",
           "Check any carpet care label or manufacturer guidance. If the material is unknown, delicate, or has a history of color changes, avoid experimenting with strong cleaners and seek appropriate advice."
         ]
@@ -3883,6 +3885,7 @@ export const blogArticles:BlogArticle[]=[
       {
         "heading": "Make a list of rooms and areas",
         "paragraphs": [
+          "For a broader overview, read the [Complete Carpet Cleaning Guide](/blog/complete-carpet-cleaning-guide). You can also explore [Carpet Cleaning Services](/services/carpet-cleaning) to discuss professional care. See our related guide: [prepare-home-for-professional-carpet-cleaning](/blog/prepare-home-for-professional-carpet-cleaning).",
           "Before your appointment, identify which rooms, stairs, hallways, or carpeted areas need attention. Note approximate sizes, furniture arrangements, and the places where traffic lanes or visible spots are most noticeable.",
           "A clear scope helps you discuss what is included and whether any areas require separate attention. If you are requesting service for several rooms, share the details in advance rather than assuming the same treatment is appropriate everywhere."
         ]
