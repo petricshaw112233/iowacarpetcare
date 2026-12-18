@@ -4409,66 +4409,8 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Vacuuming carpet in a residential room",
   "inlineImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Vacuum cleaner floor head positioned on carpet"
-},
-{
-  "slug": "commercial-carpet-cleaning-before-building-renovation",
-  "title": "Commercial Carpet Cleaning After Office Renovation: Dust, Debris and Readiness",
-  "category": "Commercial Carpet Cleaning",
-  "excerpt": "A practical post-renovation carpet checklist for facility teams, including construction dust, trade debris, safety checks, and when cleaning should wait.",
-  "readTime": "7 min read",
-  "service": "commercial-cleaning",
-  "tags": [
-    "Commercial Cleaning",
-    "Facility Care"
-  ],
-  "funnel": "MOFU",
-  "intent": "Informational / Commercial",
-  "primaryKeyword": "commercial carpet cleaning after renovation",
-  "secondaryKeywords": [
-    "office carpet cleaning after construction",
-    "post renovation carpet dust",
-    "commercial carpet cleanup"
-  ],
-  "externalLinks": [
-    {
-      "label": "EPA: Remodeling Your Home and Indoor Air Quality",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
-      "reason": "EPA background on renovation dust and indoor air quality; principles may inform facility planning."
-    },
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "General carpet care and cleaning guidance."
-    }
-  ],
-  "sections": [
-    {
-      "heading": "Inspect before booking a post-renovation carpet clean",
-      "paragraphs": [
-        "Renovation work can leave fine dust, tracked debris, adhesive, paint, plaster, or other residues in and around carpet. First confirm that trades have completed dusty work, loose debris has been removed, and the area is safe for cleaning staff and occupants. Carpet cleaning should not be used to remove hazardous construction materials or unknown chemical residues.",
-        "Walk the site and identify rooms, traffic routes, carpet type, visible debris, spots, damaged seams, and areas where flooring may have been exposed to moisture. Keep a record of unusual materials and ask the contractor what products or substances were used before choosing a cleaning approach."
-      ]
-    },
-    {
-      "heading": "Remove dry debris and address special materials separately",
-      "paragraphs": [
-        "Loose dust and particles should be managed with appropriate site housekeeping and equipment before wet cleaning is considered. Avoid grinding grit into carpet or spreading debris from one room to another. Follow workplace safety procedures for dust, ventilation, and any materials that require specialized handling.",
-        "Paint, adhesives, sealants, oils, and other construction residues may need specific treatment and may not be removable without affecting carpet fibers or dye. Do not apply solvents or aggressive products without confirming suitability for the carpet and the residue."
-      ]
-    },
-    {
-      "heading": "Coordinate cleaning with building reopening",
-      "paragraphs": [
-        "Plan access after furniture and equipment placement, but before normal occupancy where possible. Confirm which spaces are included, the cleaning method, any spot-treatment limitations, ventilation, drying expectations, and when the area can be used again according to the provider's instructions.",
-        "If renovation dust is extensive or the material source is uncertain, consult the project contractor or an appropriate specialist before routine cleaning. For commercial carpet care, review [commercial cleaning service information](/services/commercial-cleaning) and share the renovation scope, timing, carpet condition, and reopening constraints."
-      ]
-    }
-  ],
-  "mainImage": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "mainImageAlt": "Office interior showing carpeted flooring and workspace",
-  "inlineImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "inlineImageAlt": "Commercial workspace ready for maintenance and cleaning"
-},
+}
+,
 {
   "slug": "area-rug-cleaning-after-pet-accident",
   "title": "Area Rug After a Pet Accident: Protect the Fibers and Avoid Spreading Odor",
@@ -4527,66 +4469,8 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Area rug with woven pattern and visible fiber texture",
   "inlineImage": "https://images.pexels.com/photos/28097127/pexels-photo-28097127.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Traditional area rug design and woven surface"
-},
-{
-  "slug": "carpet-cleaning-before-office-move-in",
-  "title": "Office Carpet Cleaning Before Move-In: A Facility Manager's Readiness Checklist",
-  "category": "Commercial Carpet Cleaning",
-  "excerpt": "Plan carpet inspection and cleaning before an office move-in with a checklist for prior occupancy, furniture, access, spots, and drying.",
-  "readTime": "6 min read",
-  "service": "commercial-cleaning",
-  "tags": [
-    "Commercial Cleaning",
-    "Move-In"
-  ],
-  "funnel": "MOFU",
-  "intent": "Informational / Commercial",
-  "primaryKeyword": "office carpet cleaning before move in",
-  "secondaryKeywords": [
-    "commercial carpet cleaning move in",
-    "office carpet preparation",
-    "new office carpet cleaning checklist"
-  ],
-  "externalLinks": [
-    {
-      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
-      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
-      "reason": "General carpet care information for maintenance planning."
-    },
-    {
-      "label": "EPA: Remodeling and Indoor Air Quality",
-      "url": "https://www.epa.gov/indoor-air-quality-iaq/remodeling-your-home-and-indoor-air-quality",
-      "reason": "Useful background on renovation debris and indoor air considerations during site preparation."
-    }
-  ],
-  "sections": [
-    {
-      "heading": "Inspect the carpet before furniture arrives",
-      "paragraphs": [
-        "A pre-move inspection gives a facility manager a clear view of existing carpet condition before desks, chairs, and storage block access. Record visible traffic lanes, spots, odors, damaged seams, loose transitions, and areas that may have been exposed to moisture. Photograph concerns for internal records and discuss them with the property manager where relevant.",
-        "Confirm whether the carpet is newly installed, previously occupied, recently renovated, or subject to a building maintenance plan. Cleaning may remove some soil, but it cannot reverse worn pile, permanent dye changes, or damage. Separate routine cleaning needs from repair or replacement concerns."
-      ]
-    },
-    {
-      "heading": "Coordinate cleaning scope and timing",
-      "paragraphs": [
-        "Ask which rooms and corridors are included, whether spot treatment or furniture movement is part of the scope, what preparation the tenant or building team must complete, and how drying or re-entry instructions will be communicated. Confirm access, elevator or loading rules, security, and any building restrictions before the appointment.",
-        "If renovation or contractor work is ongoing, wait until dusty tasks and debris removal are complete. Identify adhesives, paint, or unusual residues before cleaning; these may require specialist handling and should not be treated as ordinary carpet soil."
-      ]
-    },
-    {
-      "heading": "Use a handover checklist",
-      "paragraphs": [
-        "Before occupancy, verify that the agreed areas were serviced, persistent marks or damage were documented, the carpet is dry according to provider guidance, and furniture placement will not obstruct any remaining inspection. Keep the scope and completion notes with the office move-in records.",
-        "For commercial carpet cleaning options, see [commercial cleaning services](/services/commercial-cleaning). Share the building's access schedule, occupancy date, carpet condition, and rooms requiring attention so the scope can be discussed clearly."
-      ]
-    }
-  ],
-  "mainImage": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "mainImageAlt": "Office room with carpet flooring before a planned workspace setup",
-  "inlineImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "inlineImageAlt": "Workplace corridor and office layout for move-in planning"
-},
+}
+,
 {
   "slug": "carpet-cleaning-residue-and-sticky-feel",
   "title": "Why Carpet Feels Sticky After Cleaning: Residue, Rinsing and Next Steps",
