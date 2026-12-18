@@ -3123,6 +3123,13 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": "complete-carpet-cleaning-guide",
   "contentType": "cluster" as const,
+  "externalLinks": [
+    {
+      "label": "The Carpet and Rug Institute",
+      "url": "https://carpet-rug.org/",
+      "reason": "Industry resources for carpet care, maintenance, and cleaning."
+    }
+  ],
   "sections": [
     {
       "heading": "Why furniture leaves dents in carpet",
