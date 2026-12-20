@@ -3070,7 +3070,19 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Carpeted rental living room ready for inspection",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Carpet maintenance during a property turnover",
-    "sections": [
+    "externalLinks": [
+    {
+      "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+      "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+      "reason": "Industry guidance on carpet care and routine maintenance."
+    },
+    {
+      "label": "EPA: Indoor Air Quality and Carpet Cleaning",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "EPA resources for indoor environmental quality and moisture concerns."
+    }
+  ],
+  "sections": [
       {
         "heading": "Inspect carpet condition before deciding what work is needed",
         "paragraphs": [
