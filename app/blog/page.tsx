@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndex() {
-  // blog-data.ts is maintained in publishing order; reverse it to show the newest posts first.
+  // Blog data is entered in publishing order; newest posts are appended last.
   const latestArticles = [...blogArticles].reverse();
 
   return (
@@ -20,32 +20,30 @@ export default function BlogIndex() {
       <main className="blogPage">
         <section className="blogHero">
           <div className="eyebrow"><span /> THE IOWA CARPET CARE JOURNAL</div>
-          <h1>Practical cleaning advice.<br /><em>Fresh guides, latest first.</em></h1>
-          <p>Explore helpful guidance for carpets, upholstered furniture, area rugs and home cleaning. Browse the newest articles first, then find a professional service when you need extra support.</p>
-          <div className="blogHeroMeta">
-            <span>{blogArticles.length} cleaning guides</span>
-            <span>Carpet · Upholstery · Area Rugs · Home Care</span>
-          </div>
+          <h1>Cleaning guides &amp; advice.<br /><em>Latest articles first.</em></h1>
+          <p>Browse practical carpet, upholstery, area rug and home cleaning advice. The newest articles appear first, followed by earlier guides.</p>
+          <div className="blogHeroMeta"><span>{blogArticles.length} cleaning articles</span><span>Carpet · Upholstery · Area Rugs · Home Care</span></div>
         </section>
 
         <section className="blogContent">
           <div className="blogSectionHeading">
-            <div><div className="eyebrow"><span /> LATEST ARTICLES</div><h2>Explore the <em>latest.</em></h2></div>
-            <p>New and useful cleaning advice in a simple, easy-to-browse article list.</p>
+            <div><div className="eyebrow"><span /> BLOG ARTICLES</div><h2>Latest <em>posts.</em></h2></div>
+            <p>Simple article list with image, title, publication date and a direct link to read more.</p>
           </div>
-          <div className="blogGrid">
-            {latestArticles.map((article, index) => (
-              <article className="blogCard" key={article.slug}>
-                <div className="blogCardVisual">
-                  <img src={article.mainImage} alt={article.mainImageAlt} loading={index < 3 ? "eager" : "lazy"} decoding="async" />
-                  <span className="blogCardIndex">{String(index + 1).padStart(2, "0")}</span>
-                  <span className="blogCardCategory">{article.category}</span>
-                </div>
-                <div className="blogCardBody">
-                  <div className="blogCardMeta">{article.readTime} <span>•</span> Cleaning advice</div>
+          <div className="blogList">
+            {latestArticles.map((article) => (
+              <article className="blogListItem" key={article.slug}>
+                <Link className="blogListImage" href={"/blog/" + article.slug} aria-label={"Read " + article.title}>
+                  <img src={article.mainImage} alt={article.mainImageAlt} loading="lazy" decoding="async" />
+                </Link>
+                <div className="blogListCopy">
+                  <span className="blogListCategory">{article.category}</span>
                   <h3><Link href={"/blog/" + article.slug}>{article.title}</Link></h3>
                   <p>{article.excerpt}</p>
-                  <Link className="blogReadLink" href={"/blog/" + article.slug}>Read the guide <span>↗</span></Link>
+                  <div className="blogListBottom">
+                    <time dateTime={article.publishedDate || undefined}>{article.publishedDate ? new Date(article.publishedDate + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "Publication date not listed"}</time>
+                    <Link className="blogReadLink" href={"/blog/" + article.slug}>Read More <span>↗</span></Link>
+                  </div>
                 </div>
               </article>
             ))}
@@ -53,7 +51,7 @@ export default function BlogIndex() {
         </section>
 
         <section className="blogServiceLinks">
-          <div><div className="eyebrow"><span /> EXPLORE OUR SERVICES</div><h2>Ready to discuss<br /><em>your cleaning needs?</em></h2></div>
+          <div><div className="eyebrow"><span /> EXPLORE OUR SERVICES</div><h2>Need professional<br /><em>cleaning support?</em></h2></div>
           <div className="blogServiceLinkGrid">
             <Link href="/services/carpet-cleaning">Carpet Cleaning <span>↗</span></Link>
             <Link href="/services/upholstery-cleaning">Upholstery Cleaning <span>↗</span></Link>
