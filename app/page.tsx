@@ -4,13 +4,13 @@ import SiteFooter from "./components/site-footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-  description: "Explore carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries in Iowa for homes and businesses. Contact Iowa Carpet Care.",
+  title: "Carpet Cleaning Iowa | Iowa Carpet Care",
+  description: "Iowa carpet cleaning for homes and businesses, plus upholstery, area rug, air duct and dryer vent cleaning. Explore services and request a quote.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-    description: "Carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries for Iowa homes and businesses. Contact Iowa Carpet Care.",
+    title: "Carpet Cleaning Iowa | Iowa Carpet Care",
+    description: "Carpet cleaning, upholstery cleaning, area rug care, air duct and dryer vent services for Iowa homes and businesses. Contact us for a quote.",
     url: "https://iowacarpetcare.com/",
     siteName: "Iowa Carpet Care",
   },
