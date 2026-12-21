@@ -22,6 +22,7 @@ export default function SiteFooter() {
         <p>Questions about carpet, upholstery, or area rug cleaning? Get in touch with our team.</p>
         <a className="footerContactLine" href={`tel:${phone}`}><span>Phone</span><strong>{phoneDisplay}</strong></a>
         <a className="footerContactLine" href={`mailto:${email}`}><span>Email</span><strong>{email}</strong></a>
+        <a className="footerContactLine" href="mailto:iowaacarpetcare@gmail.com"><span>Additional Email</span><strong>iowaacarpetcare@gmail.com</strong></a>
         <a className="footerContactLine" href="https://wa.me/12282279301?text=Hi%20I%27d%20like%20to%20ask%20about%20your%20cleaning%20services." target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>Chat with us</strong></a>
         <Link className="footerContactCta" href="/contact-us">Send an enquiry <span>↗</span></Link>
       </div>
