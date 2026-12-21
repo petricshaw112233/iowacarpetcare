@@ -59,9 +59,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": null,
-    "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "mainImageAlt": "Woman vacuuming carpet in a bright living room, illustrating the complete carpet care guide.",
-    "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",    "mainImageAlt": "Carpet being vacuumed in a bright living room, illustrating pre-holiday carpet cleaning.",    "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
   },
   {
