@@ -52,6 +52,14 @@ const services = [
 
   {
     number: "05",
+  {
+    number: "07",
+    title: "Biological Odor Treatment",
+    description: "Specialized carpet odor treatment enquiries for pet accidents, urine and persistent biological odors.",
+    image: "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
+    alt: "Professional carpet care and treatment for carpet odor concerns",
+    href: "/services/carpet-cleaning/biological-odor-topical-treatment",
+  },
     title: "Air Duct Cleaning",
     description: "Cleaning enquiries for HVAC ductwork and ventilation systems in homes and workplaces.",
     image: "https://images.pexels.com/photos/5691622/pexels-photo-5691622.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
