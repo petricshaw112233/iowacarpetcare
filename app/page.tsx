@@ -65,8 +65,8 @@ const faqs = [
     answer: "Yes. Iowa Carpet Care provides upholstery cleaning information and service enquiries for sofas and other upholstered furniture. Fabric care instructions should always be checked before cleaning.",
   },
   {
-    question: "Do you offer commercial carpet cleaning?",
-    answer: "Commercial carpet cleaning enquiries are welcome. Share the type of property, approximate areas and any scheduling requirements so the job can be discussed.",
+    question: "Do you offer air duct and dryer vent cleaning?",
+    answer: "Air duct and dryer vent cleaning enquiries are welcome. Share the property type, system or vent details, access, and concerns so service availability and suitable options can be discussed.",
   },
   {
     question: "How can I request a quote?",
@@ -83,8 +83,8 @@ export default function Home() {
         <div className="iccHeroGlow" aria-hidden="true" />
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
-          <h1>Carpet, upholstery &amp; rug<br />cleaning in <em>Iowa.</em></h1>
-          <p>Professional carpet, upholstery and area rug cleaning for Iowa homes and businesses, with care shaped around each surface and its needs.</p>
+          <h1>Carpet, upholstery &amp; home<br />cleaning in <em>Iowa.</em></h1>
+          <p>Professional carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries for Iowa homes and businesses, with care shaped around each surface and system.</p>
           <div className="iccHeroActions">
             <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free quote <span>↗</span></a>
             <a className="iccHeroCall" href="tel:+12282279301">Call now: +1 (228) 227-9301</a>
@@ -92,7 +92,7 @@ export default function Home() {
           </div>
           <div className="iccHeroTrust">
             <span><i>✓</i> Residential &amp; commercial</span>
-            <span><i>✓</i> Carpet, upholstery &amp; rugs</span>
+            <span><i>✓</i> Carpet, upholstery, rugs &amp; air systems</span>
             <span><i>✓</i> Iowa service enquiries</span>
           </div>
         </div>
@@ -111,12 +111,12 @@ export default function Home() {
       </section>
 
       <nav className="iccServiceTicker" aria-label="Explore cleaning services">
-        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link>
+        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
       <section className="iccProofStrip" aria-label="Iowa Carpet Care service overview">
         <div className="iccProofIntro"><span>CARE THAT COVERS</span><strong>Everyday spaces.<br />Every kind of surface.</strong></div>
-        <div className="iccProofMetric"><b>04</b><span>Cleaning services</span><small>Carpet · Upholstery · Rugs · Commercial</small></div>
+        <div className="iccProofMetric"><b>06</b><span>Cleaning services</span><small>Carpet · Upholstery · Rugs · Commercial · Air Duct · Dryer Vent</small></div>
         <div className="iccProofMetric"><b>02</b><span>Property types</span><small>Residential &amp; commercial</small></div>
         <div className="iccProofMetric"><b>03</b><span>Simple steps</span><small>Tell us · Discuss · Plan</small></div>
         <div className="iccProofMetric"><b>IA</b><span>Iowa-focused care</span><small>Contact us about your location</small></div>
@@ -198,7 +198,7 @@ export default function Home() {
         </div>
         <div className="iccLocalPanel">
           <div className="iccLocalPanelTop"><span>IOWA</span><b>IA</b></div>
-          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
+          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
         </div>
       </section>
 
