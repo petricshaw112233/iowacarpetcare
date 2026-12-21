@@ -5195,9 +5195,7 @@ export const blogArticles:BlogArticle[]=[
   ],
   parentSlug:null,
   contentType:"cluster",
-  mainImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  mainImageAlt:"Festive Christmas tree in a cozy living room with carpet flooring, illustrating holiday carpet preparation.",
-  inlineImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  mainImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",  mainImageAlt:"Carpet cleaning equipment and carpet care in a home before holiday guests arrive.",  inlineImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   inlineImageAlt:"Cleaning equipment and carpet care before hosting holiday guests."
 }
 
