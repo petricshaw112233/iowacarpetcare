@@ -91,3 +91,16 @@
 .iccHome .iccHeroSeal{left:-12px;bottom:22px}
 @media(max-width:950px){.iccHome .iccHeroVisual{height:clamp(420px,70vw,580px);max-width:850px}}
 @media(max-width:650px){.iccHome .iccHeroVisual{height:360px}.iccHome .iccHeroImageFloat{right:-3px;bottom:-5px;width:125px;height:100px}.iccHome .iccHeroSeal{left:-3px;bottom:12px}}
+
+/* Full-bleed homepage cover photo: spans edge-to-edge across the dark hero, copy overlaid */
+.iccHome .iccHero{position:relative;display:block;min-height:clamp(620px,58vw,820px);padding:0;isolation:isolate;background:#080b09;overflow:hidden}
+.iccHome .iccHeroVisual{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;z-index:-1;overflow:hidden}
+.iccHome .iccHeroImageMain{position:absolute;inset:0!important;width:100%;height:100%;border:0;box-shadow:none;background:#080b09}
+.iccHome .iccHeroImageMain>img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;filter:brightness(.55)}
+.iccHome .iccHeroImageMain:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,9,6,.92) 0%,rgba(5,9,6,.72) 35%,rgba(5,9,6,.28) 72%,rgba(5,9,6,.18) 100%),linear-gradient(0deg,rgba(5,9,6,.5),transparent 55%)}
+.iccHome .iccHeroCopy{max-width:760px;min-height:clamp(620px,58vw,820px);padding:clamp(125px,13vw,185px) clamp(24px,8vw,125px) 90px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.iccHome .iccHeroCopy h1{font-size:clamp(42px,6vw,78px);max-width:800px}
+.iccHome .iccHeroCopy>p{max-width:620px}
+.iccHome .iccHeroImageFloat,.iccHome .iccHeroSeal,.iccHome .iccImageCaption{display:none}
+@media(max-width:950px){.iccHome .iccHero{min-height:720px}.iccHome .iccHeroCopy{min-height:720px;padding:130px 28px 75px}}
+@media(max-width:650px){.iccHome .iccHero{min-height:700px}.iccHome .iccHeroCopy{min-height:700px;padding:120px 22px 65px}.iccHome .iccHeroCopy h1{font-size:clamp(39px,10.5vw,58px)}.iccHome .iccHeroImageMain>img{object-position:60% center}.iccHome .iccHeroImageMain:after{background:linear-gradient(90deg,rgba(5,9,6,.88),rgba(5,9,6,.55) 70%,rgba(5,9,6,.25)),linear-gradient(0deg,rgba(5,9,6,.45),transparent 60%)}}
