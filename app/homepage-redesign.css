@@ -73,3 +73,12 @@
 .iccHome .iccHeroSeal{width:78px;height:78px;bottom:20px;font-size:8px}
 @media(max-width:950px){.iccHome .iccHeroVisual{height:clamp(300px,55vw,420px);max-width:600px;width:100%}}
 @media(max-width:650px){.iccHome .iccHeroVisual{height:300px}.iccHome .iccHeroImageFloat{width:125px;height:105px}.iccHome .iccHeroSeal{width:65px;height:65px}}
+
+/* Enlarge hero photo area as requested while retaining a contained responsive frame */
+.iccHome .iccHero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(24px,3vw,42px)}
+.iccHome .iccHeroVisual{height:clamp(430px,43vw,590px);max-width:760px;width:100%}
+.iccHome .iccHeroImageMain{inset:15px 5% 15px 5%}
+.iccHome .iccHeroImageFloat{width:185px;height:150px}
+.iccHome .iccHeroSeal{width:90px;height:90px}
+@media(max-width:950px){.iccHome .iccHero{grid-template-columns:1fr}.iccHome .iccHeroVisual{height:clamp(390px,65vw,540px);max-width:760px}}
+@media(max-width:650px){.iccHome .iccHeroVisual{height:360px}.iccHome .iccHeroImageMain{inset:12px 4% 12px 4%}.iccHome .iccHeroImageFloat{width:135px;height:110px}.iccHome .iccHeroSeal{width:68px;height:68px}}
