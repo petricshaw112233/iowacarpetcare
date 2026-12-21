@@ -4582,6 +4582,567 @@ export const blogArticles:BlogArticle[]=[
   "inlineImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Carpet surface and routine cleaning equipment"
 }
+,
+{
+  "slug": "air-duct-cleaning-what-homeowners-should-know",
+  "title": "Air Duct Cleaning: What Iowa Homeowners Should Know",
+  "category": "Air Duct Cleaning",
+  "excerpt": "Understand HVAC duct cleaning, inspection, and when homeowners may want professional attention.",
+  "readTime": "6 min read",
+  "service": "air-duct-cleaning",
+  "tags": [
+    "Air Duct Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "air duct cleaning",
+  "secondaryKeywords": [
+    "air duct cleaning Iowa",
+    "air duct cleaning guide",
+    "air duct cleaning service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Understand HVAC duct cleaning, inspection, and when homeowners may want professional attention. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "HVAC filters, registers, ductwork, and mechanical equipment each serve different purposes. Visible dust around a grille does not necessarily prove that the full duct system needs cleaning."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Look for specific evidence such as visible debris inside accessible duct sections, pest evidence, or dust from a recent renovation. Dust around the home and uneven airflow can have many causes, including filters, leaks, equipment, and ordinary indoor activity.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "A provider should explain what will be inspected and cleaned, which components are accessible, how indoor areas will be protected, and what findings support the recommendation. Cleaning is not a substitute for diagnosing HVAC performance or moisture problems.",
+        "Review the [service details](/services/air-duct-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning: What Iowa Homeowners Should Know",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "signs-air-ducts-may-need-cleaning",
+  "title": "Signs Your Air Ducts May Need Cleaning: What to Check First",
+  "category": "Air Duct Cleaning",
+  "excerpt": "Learn which visible signs may warrant checking ductwork and which concerns need a different diagnosis.",
+  "readTime": "6 min read",
+  "service": "air-duct-cleaning",
+  "tags": [
+    "Air Duct Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "signs air ducts need cleaning",
+  "secondaryKeywords": [
+    "signs air ducts need cleaning Iowa",
+    "signs air ducts need cleaning guide",
+    "signs air ducts need cleaning service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Learn which visible signs may warrant checking ductwork and which concerns need a different diagnosis. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "HVAC filters, registers, ductwork, and mechanical equipment each serve different purposes. Visible dust around a grille does not necessarily prove that the full duct system needs cleaning."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Look for specific evidence such as visible debris inside accessible duct sections, pest evidence, or dust from a recent renovation. Dust around the home and uneven airflow can have many causes, including filters, leaks, equipment, and ordinary indoor activity.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "A provider should explain what will be inspected and cleaned, which components are accessible, how indoor areas will be protected, and what findings support the recommendation. Cleaning is not a substitute for diagnosing HVAC performance or moisture problems.",
+        "Review the [service details](/services/air-duct-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Signs Your Air Ducts May Need Cleaning: What to Check First",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "air-duct-cleaning-filter-maintenance",
+  "title": "Air Duct Cleaning vs. HVAC Filter Maintenance",
+  "category": "Air Duct Cleaning",
+  "excerpt": "Compare duct cleaning with routine filter care and understand why neither replaces the other.",
+  "readTime": "6 min read",
+  "service": "air-duct-cleaning",
+  "tags": [
+    "Air Duct Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "air duct cleaning vs HVAC filter maintenance",
+  "secondaryKeywords": [
+    "air duct cleaning vs HVAC filter maintenance Iowa",
+    "air duct cleaning vs HVAC filter maintenance guide",
+    "air duct cleaning vs HVAC filter maintenance service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Compare duct cleaning with routine filter care and understand why neither replaces the other. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "HVAC filters, registers, ductwork, and mechanical equipment each serve different purposes. Visible dust around a grille does not necessarily prove that the full duct system needs cleaning."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Look for specific evidence such as visible debris inside accessible duct sections, pest evidence, or dust from a recent renovation. Dust around the home and uneven airflow can have many causes, including filters, leaks, equipment, and ordinary indoor activity.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "A provider should explain what will be inspected and cleaned, which components are accessible, how indoor areas will be protected, and what findings support the recommendation. Cleaning is not a substitute for diagnosing HVAC performance or moisture problems.",
+        "Review the [service details](/services/air-duct-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning vs. HVAC Filter Maintenance",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "air-duct-cleaning-after-renovation",
+  "title": "Should You Consider Air Duct Cleaning After Renovation?",
+  "category": "Air Duct Cleaning",
+  "excerpt": "A guide to renovation dust, HVAC protection, duct inspection, and deciding whether cleaning is warranted.",
+  "readTime": "6 min read",
+  "service": "air-duct-cleaning",
+  "tags": [
+    "Air Duct Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "air duct cleaning after renovation",
+  "secondaryKeywords": [
+    "air duct cleaning after renovation Iowa",
+    "air duct cleaning after renovation guide",
+    "air duct cleaning after renovation service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "A guide to renovation dust, HVAC protection, duct inspection, and deciding whether cleaning is warranted. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "HVAC filters, registers, ductwork, and mechanical equipment each serve different purposes. Visible dust around a grille does not necessarily prove that the full duct system needs cleaning."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Look for specific evidence such as visible debris inside accessible duct sections, pest evidence, or dust from a recent renovation. Dust around the home and uneven airflow can have many causes, including filters, leaks, equipment, and ordinary indoor activity.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "A provider should explain what will be inspected and cleaned, which components are accessible, how indoor areas will be protected, and what findings support the recommendation. Cleaning is not a substitute for diagnosing HVAC performance or moisture problems.",
+        "Review the [service details](/services/air-duct-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Should You Consider Air Duct Cleaning After Renovation?",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "air-duct-cleaning-questions-provider",
+  "title": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider",
+  "category": "Air Duct Cleaning",
+  "excerpt": "Use these questions to compare providers, clarify scope, and avoid unclear promises.",
+  "readTime": "6 min read",
+  "service": "air-duct-cleaning",
+  "tags": [
+    "Air Duct Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "questions to ask air duct cleaning company",
+  "secondaryKeywords": [
+    "questions to ask air duct cleaning company Iowa",
+    "questions to ask air duct cleaning company guide",
+    "questions to ask air duct cleaning company service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Use these questions to compare providers, clarify scope, and avoid unclear promises. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "HVAC filters, registers, ductwork, and mechanical equipment each serve different purposes. Visible dust around a grille does not necessarily prove that the full duct system needs cleaning."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Look for specific evidence such as visible debris inside accessible duct sections, pest evidence, or dust from a recent renovation. Dust around the home and uneven airflow can have many causes, including filters, leaks, equipment, and ordinary indoor activity.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "A provider should explain what will be inspected and cleaned, which components are accessible, how indoor areas will be protected, and what findings support the recommendation. Cleaning is not a substitute for diagnosing HVAC performance or moisture problems.",
+        "Review the [service details](/services/air-duct-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "dryer-vent-cleaning-why-it-matters",
+  "title": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter",
+  "category": "Dryer Vent Cleaning",
+  "excerpt": "Understand dryer exhaust airflow, lint accumulation, warning signs, and safe maintenance.",
+  "readTime": "6 min read",
+  "service": "dryer-vent-cleaning",
+  "tags": [
+    "Dryer Vent Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "dryer vent cleaning",
+  "secondaryKeywords": [
+    "dryer vent cleaning Iowa",
+    "dryer vent cleaning guide",
+    "dryer vent cleaning service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Understand dryer exhaust airflow, lint accumulation, warning signs, and safe maintenance. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "The lint screen catches some fibers, but lint can still build up along the exhaust route. Vent length, bends, material, and termination affect airflow and maintenance needs."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Watch for longer drying cycles, unusually hot laundry, visible lint around the exterior outlet, or weak exhaust airflow. These signs can have more than one cause, so an appliance or vent inspection may be needed.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "Ask whether the service covers the full exhaust route to the exterior, how lint will be removed safely, and whether damaged or unsuitable duct sections will be identified. Cleaning alone cannot repair a crushed, disconnected, or improperly installed vent.",
+        "Review the [service details](/services/dryer-vent-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "signs-dryer-vent-clogged",
+  "title": "Signs of a Clogged Dryer Vent: What to Notice",
+  "category": "Dryer Vent Cleaning",
+  "excerpt": "Recognize common signs of restricted exhaust and know when to stop using the dryer.",
+  "readTime": "6 min read",
+  "service": "dryer-vent-cleaning",
+  "tags": [
+    "Dryer Vent Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "signs clogged dryer vent",
+  "secondaryKeywords": [
+    "signs clogged dryer vent Iowa",
+    "signs clogged dryer vent guide",
+    "signs clogged dryer vent service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Recognize common signs of restricted exhaust and know when to stop using the dryer. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "The lint screen catches some fibers, but lint can still build up along the exhaust route. Vent length, bends, material, and termination affect airflow and maintenance needs."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Watch for longer drying cycles, unusually hot laundry, visible lint around the exterior outlet, or weak exhaust airflow. These signs can have more than one cause, so an appliance or vent inspection may be needed.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "Ask whether the service covers the full exhaust route to the exterior, how lint will be removed safely, and whether damaged or unsuitable duct sections will be identified. Cleaning alone cannot repair a crushed, disconnected, or improperly installed vent.",
+        "Review the [service details](/services/dryer-vent-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Signs of a Clogged Dryer Vent: What to Notice",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "dryer-vent-cleaning-how-often",
+  "title": "How Often Should a Dryer Vent Be Cleaned?",
+  "category": "Dryer Vent Cleaning",
+  "excerpt": "Explore maintenance frequency based on laundry volume, vent design, and warning signs.",
+  "readTime": "6 min read",
+  "service": "dryer-vent-cleaning",
+  "tags": [
+    "Dryer Vent Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "how often dryer vent should be cleaned",
+  "secondaryKeywords": [
+    "how often dryer vent should be cleaned Iowa",
+    "how often dryer vent should be cleaned guide",
+    "how often dryer vent should be cleaned service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Explore maintenance frequency based on laundry volume, vent design, and warning signs. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "The lint screen catches some fibers, but lint can still build up along the exhaust route. Vent length, bends, material, and termination affect airflow and maintenance needs."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Watch for longer drying cycles, unusually hot laundry, visible lint around the exterior outlet, or weak exhaust airflow. These signs can have more than one cause, so an appliance or vent inspection may be needed.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "Ask whether the service covers the full exhaust route to the exterior, how lint will be removed safely, and whether damaged or unsuitable duct sections will be identified. Cleaning alone cannot repair a crushed, disconnected, or improperly installed vent.",
+        "Review the [service details](/services/dryer-vent-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "How Often Should a Dryer Vent Be Cleaned?",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "dryer-vent-cleaning-diy-vs-professional",
+  "title": "DIY Dryer Vent Cleaning vs. Professional Service",
+  "category": "Dryer Vent Cleaning",
+  "excerpt": "Compare simple homeowner checks with professional cleaning and safety considerations.",
+  "readTime": "6 min read",
+  "service": "dryer-vent-cleaning",
+  "tags": [
+    "Dryer Vent Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "DIY vs professional dryer vent cleaning",
+  "secondaryKeywords": [
+    "DIY vs professional dryer vent cleaning Iowa",
+    "DIY vs professional dryer vent cleaning guide",
+    "DIY vs professional dryer vent cleaning service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Compare simple homeowner checks with professional cleaning and safety considerations. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "The lint screen catches some fibers, but lint can still build up along the exhaust route. Vent length, bends, material, and termination affect airflow and maintenance needs."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Watch for longer drying cycles, unusually hot laundry, visible lint around the exterior outlet, or weak exhaust airflow. These signs can have more than one cause, so an appliance or vent inspection may be needed.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "Ask whether the service covers the full exhaust route to the exterior, how lint will be removed safely, and whether damaged or unsuitable duct sections will be identified. Cleaning alone cannot repair a crushed, disconnected, or improperly installed vent.",
+        "Review the [service details](/services/dryer-vent-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "DIY Dryer Vent Cleaning vs. Professional Service",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+{
+  "slug": "dryer-vent-maintenance-before-winter",
+  "title": "Dryer Vent Maintenance Before Winter: Home Checklist",
+  "category": "Dryer Vent Cleaning",
+  "excerpt": "Prepare for heavier indoor laundry use with a practical vent and appliance checklist.",
+  "readTime": "6 min read",
+  "service": "dryer-vent-cleaning",
+  "tags": [
+    "Dryer Vent Cleaning",
+    "Home Maintenance"
+  ],
+  "funnel": "TOFU",
+  "intent": "Informational",
+  "primaryKeyword": "dryer vent maintenance before winter",
+  "secondaryKeywords": [
+    "dryer vent maintenance before winter Iowa",
+    "dryer vent maintenance before winter guide",
+    "dryer vent maintenance before winter service"
+  ],
+  "externalLinks": [
+    {
+      "label": "U.S. Environmental Protection Agency: Indoor Air Quality",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "reason": "General context on indoor air and home maintenance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Understand the system and the issue",
+      "paragraphs": [
+        "Prepare for heavier indoor laundry use with a practical vent and appliance checklist. The right approach depends on the equipment, installation, access, and condition; no two properties should automatically receive the same service plan.",
+        "The lint screen catches some fibers, but lint can still build up along the exhaust route. Vent length, bends, material, and termination affect airflow and maintenance needs."
+      ]
+    },
+    {
+      "heading": "What to check before taking action",
+      "paragraphs": [
+        "Watch for longer drying cycles, unusually hot laundry, visible lint around the exterior outlet, or weak exhaust airflow. These signs can have more than one cause, so an appliance or vent inspection may be needed.",
+        "Follow the equipment manufacturer’s maintenance instructions. Avoid improvised tools, excessive moisture, or attempts to dismantle components when you are not qualified. If you notice a burning smell, abnormal overheating, or suspected damage, stop using the appliance and seek qualified help."
+      ]
+    },
+    {
+      "heading": "When to consider professional service",
+      "paragraphs": [
+        "Ask whether the service covers the full exhaust route to the exterior, how lint will be removed safely, and whether damaged or unsuitable duct sections will be identified. Cleaning alone cannot repair a crushed, disconnected, or improperly installed vent.",
+        "Review the [service details](/services/dryer-vent-cleaning) and share your property or appliance setup, access details, and symptoms before requesting an estimate. A clear scope and realistic expectations are more valuable than a one-size-fits-all promise."
+      ]
+    }
+  ],
+  "parentSlug": null,
+  "contentType": "cluster",
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Dryer Vent Maintenance Before Winter: Home Checklist",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
+}
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
