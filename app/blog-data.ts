@@ -1577,9 +1577,9 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "mainImage": "https://clientassets.web.broadlume.com/2584/images/1226509.jpg",
-  "mainImageAlt": "How to Remove Road Salt Stains from Carpet During an Iowa Winter — relevant cleaning and home-care image.,
+  "mainImageAlt": "Image relevant to How to Remove Road Salt Stains from Carpet During an Iowa Winter.",
   "inlineImage": "https://storage.googleapis.com/msgsndr/PHAEb8qh0YCPuq4oNkzl/media/e2ce579d-21d4-42a3-9d8f-b28980d3ba50.png",
-  "inlineImageAlt": "How to Remove Road Salt Stains from Carpet During an Iowa Winter — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to How to Remove Road Salt Stains from Carpet During an Iowa Winter."
 },
 {
   "slug": "why-carpet-stains-reappear-after-cleaning",
@@ -1717,7 +1717,7 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "mainImage": "https://storage.googleapis.com/msgsndr/PHAEb8qh0YCPuq4oNkzl/media/e2ce579d-21d4-42a3-9d8f-b28980d3ba50.png",
-  "mainImageAlt": "How to Remove Wine Stains from Carpet Without Spreading Them — relevant cleaning and home-care image.,
+  "mainImageAlt": "Image relevant to How to Remove Wine Stains from Carpet Without Spreading Them.",
   "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Vacuuming carpet as part of routine maintenance after a spill."
 },
@@ -1789,7 +1789,7 @@ export const blogArticles:BlogArticle[]=[
   "mainImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Vacuum equipment on carpet, illustrating routine carpet care.",
   "inlineImage": "https://clientassets.web.broadlume.com/2584/images/1226509.jpg",
-  "inlineImageAlt": "How to Remove Blood Stains from Carpet: Safe First Steps — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to How to Remove Blood Stains from Carpet: Safe First Steps."
 },
 {
   "slug": "how-to-clean-upholstered-dining-chairs",
@@ -1929,7 +1929,7 @@ export const blogArticles:BlogArticle[]=[
   "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Carpet being vacuumed in a frequently used room.",
   "inlineImage": "https://perspective.imgix.net/696fae393429cc70e0dc6fea.png?auto=compress&crop=focalpoint&cropHeight=480&cropWidth=640&dpr=2&fit=crop&fp-x=0.50&fp-y=0.56&fp-z=0.8895833333333334&h=1080&w=1440",
-  "inlineImageAlt": "High-Traffic Area Carpet Cleaning: How to Manage Traffic Lanes and Soil — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to High-Traffic Area Carpet Cleaning: How to Manage Traffic Lanes and Soil."
 },
 {
   "slug": "does-steam-cleaning-remove-carpet-stains",
@@ -1999,7 +1999,7 @@ export const blogArticles:BlogArticle[]=[
   "mainImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   "mainImageAlt": "Professional extraction equipment used on carpet during a cleaning process.",
   "inlineImage": "https://www.dryerventcleaningnewportbeachca.com/_next/image?q=75&url=%2Fimages%2Fdryer-vent%2Fservices%2Fdryer-vent-duct-cleaning%2Fduct-cleaning-process.webp&w=3840",
-  "inlineImageAlt": "Does Steam Cleaning Remove Carpet Stains? What Homeowners Should Know — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to Does Steam Cleaning Remove Carpet Stains? What Homeowners Should Know."
 },
 {
   "slug": "why-carpet-gets-dirty-again-after-cleaning",
@@ -2067,7 +2067,7 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "mainImage": "https://perspective.imgix.net/696fae393429cc70e0dc6fea.png?auto=compress&crop=focalpoint&cropHeight=480&cropWidth=640&dpr=2&fit=crop&fp-x=0.50&fp-y=0.56&fp-z=0.8895833333333334&h=1080&w=1440",
-  "mainImageAlt": "Why Does Carpet Get Dirty Again So Quickly After Cleaning? — relevant cleaning and home-care image.,
+  "mainImageAlt": "Image relevant to Why Does Carpet Get Dirty Again So Quickly After Cleaning?.",
   "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Vacuuming a carpet to remove dry soil during routine maintenance."
 },
@@ -2137,9 +2137,9 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "mainImage": "https://www.dryerventcleaningnewportbeachca.com/_next/image?q=75&url=%2Fimages%2Fdryer-vent%2Fservices%2Fdryer-vent-duct-cleaning%2Fduct-cleaning-process.webp&w=3840",
-  "mainImageAlt": "How to Remove Greasy Food Stains from Carpet: A Careful First Response — relevant cleaning and home-care image.,
+  "mainImageAlt": "Image relevant to How to Remove Greasy Food Stains from Carpet: A Careful First Response.",
   "inlineImage": "https://airductcleaningframingham.com/images/inner/top-multi-family-home-duct-cleaning-framingham.webp",
-  "inlineImageAlt": "How to Remove Greasy Food Stains from Carpet: A Careful First Response — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to How to Remove Greasy Food Stains from Carpet: A Careful First Response."
 },
 {
   "slug": "how-to-remove-ink-stains-from-carpet",
@@ -2207,9 +2207,9 @@ export const blogArticles:BlogArticle[]=[
     }
   ],
   "mainImage": "https://airductcleaningframingham.com/images/inner/top-multi-family-home-duct-cleaning-framingham.webp",
-  "mainImageAlt": "How to Remove Ink Stains from Carpet Without Damaging the Fibers — relevant cleaning and home-care image.,
+  "mainImageAlt": "Image relevant to How to Remove Ink Stains from Carpet Without Damaging the Fibers.",
   "inlineImage": "https://images.squarespace-cdn.com/content/v1/695abf1591edba651ec96156/05e4e30d-cac8-47d6-b94b-490855a62ee4/dryer-vent-cleaning-technician-black-uniform-png.jpg",
-  "inlineImageAlt": "How to Remove Ink Stains from Carpet Without Damaging the Fibers — relevant cleaning and home-care image.
+  "inlineImageAlt": "Image relevant to How to Remove Ink Stains from Carpet Without Damaging the Fibers."
 },
   {
     "slug": "how-to-remove-coffee-stains-from-carpet",
@@ -2270,9 +2270,9 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "mainImage": "https://images.squarespace-cdn.com/content/v1/695abf1591edba651ec96156/05e4e30d-cac8-47d6-b94b-490855a62ee4/dryer-vent-cleaning-technician-black-uniform-png.jpg",
-    "mainImageAlt": "How to Remove Coffee Stains from Carpet Without Spreading Them — relevant cleaning and home-care image.,
+    "mainImageAlt": "Image relevant to How to Remove Coffee Stains from Carpet Without Spreading Them.",
     "inlineImage": "https://static.wixstatic.com/media/2d90dc_6216f793d91b4d89a69ec41fad875dad~mv2.png/v1/fill/w_588%2Ch_406%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/2d90dc_6216f793d91b4d89a69ec41fad875dad~mv2.png",
-    "inlineImageAlt": "How to Remove Coffee Stains from Carpet Without Spreading Them — relevant cleaning and home-care image.
+    "inlineImageAlt": "Image relevant to How to Remove Coffee Stains from Carpet Without Spreading Them."
   },
   {
     "slug": "how-to-remove-candle-wax-from-carpet",
@@ -2333,9 +2333,9 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "mainImage": "https://static.wixstatic.com/media/2d90dc_6216f793d91b4d89a69ec41fad875dad~mv2.png/v1/fill/w_588%2Ch_406%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/2d90dc_6216f793d91b4d89a69ec41fad875dad~mv2.png",
-    "mainImageAlt": "How to Remove Candle Wax from Carpet Without Damaging the Fibers — relevant cleaning and home-care image.,
+    "mainImageAlt": "Image relevant to How to Remove Candle Wax from Carpet Without Damaging the Fibers.",
     "inlineImage": "https://app.qgrabs.com/assets/preview/52/crestive_dealimage_homecars-_sofa-copy-4__preview.jpg",
-    "inlineImageAlt": "How to Remove Candle Wax from Carpet Without Damaging the Fibers — relevant cleaning and home-care image.
+    "inlineImageAlt": "Image relevant to How to Remove Candle Wax from Carpet Without Damaging the Fibers."
   },
   {
     "slug": "how-to-clean-a-microfiber-couch",
@@ -2396,9 +2396,9 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "mainImage": "https://app.qgrabs.com/assets/preview/52/crestive_dealimage_homecars-_sofa-copy-4__preview.jpg",
-    "mainImageAlt": "How to Clean a Microfiber Couch: Care Codes, Vacuuming and Spot Care — relevant cleaning and home-care image.,
-    "inlineImage": "https://carpetcleaningoffrisco.com/carpet-cleaning/steam-carpet-cleaning.webp",
-    "inlineImageAlt": "How to Clean a Microfiber Couch: Care Codes, Vacuuming and Spot Care — relevant cleaning and home-care image.
+    "mainImageAlt": "Image relevant to How to Clean a Microfiber Couch: Care Codes, Vacuuming and Spot Care.",
+    "inlineImage": "https://images.pexels.com/photos/28428694/pexels-photo-28428694.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Colorful traditional carpets displayed together, illustrating variation in rug materials and patterns."
   },
   {
     "slug": "leather-sofa-cleaning-and-care",
@@ -2458,10 +2458,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Professional reference covering upholstery materials, inspection, and cleaning considerations."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Leather Sofa Cleaning: Safe Everyday Care and What to Avoid — relevant cleaning and home-care image.,
-    "inlineImage": "https://media.angi.com/s3fs-public/man-cleaning-sofa-578045617.jpg?impolicy=leadImage",
-    "inlineImageAlt": "Leather Sofa Cleaning: Safe Everyday Care and What to Avoid — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/4401538/pexels-photo-4401538.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of a cleaner vacuuming a sofa chair, illustrating cushion and upholstery care.",
+    "inlineImage": "https://images.pexels.com/photos/6969791/pexels-photo-6969791.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Textured upholstered chair beside a patterned floor rug, illustrating delicate textile surfaces."
   },
   {
     "slug": "pet-urine-on-area-rugs",
@@ -2521,10 +2521,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Professional standard includes evaluation and cleaning considerations for carpets and area rugs."
       }
     ],
-    "mainImage": "https://lrg.cdn.clicki.digital/resources/2026/01/02172918/LRG-Blog-Jan-26-2-1280x853.jpeg",
-    "mainImageAlt": "Pet Urine on Area Rugs: First Steps and When to Call a Rug Cleaner — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/37477419/pexels-photo-37477419.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Pet Urine on Area Rugs: First Steps and When to Call a Rug Cleaner — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/35930285/pexels-photo-35930285.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Ornate Persian rug in a sunlit interior, illustrating rug patterns and materials.",
+    "inlineImage": "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Traditional patterned rug in a historic interior, illustrating Persian and Oriental rug care."
   },
   {
     "slug": "how-to-clean-area-rug-fringe",
@@ -2584,10 +2584,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Professional guidance on area rug construction and appropriate cleaning handling."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/28097127/pexels-photo-28097127.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "How to Clean Area Rug Fringe Without Pulling or Fraying It — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "How to Clean Area Rug Fringe Without Pulling or Fraying It — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/6634455/pexels-photo-6634455.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of handmade wool textile fibers showing rug texture.",
+    "inlineImage": "https://images.pexels.com/photos/32072732/pexels-photo-32072732.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Area rug positioned on a wood floor in a home interior, illustrating rug placement and floor protection."
   },
   {
     "slug": "carpet-cleaning-after-home-renovation",
@@ -2647,10 +2647,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Guidance on containing dust and protecting occupants during remodeling."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Carpet Cleaning After a Home Renovation: Dust, Debris and Safe Next Steps — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Carpet Cleaning After a Home Renovation: Dust, Debris and Safe Next Steps — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/14337369/pexels-photo-14337369.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Close-up of a traditional Persian rug with detailed patterns.",
+    "inlineImage": "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Close-up of a vacuum head on a patterned area rug, illustrating textile surface differences."
   },
   {
     "slug": "hot-water-extraction-vs-low-moisture-carpet-cleaning",
@@ -2715,10 +2715,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Technical reference distinguishes routine, interim and restorative commercial carpet maintenance."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Hot Water Extraction vs. Low-Moisture Carpet Cleaning: Key Differences — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/9462133/pexels-photo-9462133.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Hot Water Extraction vs. Low-Moisture Carpet Cleaning: Key Differences — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/10409984/pexels-photo-10409984.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Collection of Persian rugs displayed indoors, illustrating rug placement and protection.",
+    "inlineImage": "https://images.pexels.com/photos/5591455/pexels-photo-5591455.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Homeowner operating a carpet-cleaning machine on a rug, illustrating a DIY cleaning approach."
   },
   {
     "slug": "school-carpet-cleaning-maintenance-plan",
@@ -2783,10 +2783,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Reference to the current CRI residential and commercial maintenance standards."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/4107276/pexels-photo-4107276.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "School Carpet Cleaning: Building a Practical Maintenance Plan — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/27176671/pexels-photo-27176671.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "School Carpet Cleaning: Building a Practical Maintenance Plan — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/4107278/pexels-photo-4107278.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Person vacuuming a floral area carpet, illustrating differences in floor textile care.",
+    "inlineImage": "https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaner in protective clothing deep-cleaning a carpet with extraction equipment."
   },
   {
     "slug": "restaurant-carpet-cleaning-maintenance",
@@ -2846,10 +2846,10 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Technical reference for traffic-based maintenance, interim cleaning, and restorative cleaning."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/4107284/pexels-photo-4107284.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Restaurant Carpet Cleaning: Managing Entrances, Dining Areas and Spills — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/8055186/pexels-photo-8055186.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Restaurant Carpet Cleaning: Managing Entrances, Dining Areas and Spills — relevant cleaning and home-care image.
+    "mainImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Homeowner vacuuming a carpet, illustrating a DIY carpet-cleaning approach.",
+    "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Professional cleaning worker operating commercial vacuum equipment in a furnished room."
   },
   ...[
   {
@@ -2877,8 +2877,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Cozy home entryway with carpet during winter care season",
-    "inlineImage": "https://images.pexels.com/photos/9462191/pexels-photo-9462191.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Iowa Winter Carpet Care: Salt, Mud, Moisture & Entryway Maintenance — relevant cleaning and home-care image.,
+    "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Cleaning equipment used for carpet maintenance",
     "externalLinks": [],
     "sections": [
       {
@@ -2936,8 +2936,8 @@ export const blogArticles:BlogArticle[]=[
     "contentType": "cluster" as const,
     "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet texture showing pile and surface appearance",
-    "inlineImage": "https://images.pexels.com/photos/4098780/pexels-photo-4098780.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Carpet Pile Shading vs. Stains: How to Tell What You’re Seeing — relevant cleaning and home-care image.,
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet being vacuumed to manage everyday surface soil",
     "externalLinks": [
       {
         "label": "Carpet and Rug Institute: Cleaning and Maintenance",
@@ -3004,10 +3004,10 @@ export const blogArticles:BlogArticle[]=[
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
     "contentType": "cluster" as const,
-    "mainImage": "https://images.pexels.com/photos/13043795/pexels-photo-13043795.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "How to Care for Carpeted Stairs: Vacuuming, Traffic Wear & Cleaning — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/4401538/pexels-photo-4401538.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "How to Care for Carpeted Stairs: Vacuuming, Traffic Wear & Cleaning — relevant cleaning and home-care image.,
+    "mainImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpeted home interior illustrating stair and floor care",
+    "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Routine vacuuming as part of carpet maintenance",
     "externalLinks": [
       {
         "label": "Carpet and Rug Institute: Cleaning and Maintenance",
@@ -3074,10 +3074,10 @@ export const blogArticles:BlogArticle[]=[
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
     "contentType": "cluster" as const,
-    "mainImage": "https://images.pexels.com/photos/8381830/pexels-photo-8381830.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Carpet Cleaning Before a Home Showing: A Practical Seller’s Checklist — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/35930285/pexels-photo-35930285.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Carpet Cleaning Before a Home Showing: A Practical Seller’s Checklist — relevant cleaning and home-care image.,
+    "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Clean living room carpet in a staged home",
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet vacuuming before a home viewing",
     "externalLinks": [
       {
         "label": "Carpet and Rug Institute: Cleaning and Maintenance",
@@ -3144,10 +3144,10 @@ export const blogArticles:BlogArticle[]=[
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
     "contentType": "cluster" as const,
-    "mainImage": "https://images.pexels.com/photos/17264275/pexels-photo-17264275.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Carpet Care After Renovation: Fine Dust, Debris & When to Clean — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/6634455/pexels-photo-6634455.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Carpet Care After Renovation: Fine Dust, Debris & When to Clean — relevant cleaning and home-care image.,
+    "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpet surface in a residential room after home improvement",
+    "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Vacuuming carpet to remove dry soil",
     "externalLinks": [
       {
         "label": "EPA: Mold Cleanup and Moisture",
@@ -3214,10 +3214,10 @@ export const blogArticles:BlogArticle[]=[
     ],
     "parentSlug": "complete-carpet-cleaning-guide",
     "contentType": "cluster" as const,
-    "mainImage": "https://images.pexels.com/photos/4401535/pexels-photo-4401535.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "Rental Property Carpet Turnover: Inspection, Cleaning & Documentation — relevant cleaning and home-care image.,
-    "inlineImage": "https://images.pexels.com/photos/14337369/pexels-photo-14337369.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Rental Property Carpet Turnover: Inspection, Cleaning & Documentation — relevant cleaning and home-care image.,
+    "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Carpeted rental living room ready for inspection",
+    "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet maintenance during a property turnover",
     "externalLinks": [
     {
       "label": "Carpet and Rug Institute: Cleaning and Maintenance",
@@ -3327,10 +3327,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer care guidance and product-specific precautions."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/28428694/pexels-photo-28428694.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "How to Reduce Furniture Dents in Carpet: Safe Ways to Lift Flattened Pile — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/10409984/pexels-photo-10409984.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "How to Reduce Furniture Dents in Carpet: Safe Ways to Lift Flattened Pile — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Living room furniture placed on carpet, illustrating pile compression",
+  "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Carpet being vacuumed as part of routine care"
 },
 {
   "slug": "carpet-ripples-bubbles-what-to-do",
@@ -3397,10 +3397,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer instructions and carpet care precautions."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/6969791/pexels-photo-6969791.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Carpet Ripples and Bubbles: Causes, Safety Checks & What Cleaning Can’t Fix — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4107278/pexels-photo-4107278.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Carpet Ripples and Bubbles: Causes, Safety Checks & What Cleaning Can’t Fix — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpeted room showing floor covering condition",
+  "inlineImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Carpet surface under room lighting"
 },
 {
   "slug": "musty-smell-in-carpet-causes-and-next-steps",
@@ -3467,10 +3467,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Carpet maintenance and cleaning guidance."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Musty Smell in Carpet: Possible Causes, Moisture Checks & When to Get Help — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Musty Smell in Carpet: Possible Causes, Moisture Checks & When to Get Help — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpet cleaning equipment used during a professional assessment",
+  "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Carpet vacuuming as part of regular maintenance"
 },
 {
   "slug": "carpet-cleaning-before-holiday-guests",
@@ -3537,10 +3537,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer carpet care and cleaning precautions."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/32072732/pexels-photo-32072732.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Carpet Cleaning Before Holiday Guests: A Practical Home Preparation Plan — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/7484843/pexels-photo-7484843.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Carpet Cleaning Before Holiday Guests: A Practical Home Preparation Plan — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Comfortable living room carpet prepared for visitors",
+  "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Carpet being vacuumed before home guests arrive"
 },
 {
   "slug": "carpet-cleaning-playroom-kids",
@@ -3607,10 +3607,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer carpet care recommendations."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Carpet Cleaning for Kids’ Playrooms: Crumbs, Spills & Safer Everyday Care — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4107275/pexels-photo-4107275.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Carpet Cleaning for Kids’ Playrooms: Crumbs, Spills & Safer Everyday Care — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpeted family room illustrating everyday playroom care",
+  "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Vacuuming carpet to remove everyday soil"
 },
 {
   "slug": "carpet-protector-after-cleaning-explained",
@@ -3677,10 +3677,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer care instructions and cleaning product guidance."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/5591455/pexels-photo-5591455.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Carpet Protector After Cleaning: What It Does, Limits & Questions to Ask — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4577383/pexels-photo-4577383.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Carpet Protector After Cleaning: What It Does, Limits & Questions to Ask — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpet surface being assessed for maintenance",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Professional carpet cleaning equipment on carpet"
 },
 {
   "slug": "commercial-carpet-tile-cleaning-maintenance",
@@ -3817,10 +3817,10 @@ export const blogArticles:BlogArticle[]=[
       "reason": "Manufacturer guidance on upholstery materials and cautious cleaning."
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "How to Prepare Your Sofa for Professional Upholstery Cleaning — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/41010875/pexels-photo-41010875.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "How to Prepare Your Sofa for Professional Upholstery Cleaning — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Sofa and cushions in a living room before upholstery cleaning",
+  "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Upholstery cleaning tool on fabric sofa"
 },
 {
   "slug": "commercial-carpet-cleaning-business-hours-vs-after-hours",
@@ -3961,8 +3961,8 @@ export const blogArticles:BlogArticle[]=[
         "reason": "Industry guidance and carpet care resources."
       }
     ],
-    "mainImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "mainImageAlt": "How Often Should Carpet Be Professionally Cleaned? A Room-by-Room Guide — relevant cleaning and home-care image.,
+    "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    "mainImageAlt": "Vacuuming carpet as part of regular floor care",
     "inlineImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Carpet care equipment used for routine home maintenance"
   },
@@ -4037,8 +4037,8 @@ export const blogArticles:BlogArticle[]=[
     ],
     "mainImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Carpet cleaning tools and carpet surface",
-    "inlineImage": "https://images.pexels.com/photos/4176235/pexels-photo-4176235.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "How to Handle Fresh Carpet Spills Without Making the Stain Worse — relevant cleaning and home-care image.
+    "inlineImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Routine carpet care in a home"
   },
   {
     "slug": "carpet-cleaning-preparation-checklist-for-homeowners",
@@ -4111,8 +4111,8 @@ export const blogArticles:BlogArticle[]=[
     ],
     "mainImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
     "mainImageAlt": "Professional cleaning in a furnished home interior",
-    "inlineImage": "https://images.pexels.com/photos/5591483/pexels-photo-5591483.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "inlineImageAlt": "Carpet Cleaning Preparation Checklist: What to Do Before Your Appointment — relevant cleaning and home-care image.
+    "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "inlineImageAlt": "Carpet cleaning equipment being used on a floor"
   }
   ,{
   "slug": "basement-carpet-moisture-problems",
@@ -4292,10 +4292,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/7587779/pexels-photo-7587779.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Carpet Dust and Allergens: Vacuuming, Maintenance and Realistic Expectations — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/7217766/pexels-photo-7217766.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Carpet Dust and Allergens: Vacuuming, Maintenance and Realistic Expectations — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Vacuum cleaner being used for routine carpet maintenance in a home",
+  "inlineImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home carpet care and vacuuming"
 },
 {
   "slug": "upholstery-water-rings-and-cleaning-marks",
@@ -4353,10 +4353,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/2029665/pexels-photo-2029665.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Water Rings on Upholstery: Why They Appear and How to Avoid More Marks — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4176302/pexels-photo-4176302.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Water Rings on Upholstery: Why They Appear and How to Avoid More Marks — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Fabric sofa upholstery in a living room setting",
+  "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Close view of fabric furniture and upholstery cleaning care"
 },
 {
   "slug": "commercial-carpet-maintenance-traffic-zones",
@@ -4536,10 +4536,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/5591487/pexels-photo-5591487.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Commercial Carpet Spill Response: A Simple Policy for Staff and Facility Managers — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Commercial Carpet Spill Response: A Simple Policy for Staff and Facility Managers — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Commercial office area with carpet flooring",
+  "inlineImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Shared workplace corridor where carpet maintenance may be planned"
 },
 {
   "slug": "vacuum-carpet-pile-and-brush-settings",
@@ -4597,10 +4597,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/4440570/pexels-photo-4440570.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "How to Vacuum Carpet Without Damaging the Pile: Brush and Height Settings — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "How to Vacuum Carpet Without Damaging the Pile: Brush and Height Settings — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Vacuuming carpet in a residential room",
+  "inlineImage": "https://images.pexels.com/photos/38325/pexels-photo-38325.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Vacuum cleaner floor head positioned on carpet"
 }
 ,
 {
@@ -4659,10 +4659,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/7217762/pexels-photo-7217762.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Area Rug After a Pet Accident: Protect the Fibers and Avoid Spreading Odor — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Area Rug After a Pet Accident: Protect the Fibers and Avoid Spreading Odor — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/37477419/pexels-photo-37477419.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Area rug with woven pattern and visible fiber texture",
+  "inlineImage": "https://images.pexels.com/photos/28097127/pexels-photo-28097127.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Traditional area rug design and woven surface"
 }
 ,
 {
@@ -4721,10 +4721,10 @@ export const blogArticles:BlogArticle[]=[
       ]
     }
   ],
-  "mainImage": "https://images.pexels.com/photos/5591649/pexels-photo-5591649.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Why Carpet Feels Sticky After Cleaning: Residue, Rinsing and Next Steps — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Why Carpet Feels Sticky After Cleaning: Residue, Rinsing and Next Steps — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Carpet cleaning equipment used on a floor surface",
+  "inlineImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Carpet surface and routine cleaning equipment"
 }
 ,
 {
@@ -4780,10 +4780,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/5591778/pexels-photo-5591778.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Air Duct Cleaning: What Iowa Homeowners Should Know — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Air Duct Cleaning: What Iowa Homeowners Should Know — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning: What Iowa Homeowners Should Know",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "signs-air-ducts-may-need-cleaning",
@@ -4838,10 +4838,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Signs Your Air Ducts May Need Cleaning: What to Check First — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Signs Your Air Ducts May Need Cleaning: What to Check First — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Signs Your Air Ducts May Need Cleaning: What to Check First",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "air-duct-cleaning-filter-maintenance",
@@ -4896,10 +4896,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Air Duct Cleaning vs. HVAC Filter Maintenance — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Air Duct Cleaning vs. HVAC Filter Maintenance — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning vs. HVAC Filter Maintenance",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "air-duct-cleaning-after-renovation",
@@ -4954,10 +4954,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Should You Consider Air Duct Cleaning After Renovation? — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Should You Consider Air Duct Cleaning After Renovation? — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Should You Consider Air Duct Cleaning After Renovation?",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "air-duct-cleaning-questions-provider",
@@ -5012,10 +5012,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "dryer-vent-cleaning-why-it-matters",
@@ -5070,10 +5070,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "signs-dryer-vent-clogged",
@@ -5128,10 +5128,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Signs of a Clogged Dryer Vent: What to Notice — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Signs of a Clogged Dryer Vent: What to Notice — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Signs of a Clogged Dryer Vent: What to Notice",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "dryer-vent-cleaning-how-often",
@@ -5186,10 +5186,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/5691622/pexels-photo-5691622.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "How Often Should a Dryer Vent Be Cleaned? — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/6585754/pexels-photo-6585754.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "How Often Should a Dryer Vent Be Cleaned? — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "How Often Should a Dryer Vent Be Cleaned?",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "dryer-vent-cleaning-diy-vs-professional",
@@ -5244,10 +5244,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/37477419/pexels-photo-37477419.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "DIY Dryer Vent Cleaning vs. Professional Service — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/6195125/pexels-photo-6195125.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "DIY Dryer Vent Cleaning vs. Professional Service — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "DIY Dryer Vent Cleaning vs. Professional Service",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 {
   "slug": "dryer-vent-maintenance-before-winter",
@@ -5302,10 +5302,10 @@ export const blogArticles:BlogArticle[]=[
   ],
   "parentSlug": null,
   "contentType": "cluster",
-  "mainImage": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-  "mainImageAlt": "Dryer Vent Maintenance Before Winter: Home Checklist — relevant cleaning and home-care image.,
-  "inlineImage": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-  "inlineImageAlt": "Dryer Vent Maintenance Before Winter: Home Checklist — relevant cleaning and home-care image.
+  "mainImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  "mainImageAlt": "Dryer Vent Maintenance Before Winter: Home Checklist",
+  "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  "inlineImageAlt": "Home cleaning and maintenance equipment"
 },
 
 {
