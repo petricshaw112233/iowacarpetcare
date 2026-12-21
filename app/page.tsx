@@ -132,6 +132,18 @@ export default function Home() {
         <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
+      <section className="iccIconServiceBar" aria-label="Quick links to cleaning services">
+        <div className="iccIconServiceTrack">
+          <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26 32 8l24 18-24 18L8 26Z M8 34l24 18 24-18 M14 22v14m7-19v22m7-27v28m8-26v26m7-21v20m7-16v12"/></svg><span>CARPET</span></Link>
+          <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 10 54 54M54 10 10 54M10 10h18v18H10zM36 36h18v18H36zM36 10h18v18H36zM10 36h18v18H10z"/></svg><span>TILE</span></Link>
+          <Link href="/services/area-rug-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 44 48 8a9 9 0 0 1 13 13L21 61 8 44Z M15 38l11 12M6 49l9 9M26 28l10 10M35 19l10 10"/></svg><span>AREA RUGS</span></Link>
+          <Link href="/services/air-duct-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 12h44v40H10zM17 20h30M17 28h30M17 36h23M17 44h19"/></svg><span>AIR DUCTS</span></Link>
+          <Link href="/services/upholstery-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 30V17a7 7 0 0 1 7-7h22a7 7 0 0 1 7 7v13M8 30a7 7 0 0 1 7-7h34a7 7 0 0 1 7 7v20H8V30ZM14 50v8m36-8v8M18 32h28v12H18z"/></svg><span>UPHOLSTERY</span></Link>
+          <Link href="/services/carpet-cleaning/pet-stain-and-odor-treatment" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 30c-7-1-11-8-8-14 4-7 12-4 13 4l2 9M32 25c-7 0-10-7-7-13 4-6 11-4 12 4l1 9M48 29c-6-1-9-8-5-14 5-5 11-1 11 6l-1 8M18 34c7-8 20-8 27 0l9 12c3 7-2 12-9 10l-9-4-11 4c-8 2-12-4-9-11l2-11Z"/></svg><span>PETS</span></Link>
+          <Link href="/commercial-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 22h54L53 10H11L5 22ZM9 22v34h46V22M20 32h10v10H20zM36 32h10v10H36zM27 56V45h10v11"/></svg><span>COMMERCIAL</span></Link>
+        </div>
+      </section>
+
       <section className="iccServices sectionPad" id="iccServices">
         <div className="iccSectionIntro">
           <div>
