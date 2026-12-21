@@ -35,7 +35,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     email: ["info@iowacarpetcare.com", "iowaacarpetcare@gmail.com"],
     telephone: "+1-228-227-9301",
     areaServed: { "@type": "State", name: "Iowa" },
-    knowsAbout: ["Carpet cleaning", "Upholstery cleaning", "Area rug cleaning", "Commercial carpet cleaning"],
+    knowsAbout: ["Carpet cleaning", "Upholstery cleaning", "Area rug cleaning", "Commercial carpet cleaning", "Air duct cleaning", "Dryer vent cleaning"],
   };
   return <html lang="en"><body>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
