@@ -3780,7 +3780,7 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Commercial office carpet and work area suitable for scheduled maintenance",
   "inlineImage": "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Commercial carpet floor being maintained"
-}
+},
   {
     "slug": "how-often-should-carpet-be-professionally-cleaned",
     "title": "How Often Should Carpet Be Professionally Cleaned? A Room-by-Room Guide",
