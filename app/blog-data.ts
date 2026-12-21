@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 export type BlogSection={heading:string;paragraphs:string[]};
 export type ExternalResource={label:string;url:string;reason:string};
-export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks?:ExternalResource[];sections:BlogSection[];parentSlug?:string|null;contentType?:"pillar"|"cluster";mainImage:string;mainImageAlt:string;inlineImage:string;inlineImageAlt:string};
+export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];publishedDate?:string;funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks?:ExternalResource[];sections:BlogSection[];parentSlug?:string|null;contentType?:"pillar"|"cluster";mainImage:string;mainImageAlt:string;inlineImage:string;inlineImageAlt:string};
 export const blogArticles:BlogArticle[]=[
   {
     "slug": "complete-carpet-cleaning-guide",
