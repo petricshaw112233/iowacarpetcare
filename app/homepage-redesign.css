@@ -104,3 +104,7 @@
 .iccHome .iccHeroImageFloat,.iccHome .iccHeroSeal,.iccHome .iccImageCaption{display:none}
 @media(max-width:950px){.iccHome .iccHero{min-height:720px}.iccHome .iccHeroCopy{min-height:720px;padding:130px 28px 75px}}
 @media(max-width:650px){.iccHome .iccHero{min-height:700px}.iccHome .iccHeroCopy{min-height:700px;padding:120px 22px 65px}.iccHome .iccHeroCopy h1{font-size:clamp(39px,10.5vw,58px)}.iccHome .iccHeroImageMain>img{object-position:60% center}.iccHome .iccHeroImageMain:after{background:linear-gradient(90deg,rgba(5,9,6,.88),rgba(5,9,6,.55) 70%,rgba(5,9,6,.25)),linear-gradient(0deg,rgba(5,9,6,.45),transparent 60%)}}
+
+/* Stack contact email addresses vertically in the footer */
+.siteFooter .footerContactEmails{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin:2px 0 5px}
+.siteFooter .footerContactEmails a{display:block;line-height:1.5}
