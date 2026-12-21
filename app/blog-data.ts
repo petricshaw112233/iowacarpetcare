@@ -60,10 +60,10 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": null,
-    "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "mainImageAlt": "Woman vacuuming carpet in a bright living room, illustrating the complete carpet care guide.",
+    "mainImage": "https://carpetcleaningoffrisco.com/carpet-cleaning/steam-carpet-cleaning.webp",
+    "mainImageAlt": "Professional steam extraction cleaning carpet fibers in a furnished living room.",
     "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
+    "inlineImageAlt": "Professional cleaner using steam equipment on carpet during a deep-cleaning process."
   },
   {
     "slug": "upholstery-cleaning-guide",
@@ -122,10 +122,10 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": null,
-    "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "mainImageAlt": "Fabric sofa and decorative cushions in a living room, illustrating upholstery care.",
-    "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Upholstery attachment vacuuming a patterned sofa cushion, illustrating furniture fabric care."
+    "mainImage": "https://media.angi.com/s3fs-public/man-cleaning-sofa-578045617.jpg?impolicy=leadImage",
+    "mainImageAlt": "Technician using an upholstery extraction tool to clean a gray fabric sofa.",
+    "inlineImage": "https://lrg.cdn.clicki.digital/resources/2026/01/02172918/LRG-Blog-Jan-26-2-1280x853.jpeg",
+    "inlineImageAlt": "Close-up of a professional upholstery cleaner extracting dirt from a sofa cushion."
   },
   {
     "slug": "area-rug-cleaning-guide",
