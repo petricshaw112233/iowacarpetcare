@@ -1,0 +1,21 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import SiteHeader from "../../components/site-header";
+import SiteFooter from "../../components/site-footer";
+
+export const metadata: Metadata = {
+  title: "Septic Tank Pumping & Cleaning in Iowa | Iowa Carpet Care",
+  description: "Learn about septic tank pumping, cleaning, inspections, maintenance signs and service planning in Iowa. Contact us to confirm availability.",
+  alternates: { canonical: "/services/septic-tank-pumping" },
+};
+
+export default function SepticPage() {
+  return <><SiteHeader/><main className="infoPage">
+    <div className="infoBreadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/services">Services</Link><span>/</span><span>Septic Tank Pumping</span></div>
+    <section className="infoHero"><div className="eyebrow"><span/> IOWA SEPTIC SERVICE INFORMATION</div><h1>Septic Tank Pumping &amp; Cleaning in Iowa</h1><p className="infoLead">Understand septic tank maintenance, pumping needs, and the details to discuss before arranging service.</p><p className="infoIntro">Septic systems need periodic maintenance to help manage accumulated solids and support reliable operation. Pumping intervals depend on tank size, household or building use, water usage, and system condition. Iowa requires septic tanks to be cleaned by a licensed commercial septic tank cleaner, so confirm licensing before booking.</p><div className="infoActions"><Link className="primaryBtn" href="/contact-us">Ask About Service <span>↗</span></Link><a className="infoPhone" href="tel:+12282279301">Call +1 (228) 227-9301</a></div></section>
+    <section className="infoCardsSection"><div className="eyebrow"><span/> SERVICE OVERVIEW</div><h2>Septic care topics<br/><em>to discuss.</em></h2><div className="infoCards">{[["Septic Tank Pumping","Removal of accumulated solids and sludge as part of routine septic system maintenance."],["Maintenance & System Care","Discuss system age, occupancy, tank capacity, past service records, and signs that may need professional assessment."],["Inspection & Property Transfer","Ask the relevant county environmental health office about inspection requirements when buying, selling, or transferring a property."]].map((x,i)=><article key={x[0]}><span className="infoCardNo">0{i+1}</span><h3>{x[0]}</h3><p>{x[1]}</p></article>)}</div></section>
+    <section className="infoSteps"><div><div className="eyebrow"><span/> BEFORE ARRANGING SERVICE</div><h2>Share the important<br/><em>system details.</em></h2></div><ol>{["Tell the provider the property address and whether it is residential or commercial.","Share tank location, approximate size if known, access conditions, and previous pumping date.","Describe any slow drains, odors, wet areas, or other concerns without assuming the cause.","Verify that the septic tank cleaner is currently licensed in Iowa and discuss scheduling and scope."].map((s,i)=><li key={s}><b>0{i+1}</b><span>{s}</span></li>)}</ol></section>
+    <section className="infoCardsSection"><div className="eyebrow"><span/> COMMON QUESTIONS</div><h2>Septic pumping FAQs</h2><div className="infoCards">{[["How often should a septic tank be pumped?","Many systems are pumped every few years, but timing varies with tank size, household occupancy, water use, and solids level. Ask a licensed provider to assess your system."],["Can I pump a septic tank myself in Iowa?","Iowa DNR states septic tanks must be pumped by a licensed commercial septic tank cleaner. Check current state and county guidance."],["What should I share when requesting a quote?","Property location, access, tank size if known, previous service date, and any symptoms or inspection needs are useful starting details."]].map((x,i)=><article key={x[0]}><h3>{x[0]}</h3><p>{x[1]}</p></article>)}</div></section>
+    <section className="infoCta"><div><div className="eyebrow"><span/> IOWA CARPET CARE</div><h2>Ask about service<br/><em>availability.</em></h2><p>This page provides service information. Contact us to confirm whether septic pumping or cleaning is currently offered in your area.</p></div><Link className="lightBtn" href="/contact-us">Contact Us <span>↗</span></Link></section>
+  </main><SiteFooter/></>;
+}
