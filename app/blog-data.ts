@@ -5142,7 +5142,65 @@ export const blogArticles:BlogArticle[]=[
   "mainImageAlt": "Dryer Vent Maintenance Before Winter: Home Checklist",
   "inlineImage": "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   "inlineImageAlt": "Home cleaning and maintenance equipment"
+},
+
+{
+  slug:"christmas-tree-size-guide-for-your-home",
+  title:"The Best Guide to Christmas Tree Sizes: Choose the Right Fit for You",
+  category:"Holiday Home & Carpet Care",
+  excerpt:"Choose a Christmas tree that fits your ceiling, room layout and décor, plus tips to protect carpet from needles and water spills.",
+  readTime:"8 min read",
+  service:"carpet-cleaning",
+  tags:["Christmas Tree Size Guide","Holiday Carpet Care","Christmas Home Tips"],
+  funnel:"TOFU",
+  intent:"Informational",
+  primaryKeyword:"Christmas tree sizes",
+  secondaryKeywords:["Christmas tree size guide","what size Christmas tree should I buy","Christmas tree height for ceiling","protect carpet under Christmas tree"],
+  sections:[
+    {heading:"Measure your room before choosing a tree",paragraphs:["Choosing a Christmas tree is easier when you measure before shopping. Check ceiling height, available floor area, nearby furniture and the route people use to walk through the room. A tree may look perfect online but feel oversized once its branches are opened in your living room.","Leave room for the stand and topper as well as visual breathing space. Around 12 inches between the tree's highest point and ceiling is a useful starting point, but measure your exact stand and topper before deciding."]},
+    {heading:"Christmas tree size guide: which height works best?",paragraphs:["A 3–4 foot tree can suit a tabletop, small apartment corner, bedroom or secondary display. A 4–5 foot tree adds presence without taking up as much room as a full-size tree. A 6 foot tree can work in modest living rooms, while 7–7.5 feet creates a traditional focal point in many rooms with standard-to-taller ceilings.","An 8 foot or taller tree usually needs more ceiling clearance and floor area. These are planning ranges, not guarantees: tree varieties and artificial designs differ in width, branch spread and assembled height. Check product dimensions and whether the listed height includes the stand."]},
+    {heading:"Choose a tree shape for your space",paragraphs:["Full or traditional trees create a rich centerpiece and provide more room for ornaments, but their branches occupy a substantial footprint. Slim or pencil trees offer festive height while leaving more space around sofas, entryways and walkways. Corner or half-tree designs can work in compact rooms.","Think about proportions, not only height. A tall, narrow tree may suit a small room better than a shorter, wide one. Keep doorways, stairs, heating equipment and everyday pathways clear."]},
+    {heading:"Real or artificial: protect your carpet",paragraphs:["A real tree brings natural fragrance and texture, but it may shed needles and require regular watering. An artificial tree can be reused and may shed fewer needles, though it can collect dust during storage and setup. Follow the manufacturer's care and safety guidance for either type.","If your tree stands on carpet, use a stable protective mat or suitable waterproof barrier beneath the stand, then add a tree skirt. Keep water away from electrical connections and check the stand regularly."]},
+    {heading:"Where to place the Christmas tree safely",paragraphs:["Choose a location that balances visibility and movement. Keep the tree away from fireplaces, radiators and other heat sources, and do not block exits or high-traffic paths. Make sure lights can be connected safely without cords crossing walkways.","Homes with children or pets may need extra attention to stability, breakable ornaments and accessible cords. Secure the tree according to its instructions."]},
+    {heading:"Keep carpet clean during setup and after Christmas",paragraphs:["Vacuum the chosen area before bringing the tree inside and carry it carefully rather than dragging branches across carpet. Sweep fallen needles with a broom or hand brush; check your vacuum manufacturer's advice before vacuuming large or sharp needles.","Blot water spills promptly with a clean absorbent cloth. Avoid rubbing or applying strong cleaner without checking carpet care instructions. For widespread soil or stubborn marks after the holidays, explore [Iowa Carpet Care carpet cleaning](/services/carpet-cleaning) or [area rug cleaning](/services/area-rug-cleaning)."]},
+    {heading:"Christmas tree sizing checklist",paragraphs:["Confirm ceiling height, stand and topper allowance, branch width, room traffic, doorway access, proximity to heat sources and floor protection. The best Christmas tree is one that fits comfortably and lets your household enjoy the season without creating a cleaning headache."]}
+  ],
+  parentSlug:null,
+  contentType:"cluster",
+  mainImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImageAlt:"Decorated Christmas tree in a cozy living room with carpet flooring.",
+  inlineImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImageAlt:"Festive Christmas tree and living room setup."
+},
+{
+  slug:"clean-your-carpet-before-christmas",
+  title:"How to Clean Your Carpet Before Christmas: A Guest-Ready Home Guide",
+  category:"Carpet Cleaning",
+  excerpt:"Prepare carpets for holiday visitors with a pre-Christmas cleaning plan, spill prevention tips and professional cleaning advice.",
+  readTime:"8 min read",
+  service:"carpet-cleaning",
+  tags:["Christmas Cleaning","Carpet Cleaning","Holiday Guests"],
+  funnel:"MOFU",
+  intent:"Informational and Commercial",
+  primaryKeyword:"clean carpet before Christmas",
+  secondaryKeywords:["Christmas carpet cleaning","carpet cleaning before holiday guests","holiday carpet stain removal","professional carpet cleaning before Christmas"],
+  sections:[
+    {heading:"Why clean carpets before Christmas?",paragraphs:["Holiday gatherings mean more people walking through rooms, shoes and boots coming in from outside, food and drinks being served, and children or pets spending extra time on the floor. Entryways, living rooms, dining areas and hallways can collect soil quickly.","Cleaning before guests arrive can help your home feel fresher and make holiday messes easier to manage. The goal is to remove manageable soil, address visible spots carefully and prepare high-use areas—not promise every carpet will look brand new."]},
+    {heading:"Make a pre-Christmas cleaning plan",paragraphs:["Walk through rooms guests are likely to use and note visible stains, flattened traffic lanes, pet-related spots and areas near entrances. Pick up loose debris and vacuum slowly, paying attention to edges and under accessible furniture.","If you plan a deeper clean, schedule it early enough for the carpet to dry fully according to the method and technician's instructions. Cold weather, humidity, ventilation and carpet construction can affect drying time."]},
+    {heading:"Vacuum and manage high-traffic areas",paragraphs:["Vacuum entryways, stairs, hallways and living spaces thoroughly before applying spot treatments. Use a suitable vacuum setting and follow carpet care instructions. Clean entry mats inside and outside can reduce soil brought indoors.","Ask guests to remove shoes if that suits your household, and keep a designated place for wet boots or coats. These small steps can reduce mud, grit and moisture transfer."]},
+    {heading:"Treat spills without damaging carpet",paragraphs:["For a fresh spill, gently blot with a clean white absorbent cloth, working from the outside toward the center. Do not scrub aggressively, use excessive water or mix cleaning chemicals. Check carpet care guidance and test approved products in an inconspicuous area.","Food, wine, coffee, grease, candle wax and pet accidents may need different treatment. Avoid heat or strong household products on unknown stains. If a mark persists, stop repeated DIY attempts and ask a professional about suitable options."]},
+    {heading:"Pay attention to pet stains and lingering odors",paragraphs:["Holiday activity and changed routines can sometimes lead to pet accidents. Clean fresh messes carefully, keep pets away from treated areas until safe, and avoid masking odor with heavy fragrance.","If pet urine or odor recurs, contamination may involve carpet backing or padding as well as the visible surface. Share the location, history and previous products when asking about [pet stain and odor treatment](/services/carpet-cleaning/pet-stain-and-odor-treatment)."]},
+    {heading:"When to book professional carpet cleaning",paragraphs:["Professional cleaning may help when several rooms have widespread soil, traffic lanes remain dull after vacuuming, spots keep returning, or you want a thorough refresh before hosting. The method depends on carpet fiber, backing, condition and soil type.","Ask what areas are included, how furniture is handled, which stains need separate treatment, and what drying or aftercare is recommended. Review [Iowa Carpet Care carpet cleaning services](/services/carpet-cleaning) and discuss your home's needs before arranging service."]},
+    {heading:"Christmas Eve carpet care checklist",paragraphs:["Vacuum guest areas, place mats by entrances, clear walkways, keep a clean cloth and carpet-approved spot product nearby, and set a safe place for wet shoes. Check the tree stand and water barrier, and respond to spills as soon as possible.","A little preparation lets you enjoy Christmas visitors without worrying about floors all day. A practical cleaning plan and prompt care help protect carpet while keeping your home welcoming."]}
+  ],
+  parentSlug:null,
+  contentType:"cluster",
+  mainImage:"https://images.pexels.com/photos/6197119/pexels-photo-6197119.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImageAlt:"Home cleaning before Christmas with a focus on carpet care.",
+  inlineImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImageAlt:"Cleaning equipment and carpet care before hosting holiday guests."
 }
+
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
