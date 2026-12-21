@@ -144,6 +144,14 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="iccQuickServiceLinks" aria-label="Featured cleaning service links">
+        <div className="iccQuickServiceGrid">
+          <Link className="iccQuickServiceCard" href="/services/carpet-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌁</span><span className="iccQuickServiceLabel">CARPET</span><h3>Carpet cleaning</h3><p>Care for everyday wear, spills and traffic areas.</p><span className="iccQuickServiceButton">Explore carpet cleaning <b>↗</b></span></Link>
+          <Link className="iccQuickServiceCard" href="/services/upholstery-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌂</span><span className="iccQuickServiceLabel">UPHOLSTERY</span><h3>Furniture cleaning</h3><p>Guidance for sofas, chairs and fabric surfaces.</p><span className="iccQuickServiceButton">Explore upholstery cleaning <b>↗</b></span></Link>
+          <Link className="iccQuickServiceCard" href="/services/area-rug-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">◇</span><span className="iccQuickServiceLabel">AREA RUGS</span><h3>Rug cleaning</h3><p>Care considerations for different rug materials.</p><span className="iccQuickServiceButton">Explore rug cleaning <b>↗</b></span></Link>
+        </div>
+      </section>
+
       <section className="iccServices sectionPad" id="iccServices">
         <div className="iccSectionIntro">
           <div>
