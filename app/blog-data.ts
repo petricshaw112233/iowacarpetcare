@@ -4,8 +4,7 @@ export type ExternalResource={label:string;url:string;reason:string};
 export type BlogArticle={slug:string;title:string;category:string;excerpt:string;readTime:string;service:string;tags:string[];publishedDate?:string;funnel:"TOFU"|"MOFU"|"BOFU";intent:string;primaryKeyword:string;secondaryKeywords:string[];externalLinks?:ExternalResource[];sections:BlogSection[];parentSlug?:string|null;contentType?:"pillar"|"cluster";mainImage:string;mainImageAlt:string;inlineImage:string;inlineImageAlt:string};
 export const blogArticles:BlogArticle[]=[
   {
-    "slug": "complete-carpet-cleaning-guide",
-    "publishedDate": "2026-11-01",
+    "slug": "complete-carpet-cleaning-guide", "publishedDate": "2026-11-01",
     "title": "The Complete Carpet Cleaning Guide: Care, Stains, Maintenance & Professional Cleaning",
     "category": "Carpet Cleaning",
     "excerpt": "A practical starting point for carpet fibers, everyday maintenance, common stains, professional cleaning methods, and choosing a service.",
@@ -66,8 +65,7 @@ export const blogArticles:BlogArticle[]=[
     "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
   },
   {
-    "slug": "upholstery-cleaning-guide",
-    "publishedDate": "2026-11-03",
+    "slug": "upholstery-cleaning-guide", "publishedDate": "2026-11-03",
     "title": "The Complete Upholstery Cleaning Guide: Sofa Care, Fabric Codes & Professional Cleaning",
     "category": "Upholstery Cleaning",
     "excerpt": "Learn how upholstery fabrics differ, what W, S, WS and X care codes mean, how to maintain sofas, and when professional cleaning may be appropriate.",
@@ -129,7 +127,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "area-rug-cleaning-guide",
-    "publishedDate": "2026-11-05",
     "title": "The Complete Area Rug Cleaning Guide: Fibers, Wool Care & Professional Cleaning",
     "category": "Area Rug Cleaning",
     "excerpt": "Understand wool and synthetic fibers, rug construction, routine care, common cleaning mistakes, and what to ask before hiring a rug cleaning provider.",
@@ -198,7 +195,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-often-should-you-clean-carpet",
-    "publishedDate": "2026-11-07",
     "title": "How Often Should You Have Your Carpet Professionally Cleaned?",
     "category": "Carpet Cleaning",
     "excerpt": "A practical guide to cleaning frequency, household traffic, pets, and the signs your carpet needs attention.",
@@ -252,7 +248,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-still-dirty-after-vacuuming",
-    "publishedDate": "2026-11-09",
     "title": "Why Does Carpet Still Look Dirty After Vacuuming?",
     "category": "Carpet Cleaning",
     "excerpt": "Learn why dull carpet, traffic lanes, stains, and permanent wear can look similar—and what to do next.",
@@ -306,7 +301,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "blot-carpet-spill-without-spreading",
-    "publishedDate": "2026-11-11",
     "title": "How to Blot a Carpet Spill Without Spreading the Stain",
     "category": "Carpet Cleaning",
     "excerpt": "A careful first response for fresh spills, plus common mistakes that can push stains deeper into carpet fibers.",
@@ -360,7 +354,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "pet-accidents-carpet-guide",
-    "publishedDate": "2026-11-13",
     "title": "Pet Accidents on Carpet: What Homeowners Should Know",
     "category": "Carpet Cleaning",
     "excerpt": "What affects pet stain and odor treatment, why repeat accidents need attention, and how to protect carpet fibers.",
@@ -414,7 +407,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "office-carpet-maintenance-guide",
-    "publishedDate": "2026-11-15",
     "title": "Office Carpet Maintenance: A Practical Guide for Busy Workplaces",
     "category": "Commercial Cleaning",
     "excerpt": "Build a maintenance plan around entrances, walkways, meeting rooms, and business operating hours.",
@@ -468,7 +460,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "fabric-sofa-care-between-cleans",
-    "publishedDate": "2026-11-17",
     "title": "How to Care for a Fabric Sofa Between Professional Cleanings",
     "category": "Upholstery Cleaning",
     "excerpt": "Simple upholstery maintenance habits for dust, everyday contact, removable cushions, and accidental spills.",
@@ -522,7 +513,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "upholstery-cleaning-codes-explained",
-    "publishedDate": "2026-11-19",
     "title": "Upholstery Cleaning Codes Explained: W, S, WS and X",
     "category": "Upholstery Cleaning",
     "excerpt": "Understand common upholstery care codes and why the manufacturer's instructions should guide your cleaning method.",
@@ -576,7 +566,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "sofa-cushion-cleaning-safely",
-    "publishedDate": "2026-11-21",
     "title": "How to Keep Sofa Cushions Fresh Without Damaging the Fabric",
     "category": "Upholstery Cleaning",
     "excerpt": "What to check before cleaning cushions, how to manage removable covers, and when to avoid DIY treatments.",
@@ -630,7 +619,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "area-rug-fiber-types-explained",
-    "publishedDate": "2026-11-23",
     "title": "Area Rug Fibers Explained: Wool, Cotton and Synthetic Rugs",
     "category": "Area Rug Cleaning",
     "excerpt": "A straightforward comparison of common rug fibers and the care factors that influence cleaning decisions.",
@@ -684,7 +672,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "wool-rug-cleaning-mistakes",
-    "publishedDate": "2026-11-25",
     "title": "Wool Rug Cleaning: Common Mistakes to Avoid",
     "category": "Area Rug Cleaning",
     "excerpt": "Avoid over-wetting, aggressive scrubbing, unsuitable products, and other risks when caring for wool rugs.",
@@ -738,7 +725,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "persian-oriental-rug-care",
-    "publishedDate": "2026-11-27",
     "title": "Persian and Oriental Rug Care: What to Do Between Cleanings",
     "category": "Area Rug Cleaning",
     "excerpt": "Practical maintenance for decorative rugs, including vacuuming, rotation, spills, fringe, and material identification.",
@@ -792,7 +778,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "rug-pad-benefits-and-maintenance",
-    "publishedDate": "2026-11-29",
     "title": "Do You Need a Rug Pad? Benefits, Fit and Maintenance Tips",
     "category": "Area Rug Cleaning",
     "excerpt": "How a suitable rug pad can support everyday use, reduce movement, and help protect rugs and floor surfaces.",
@@ -846,7 +831,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-vs-area-rug-cleaning",
-    "publishedDate": "2026-12-01",
     "title": "Carpet vs. Area Rug Cleaning: Why the Approach Can Differ",
     "category": "Carpet & Rug Care",
     "excerpt": "Installed carpet and removable rugs have different fibers, backing, construction, and cleaning considerations.",
@@ -900,7 +884,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "professional-carpet-cleaning-vs-rental-machine",
-    "publishedDate": "2026-12-03",
     "title": "Professional Carpet Cleaning vs. Rental Machines: Which Is Right for Your Home?",
     "category": "Carpet Cleaning",
     "excerpt": "Compare DIY rental machines and professional carpet cleaning by equipment, time, moisture, stain type, and realistic results.",
@@ -957,7 +940,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-to-choose-carpet-cleaning-company",
-    "publishedDate": "2026-12-05",
     "title": "How to Choose a Carpet Cleaning Company: 9 Questions to Ask Before Booking",
     "category": "Carpet Cleaning",
     "excerpt": "A homeowner's checklist for comparing carpet cleaning companies, service scope, methods, insurance, reviews, and written estimates.",
@@ -1014,7 +996,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "commercial-carpet-cleaning-quote-checklist",
-    "publishedDate": "2026-12-07",
     "title": "Commercial Carpet Cleaning Quotes: What Should an Office Manager Compare?",
     "category": "Commercial Cleaning",
     "excerpt": "A practical buyer's checklist for comparing commercial carpet cleaning proposals, access plans, schedules, and ongoing maintenance.",
@@ -1071,7 +1052,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "when-to-hire-professional-upholstery-cleaning",
-    "publishedDate": "2026-12-09",
     "title": "When Should You Hire a Professional Upholstery Cleaning Service?",
     "category": "Upholstery Cleaning",
     "excerpt": "Learn when routine sofa care is no longer enough, what fabric details to prepare, and how to evaluate a professional upholstery cleaning service.",
@@ -1128,7 +1108,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "professional-area-rug-cleaning-what-to-ask",
-    "publishedDate": "2026-12-11",
     "title": "Professional Area Rug Cleaning: What to Ask Before You Book",
     "category": "Area Rug Cleaning",
     "excerpt": "Compare rug cleaning providers by fiber knowledge, dye testing, construction, fringe care, handling, and service expectations.",
@@ -1185,7 +1164,6 @@ export const blogArticles:BlogArticle[]=[
   },
 {
   "slug": "how-long-does-carpet-take-to-dry",
-    "publishedDate": "2026-12-13",
   "title": "How Long Does Carpet Take to Dry After Professional Cleaning?",
   "category": "Carpet Cleaning",
   "excerpt": "Learn what affects carpet drying time, how to improve airflow, and what to avoid after a professional cleaning appointment.",
@@ -1261,7 +1239,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "prepare-home-for-professional-carpet-cleaning",
-    "publishedDate": "2026-12-15",
   "title": "How to Prepare Your Home for Professional Carpet Cleaning",
   "category": "Carpet Cleaning",
   "excerpt": "A practical appointment checklist covering furniture, vacuuming, pets, access, stains, and questions to ask before your carpet cleaning visit.",
@@ -1337,7 +1314,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-cleaning-move-in-move-out-checklist",
-    "publishedDate": "2026-12-17",
   "title": "Carpet Cleaning for Move-In and Move-Out: A Practical Checklist",
   "category": "Carpet Cleaning",
   "excerpt": "Learn when to schedule carpet cleaning around a move, what renters and property managers should document, and what to confirm before booking.",
@@ -1413,7 +1389,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "what-to-expect-professional-carpet-cleaning-appointment",
-    "publishedDate": "2026-12-19",
   "title": "What to Expect During a Professional Carpet Cleaning Appointment",
   "category": "Carpet Cleaning",
   "excerpt": "A step-by-step look at assessment, preparation, cleaning, and after-care so you can make an informed carpet cleaning service decision.",
@@ -1490,7 +1465,6 @@ export const blogArticles:BlogArticle[]=[
 ,
 {
   "slug": "remove-road-salt-stains-from-carpet",
-    "publishedDate": "2026-12-21",
   "title": "How to Remove Road Salt Stains from Carpet During an Iowa Winter",
   "category": "Carpet Cleaning",
   "excerpt": "Learn why winter salt leaves white marks on carpet, what to do before adding moisture, and when a recurring stain needs professional extraction.",
@@ -1559,7 +1533,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "why-carpet-stains-reappear-after-cleaning",
-    "publishedDate": "2026-12-23",
   "title": "Why Do Carpet Stains Reappear After Cleaning? Wicking and Residue Explained",
   "category": "Carpet Cleaning",
   "excerpt": "A stain that returns after carpet cleaning may be caused by wicking, leftover cleaning residue, or rapid re-soiling. Learn how to tell the difference.",
@@ -1628,7 +1601,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "how-to-remove-wine-stains-from-carpet",
-    "publishedDate": "2026-12-25",
   "title": "How to Remove Wine Stains from Carpet Without Spreading Them",
   "category": "Carpet Cleaning",
   "excerpt": "A careful first-response guide for red or white wine spills on carpet, including blotting, spot testing, rinsing, and knowing when to stop.",
@@ -1697,7 +1669,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "how-to-remove-blood-stains-from-carpet",
-    "publishedDate": "2026-12-27",
   "title": "How to Remove Blood Stains from Carpet: Safe First Steps",
   "category": "Carpet Cleaning",
   "excerpt": "Understand the first steps for a fresh blood spill on carpet, why cold-water guidance matters, and when a stain needs professional attention.",
@@ -1766,7 +1737,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "how-to-clean-upholstered-dining-chairs",
-    "publishedDate": "2026-12-29",
   "title": "How to Clean Upholstered Dining Chairs Without Damaging the Fabric",
   "category": "Upholstery Cleaning",
   "excerpt": "Learn how to identify dining-chair fabric, check care codes, handle crumbs and fresh spills, and decide when professional upholstery cleaning is safer.",
@@ -1835,7 +1805,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "high-traffic-area-carpet-cleaning-guide",
-    "publishedDate": "2026-12-31",
   "title": "High-Traffic Area Carpet Cleaning: How to Manage Traffic Lanes and Soil",
   "category": "Carpet Cleaning",
   "excerpt": "A practical maintenance plan for carpeted entrances, hallways, stairs, and busy rooms where foot traffic concentrates soil and wear.",
@@ -1904,7 +1873,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "does-steam-cleaning-remove-carpet-stains",
-    "publishedDate": "2027-01-02",
   "title": "Does Steam Cleaning Remove Carpet Stains? What Homeowners Should Know",
   "category": "Carpet Cleaning",
   "excerpt": "Understand what people mean by steam cleaning, why stain type and carpet fiber matter, and why no single cleaning method removes every mark.",
@@ -1973,7 +1941,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "why-carpet-gets-dirty-again-after-cleaning",
-    "publishedDate": "2027-01-04",
   "title": "Why Does Carpet Get Dirty Again So Quickly After Cleaning?",
   "category": "Carpet Cleaning",
   "excerpt": "Rapid re-soiling can come from leftover cleaning residue, outside contaminants, oily soil, or returning to the carpet before it is dry.",
@@ -2042,7 +2009,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "how-to-remove-greasy-food-stains-from-carpet",
-    "publishedDate": "2027-01-06",
   "title": "How to Remove Greasy Food Stains from Carpet: A Careful First Response",
   "category": "Carpet Cleaning",
   "excerpt": "Learn how to handle a greasy food spill on carpet, lift solids safely, avoid spreading oily residue, and recognize when a spot needs specialist treatment.",
@@ -2111,7 +2077,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "how-to-remove-ink-stains-from-carpet",
-    "publishedDate": "2027-01-08",
   "title": "How to Remove Ink Stains from Carpet Without Damaging the Fibers",
   "category": "Carpet Cleaning",
   "excerpt": "Ink stains can react differently to solvents and carpet fibers. Learn the safe first steps, why testing matters, and when to stop DIY treatment.",
@@ -2180,7 +2145,6 @@ export const blogArticles:BlogArticle[]=[
 },
   {
     "slug": "how-to-remove-coffee-stains-from-carpet",
-    "publishedDate": "2027-01-10",
     "title": "How to Remove Coffee Stains from Carpet Without Spreading Them",
     "category": "Carpet Cleaning",
     "excerpt": "Learn what to do after a coffee spill, why milk and sweeteners change the cleanup, and when repeated blotting is no longer the safest option.",
@@ -2242,7 +2206,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-to-remove-candle-wax-from-carpet",
-    "publishedDate": "2027-01-12",
     "title": "How to Remove Candle Wax from Carpet Without Damaging the Fibers",
     "category": "Carpet Cleaning",
     "excerpt": "A careful guide to hardened wax, loose flakes, colored-candle residue, and why heat or solvents can damage some carpet fibers.",
@@ -2304,7 +2267,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-to-clean-a-microfiber-couch",
-    "publishedDate": "2027-01-14",
     "title": "How to Clean a Microfiber Couch: Care Codes, Vacuuming and Spot Care",
     "category": "Upholstery Cleaning",
     "excerpt": "Understand microfiber upholstery, locate the furniture care code, remove loose soil safely, and avoid water marks or texture damage.",
@@ -2366,7 +2328,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "leather-sofa-cleaning-and-care",
-    "publishedDate": "2027-01-16",
     "title": "Leather Sofa Cleaning: Safe Everyday Care and What to Avoid",
     "category": "Upholstery Cleaning",
     "excerpt": "Learn how to identify leather upholstery, remove routine dust, respond to small spills, and avoid products that can harm finishes.",
@@ -2428,7 +2389,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "pet-urine-on-area-rugs",
-    "publishedDate": "2027-01-18",
     "title": "Pet Urine on Area Rugs: First Steps and When to Call a Rug Cleaner",
     "category": "Area Rug Cleaning",
     "excerpt": "Understand why urine can travel below the rug pile, how to limit further damage, and why wool, fringe, dyes and rug backing need special care.",
@@ -2490,7 +2450,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-to-clean-area-rug-fringe",
-    "publishedDate": "2027-01-20",
     "title": "How to Clean Area Rug Fringe Without Pulling or Fraying It",
     "category": "Area Rug Cleaning",
     "excerpt": "Learn why rug fringe needs gentle handling, how to remove loose dust safely, and when discoloration or tangled fibers need specialist attention.",
@@ -2552,7 +2511,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-after-home-renovation",
-    "publishedDate": "2027-01-22",
     "title": "Carpet Cleaning After a Home Renovation: Dust, Debris and Safe Next Steps",
     "category": "Carpet Cleaning",
     "excerpt": "A practical sequence for protecting carpet during remodeling, removing loose construction dust, and deciding when a professional carpet assessment is needed.",
@@ -2614,7 +2572,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "hot-water-extraction-vs-low-moisture-carpet-cleaning",
-    "publishedDate": "2027-01-24",
     "title": "Hot Water Extraction vs. Low-Moisture Carpet Cleaning: Key Differences",
     "category": "Carpet Cleaning",
     "excerpt": "Compare two broad carpet-cleaning approaches, what each is designed to do, and which carpet, soil and operating conditions should guide the choice.",
@@ -2681,7 +2638,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "school-carpet-cleaning-maintenance-plan",
-    "publishedDate": "2027-01-26",
     "title": "School Carpet Cleaning: Building a Practical Maintenance Plan",
     "category": "Commercial Cleaning",
     "excerpt": "A facility-focused guide to school carpet zones, daily soil control, spill response, planned cleaning, and coordinating work around school operations.",
@@ -2748,7 +2704,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "restaurant-carpet-cleaning-maintenance",
-    "publishedDate": "2027-01-28",
     "title": "Restaurant Carpet Cleaning: Managing Entrances, Dining Areas and Spills",
     "category": "Commercial Cleaning",
     "excerpt": "A practical carpet-care plan for restaurants, including entry soil, food and drink spills, service timing, and coordination with daily cleaning.",
@@ -2811,7 +2766,6 @@ export const blogArticles:BlogArticle[]=[
   ...[
   {
     "slug": "iowa-winter-carpet-salt-and-mud-care",
-    "publishedDate": "2027-01-30",
     "title": "Iowa Winter Carpet Care: Salt, Mud, Moisture & Entryway Maintenance",
     "category": "Carpet Cleaning",
     "excerpt": "A practical Iowa winter guide to tracking road salt, grit and moisture indoors, handling fresh marks, and protecting carpet around busy entrances.",
@@ -2869,7 +2823,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-pile-shading-vs-stains",
-    "publishedDate": "2027-02-01",
     "title": "Carpet Pile Shading vs. Stains: How to Tell What You’re Seeing",
     "category": "Carpet Cleaning",
     "excerpt": "Learn why carpet can look light, dark, or patchy from different angles, how pile direction differs from a stain, and when to avoid DIY treatment.",
@@ -2938,7 +2891,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-stairs-and-steps",
-    "publishedDate": "2027-02-03",
     "title": "How to Care for Carpeted Stairs: Vacuuming, Traffic Wear & Cleaning",
     "category": "Carpet Cleaning",
     "excerpt": "Practical advice for maintaining carpeted stairs, managing concentrated foot traffic, and cleaning safely around edges, corners, and narrow steps.",
@@ -3007,7 +2959,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-before-open-house",
-    "publishedDate": "2027-02-05",
     "title": "Carpet Cleaning Before a Home Showing: A Practical Seller’s Checklist",
     "category": "Residential Carpet Cleaning",
     "excerpt": "Plan carpet care before a home showing by checking stains, traffic areas, furniture access, drying time, and realistic expectations for older carpet.",
@@ -3076,7 +3027,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-for-home-renovation-dust",
-    "publishedDate": "2027-02-07",
     "title": "Carpet Care After Renovation: Fine Dust, Debris & When to Clean",
     "category": "Residential Carpet Cleaning",
     "excerpt": "How to protect carpet during home improvement work, remove loose renovation debris carefully, and decide when post-project professional cleaning is appropriate.",
@@ -3145,7 +3095,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-for-rental-property-turnover",
-    "publishedDate": "2027-02-09",
     "title": "Rental Property Carpet Turnover: Inspection, Cleaning & Documentation",
     "category": "Residential Carpet Cleaning",
     "excerpt": "A practical guide for landlords and property managers to inspect carpet between tenants, distinguish soil from damage, plan cleaning, and document condition fairly.",
@@ -3215,7 +3164,6 @@ export const blogArticles:BlogArticle[]=[
 ],
 {
   "slug": "carpet-furniture-dents-how-to-reduce",
-    "publishedDate": "2027-02-11",
   "title": "How to Reduce Furniture Dents in Carpet: Safe Ways to Lift Flattened Pile",
   "category": "Carpet Maintenance",
   "excerpt": "Understand why carpet pile stays compressed beneath furniture, what gentle steps may help, and when a dent is actually wear rather than a removable mark.",
@@ -3284,7 +3232,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-ripples-bubbles-what-to-do",
-    "publishedDate": "2027-02-13",
   "title": "Carpet Ripples and Bubbles: Causes, Safety Checks & What Cleaning Can’t Fix",
   "category": "Carpet Maintenance",
   "excerpt": "Learn why carpet may develop waves or raised areas, how to check for trip hazards, and why cleaning is not a substitute for correcting installation problems.",
@@ -3353,7 +3300,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "musty-smell-in-carpet-causes-and-next-steps",
-    "publishedDate": "2027-02-15",
   "title": "Musty Smell in Carpet: Possible Causes, Moisture Checks & When to Get Help",
   "category": "Carpet Care",
   "excerpt": "A careful guide to musty carpet odors, moisture clues, safe first steps, and why fragrance or surface cleaning may not solve an underlying problem.",
@@ -3422,7 +3368,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-cleaning-before-holiday-guests",
-    "publishedDate": "2027-02-17",
   "title": "Carpet Cleaning Before Holiday Guests: A Practical Home Preparation Plan",
   "category": "Residential Carpet Cleaning",
   "excerpt": "Plan carpet cleaning around guest arrival, room use, drying conditions, spills, and realistic stain expectations without last-minute over-wetting.",
@@ -3491,7 +3436,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-cleaning-playroom-kids",
-    "publishedDate": "2027-02-19",
   "title": "Carpet Cleaning for Kids’ Playrooms: Crumbs, Spills & Safer Everyday Care",
   "category": "Residential Carpet Cleaning",
   "excerpt": "Practical carpet care for play areas, from loose debris and food spills to choosing products carefully and preparing for professional cleaning.",
@@ -3560,7 +3504,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-protector-after-cleaning-explained",
-    "publishedDate": "2027-02-21",
   "title": "Carpet Protector After Cleaning: What It Does, Limits & Questions to Ask",
   "category": "Carpet Cleaning",
   "excerpt": "Understand carpet protector treatments, what they may help with, their limitations, and how to evaluate product instructions and carpet compatibility.",
@@ -3629,7 +3572,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "commercial-carpet-tile-cleaning-maintenance",
-    "publishedDate": "2027-02-23",
   "title": "Commercial Carpet Tile Cleaning: Maintenance, Spots & Replacement Decisions",
   "category": "Commercial Carpet Cleaning",
   "excerpt": "A practical guide to maintaining carpet tiles in offices and facilities, handling spills, planning cleaning around traffic, and knowing when a damaged tile needs attention.",
@@ -3698,7 +3640,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "upholstery-cleaning-before-professional-appointment",
-    "publishedDate": "2027-02-25",
   "title": "How to Prepare Your Sofa for Professional Upholstery Cleaning",
   "category": "Upholstery Cleaning",
   "excerpt": "A simple preparation checklist for sofa and chair cleaning: fabric labels, loose items, stain history, room access, and questions about drying and care.",
@@ -3767,7 +3708,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "commercial-carpet-cleaning-business-hours-vs-after-hours",
-    "publishedDate": "2027-02-27",
   "title": "Commercial Carpet Cleaning During Business Hours or After Hours?",
   "category": "Commercial Carpet Cleaning",
   "excerpt": "Compare daytime and after-hours carpet cleaning for offices and facilities, including access, disruption, drying, safety, and how to plan work in stages.",
@@ -3836,7 +3776,6 @@ export const blogArticles:BlogArticle[]=[
 },
   {
     "slug": "how-often-should-carpet-be-professionally-cleaned",
-    "publishedDate": "2027-03-01",
     "title": "How Often Should Carpet Be Professionally Cleaned? A Room-by-Room Guide",
     "category": "Carpet Cleaning",
     "excerpt": "Learn what affects carpet cleaning frequency, how to assess busy rooms, and how routine vacuuming and spill care fit into a practical maintenance plan.",
@@ -3909,7 +3848,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "how-to-remove-fresh-spills-from-carpet-safely",
-    "publishedDate": "2027-03-03",
     "title": "How to Handle Fresh Carpet Spills Without Making the Stain Worse",
     "category": "Carpet Cleaning",
     "excerpt": "A careful first-response guide for fresh carpet spills, including blotting, product caution, stain details, and when to seek professional help.",
@@ -3982,7 +3920,6 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "carpet-cleaning-preparation-checklist-for-homeowners",
-    "publishedDate": "2027-03-05",
     "title": "Carpet Cleaning Preparation Checklist: What to Do Before Your Appointment",
     "category": "Carpet Cleaning",
     "excerpt": "Prepare rooms, identify problem areas, review care instructions, and make your carpet cleaning appointment easier to plan.",
@@ -4055,7 +3992,6 @@ export const blogArticles:BlogArticle[]=[
   }
   ,{
   "slug": "basement-carpet-moisture-problems",
-    "publishedDate": "2027-03-07",
   "title": "Basement Carpet Moisture: Warning Signs and What to Check First",
   "category": "Carpet Cleaning",
   "excerpt": "Learn how damp basements affect carpet and padding, which moisture warning signs matter, and when cleaning is not the right first step.",
@@ -4115,7 +4051,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "area-rug-color-bleeding-cleaning",
-    "publishedDate": "2027-03-09",
   "title": "Area Rug Color Bleeding: Causes, Warning Signs and Safe First Steps",
   "category": "Area Rug Cleaning",
   "excerpt": "Understand why rug dyes can migrate during cleaning, which rugs deserve extra caution, and how to respond if colors begin to run.",
@@ -4175,7 +4110,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-dust-allergen-routine-care",
-    "publishedDate": "2027-03-11",
   "title": "Carpet Dust and Allergens: Vacuuming, Maintenance and Realistic Expectations",
   "category": "Carpet Cleaning",
   "excerpt": "A practical guide to carpet dust maintenance, vacuuming habits, moisture control, and what cleaning can—and cannot—promise for indoor air.",
@@ -4235,7 +4169,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "upholstery-water-rings-and-cleaning-marks",
-    "publishedDate": "2027-03-13",
   "title": "Water Rings on Upholstery: Why They Appear and How to Avoid More Marks",
   "category": "Upholstery Cleaning",
   "excerpt": "Learn why sofa water rings and tide marks can form, what fabric labels mean for spot care, and when DIY treatment should stop.",
@@ -4295,7 +4228,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "commercial-carpet-maintenance-traffic-zones",
-    "publishedDate": "2027-03-15",
   "title": "Commercial Carpet Maintenance by Traffic Zone: A Practical Facility Plan",
   "category": "Commercial Carpet Cleaning",
   "excerpt": "Build a sensible office carpet maintenance plan around entrances, corridors, work areas, spills, and facility schedules without relying on one-size-fits-all intervals.",
@@ -4355,7 +4287,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "carpet-after-water-leak-cleaning-vs-restoration",
-    "publishedDate": "2027-03-17",
   "title": "Carpet After a Water Leak: Cleaning or Water-Damage Restoration First?",
   "category": "Carpet Cleaning",
   "excerpt": "Understand why a wet carpet needs moisture-source control and drying assessment before routine cleaning, and what information to share with a restoration professional.",
@@ -4415,7 +4346,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "commercial-carpet-cleaning-spill-response-plan",
-    "publishedDate": "2027-03-19",
   "title": "Commercial Carpet Spill Response: A Simple Policy for Staff and Facility Managers",
   "category": "Commercial Carpet Cleaning",
   "excerpt": "Create a practical spill-reporting and first-response process for offices and shared spaces, while separating routine spot care from specialized cleanup.",
@@ -4475,7 +4405,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "vacuum-carpet-pile-and-brush-settings",
-    "publishedDate": "2027-03-21",
   "title": "How to Vacuum Carpet Without Damaging the Pile: Brush and Height Settings",
   "category": "Carpet Cleaning",
   "excerpt": "Learn how carpet pile, fiber, vacuum height, brush action, and routine maintenance affect vacuuming—and when to follow manufacturer-specific care.",
@@ -4536,7 +4465,6 @@ export const blogArticles:BlogArticle[]=[
 ,
 {
   "slug": "area-rug-cleaning-after-pet-accident",
-    "publishedDate": "2027-03-23",
   "title": "Area Rug After a Pet Accident: Protect the Fibers and Avoid Spreading Odor",
   "category": "Area Rug Cleaning",
   "excerpt": "First steps for pet urine or other pet accidents on area rugs, including blotting, rug construction risks, and when surface treatment may not be enough.",
@@ -4597,7 +4525,6 @@ export const blogArticles:BlogArticle[]=[
 ,
 {
   "slug": "carpet-cleaning-residue-and-sticky-feel",
-    "publishedDate": "2027-03-25",
   "title": "Why Carpet Feels Sticky After Cleaning: Residue, Rinsing and Next Steps",
   "category": "Carpet Cleaning",
   "excerpt": "Explore possible reasons carpet feels sticky after a DIY or professional clean, how residue differs from soil, and what to check before cleaning again.",
@@ -4658,7 +4585,6 @@ export const blogArticles:BlogArticle[]=[
 ,
 {
   "slug": "air-duct-cleaning-what-homeowners-should-know",
-    "publishedDate": "2027-03-27",
   "title": "Air Duct Cleaning: What Iowa Homeowners Should Know",
   "category": "Air Duct Cleaning",
   "excerpt": "Understand HVAC duct cleaning, inspection, and when homeowners may want professional attention.",
@@ -4715,7 +4641,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "signs-air-ducts-may-need-cleaning",
-    "publishedDate": "2027-03-29",
   "title": "Signs Your Air Ducts May Need Cleaning: What to Check First",
   "category": "Air Duct Cleaning",
   "excerpt": "Learn which visible signs may warrant checking ductwork and which concerns need a different diagnosis.",
@@ -4772,7 +4697,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "air-duct-cleaning-filter-maintenance",
-    "publishedDate": "2027-03-31",
   "title": "Air Duct Cleaning vs. HVAC Filter Maintenance",
   "category": "Air Duct Cleaning",
   "excerpt": "Compare duct cleaning with routine filter care and understand why neither replaces the other.",
@@ -4829,7 +4753,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "air-duct-cleaning-after-renovation",
-    "publishedDate": "2027-04-02",
   "title": "Should You Consider Air Duct Cleaning After Renovation?",
   "category": "Air Duct Cleaning",
   "excerpt": "A guide to renovation dust, HVAC protection, duct inspection, and deciding whether cleaning is warranted.",
@@ -4886,7 +4809,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "air-duct-cleaning-questions-provider",
-    "publishedDate": "2027-04-04",
   "title": "Air Duct Cleaning: Questions to Ask Before Hiring a Provider",
   "category": "Air Duct Cleaning",
   "excerpt": "Use these questions to compare providers, clarify scope, and avoid unclear promises.",
@@ -4943,7 +4865,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "dryer-vent-cleaning-why-it-matters",
-    "publishedDate": "2027-04-06",
   "title": "Dryer Vent Cleaning: Why Lint Buildup and Airflow Matter",
   "category": "Dryer Vent Cleaning",
   "excerpt": "Understand dryer exhaust airflow, lint accumulation, warning signs, and safe maintenance.",
@@ -5000,7 +4921,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "signs-dryer-vent-clogged",
-    "publishedDate": "2027-04-08",
   "title": "Signs of a Clogged Dryer Vent: What to Notice",
   "category": "Dryer Vent Cleaning",
   "excerpt": "Recognize common signs of restricted exhaust and know when to stop using the dryer.",
@@ -5057,7 +4977,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "dryer-vent-cleaning-how-often",
-    "publishedDate": "2027-04-10",
   "title": "How Often Should a Dryer Vent Be Cleaned?",
   "category": "Dryer Vent Cleaning",
   "excerpt": "Explore maintenance frequency based on laundry volume, vent design, and warning signs.",
@@ -5114,7 +5033,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "dryer-vent-cleaning-diy-vs-professional",
-    "publishedDate": "2027-04-12",
   "title": "DIY Dryer Vent Cleaning vs. Professional Service",
   "category": "Dryer Vent Cleaning",
   "excerpt": "Compare simple homeowner checks with professional cleaning and safety considerations.",
@@ -5171,7 +5089,6 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   "slug": "dryer-vent-maintenance-before-winter",
-    "publishedDate": "2027-04-14",
   "title": "Dryer Vent Maintenance Before Winter: Home Checklist",
   "category": "Dryer Vent Cleaning",
   "excerpt": "Prepare for heavier indoor laundry use with a practical vent and appliance checklist.",
