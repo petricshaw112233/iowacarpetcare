@@ -49,6 +49,24 @@ const services = [
     alt: "Professional cleaner working in a furnished interior",
     href: "/commercial-cleaning",
   },
+
+  {
+    number: "05",
+    title: "Air Duct Cleaning",
+    description: "Cleaning enquiries for HVAC ductwork and ventilation systems in homes and workplaces.",
+    image: "https://images.pexels.com/photos/5691622/pexels-photo-5691622.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
+    alt: "Technician inspecting HVAC ventilation equipment",
+    href: "/services/air-duct-cleaning",
+  },
+  {
+    number: "06",
+    title: "Dryer Vent Cleaning",
+    description: "Discuss lint buildup, airflow concerns and cleaning options for dryer exhaust vents.",
+    image: "https://images.pexels.com/photos/5591663/pexels-photo-5591663.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
+    alt: "Home laundry and dryer vent area",
+    href: "/services/dryer-vent-cleaning",
+  },
+
 ];
 
 const faqs = [
@@ -111,7 +129,7 @@ export default function Home() {
       </section>
 
       <nav className="iccServiceTicker" aria-label="Explore cleaning services">
-        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
+        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
       <section className="iccProofStrip" aria-label="Iowa Carpet Care service overview">
@@ -198,7 +216,7 @@ export default function Home() {
         </div>
         <div className="iccLocalPanel">
           <div className="iccLocalPanelTop"><span>IOWA</span><b>IA</b></div>
-          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
+          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
         </div>
       </section>
 
