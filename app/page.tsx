@@ -132,14 +132,6 @@ export default function Home() {
         <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
-      <section className="iccProofStrip" aria-label="Iowa Carpet Care service overview">
-        <div className="iccProofIntro"><span>CARE THAT COVERS</span><strong>Everyday spaces.<br />Every kind of surface.</strong></div>
-        <div className="iccProofMetric"><b>06</b><span>Cleaning services</span><small>Carpet · Upholstery · Rugs · Commercial · Air Duct · Dryer Vent</small></div>
-        <div className="iccProofMetric"><b>02</b><span>Property types</span><small>Residential &amp; commercial</small></div>
-        <div className="iccProofMetric"><b>03</b><span>Simple steps</span><small>Tell us · Discuss · Plan</small></div>
-        <div className="iccProofMetric"><b>IA</b><span>Iowa-focused care</span><small>Contact us about your location</small></div>
-      </section>
-
       <section className="iccServices sectionPad" id="iccServices">
         <div className="iccSectionIntro">
           <div>
