@@ -2846,6 +2846,18 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Carpet texture showing pile and surface appearance",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Carpet being vacuumed to manage everyday surface soil",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent carpet care guidance."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer carpet care guidance."
+      }
+    ],
     "sections": [
       {
         "heading": "Why carpet can change appearance with viewing angle",
@@ -2902,6 +2914,18 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Carpeted home interior illustrating stair and floor care",
     "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Routine vacuuming as part of carpet maintenance",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent carpet maintenance guidance."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer care instructions."
+      }
+    ],
     "sections": [
       {
         "heading": "Why stairs collect concentrated soil and wear",
@@ -2958,6 +2982,18 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Clean living room carpet in a staged home",
     "inlineImage": "https://images.pexels.com/photos/4107286/pexels-photo-4107286.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Carpet vacuuming before a home viewing",
+    "externalLinks": [
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent carpet care and spot cleaning guidance."
+      },
+      {
+        "label": "Shaw Floors: Carpet Care",
+        "url": "https://shawfloors.com/en-us/care-and-warranties/carpet",
+        "reason": "Manufacturer advice on carpet maintenance."
+      }
+    ],
     "sections": [
       {
         "heading": "Start with a realistic carpet inspection",
@@ -3014,6 +3050,18 @@ export const blogArticles:BlogArticle[]=[
     "mainImageAlt": "Carpet surface in a residential room after home improvement",
     "inlineImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Vacuuming carpet to remove dry soil",
+    "externalLinks": [
+      {
+        "label": "EPA: Mold Cleanup and Moisture",
+        "url": "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+        "reason": "EPA guidance on moisture and cleanup concerns."
+      },
+      {
+        "label": "Carpet and Rug Institute: Cleaning and Maintenance",
+        "url": "https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",
+        "reason": "Independent carpet care guidance."
+      }
+    ],
     "sections": [
       {
         "heading": "Prevent renovation debris from reaching carpet",
