@@ -5,6 +5,7 @@ export type BlogArticle={slug:string;title:string;category:string;excerpt:string
 export const blogArticles:BlogArticle[]=[
   {
     "slug": "complete-carpet-cleaning-guide",
+    "publishedDate": "2026-06-20",
     "publishedDate": "2026-06-20", "publishedDate": "2026-11-01",
     "title": "The Complete Carpet Cleaning Guide: Care, Stains, Maintenance & Professional Cleaning",
     "category": "Carpet Cleaning",
@@ -67,6 +68,7 @@ export const blogArticles:BlogArticle[]=[
   },
   {
     "slug": "upholstery-cleaning-guide",
+    "publishedDate": "2026-06-22",
     "publishedDate": "2026-06-22", "publishedDate": "2026-11-03",
     "title": "The Complete Upholstery Cleaning Guide: Sofa Care, Fabric Codes & Professional Cleaning",
     "category": "Upholstery Cleaning",
