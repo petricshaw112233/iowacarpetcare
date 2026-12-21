@@ -7,7 +7,7 @@ import "./homepage-redesign.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://iowacarpetcare.com"),
   title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-  description: "Explore carpet, upholstery and area rug cleaning in Iowa for homes and businesses. Contact Iowa Carpet Care to discuss your cleaning needs.",
+  description: "Explore carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries in Iowa for homes and businesses. Contact Iowa Carpet Care.",
   alternates: { canonical: "/" },
   applicationName: "Iowa Carpet Care",
   openGraph: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Carpet Cleaning in Iowa | Iowa Carpet Care",
-    description: "Carpet, upholstery and area rug cleaning information for Iowa homes and businesses.",
+    description: "Carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries for Iowa homes and businesses.",
   },
   robots: { index: true, follow: true },
 };
