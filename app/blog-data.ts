@@ -59,8 +59,7 @@ export const blogArticles:BlogArticle[]=[
       }
     ],
     "parentSlug": null,
-    "mainImage": "https://images.pexels.com/photos/7484836/pexels-photo-7484836.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",    "mainImageAlt": "Carpet being vacuumed in a bright living room, illustrating pre-holiday carpet cleaning.",    "inlineImage": "https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
-    "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
+    "mainImage": "https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",    "inlineImageAlt": "Professional cleaner using steam equipment on a carpet in a living room, illustrating deep carpet care."
   },
   {
     "slug": "upholstery-cleaning-guide",
@@ -119,8 +118,7 @@ export const blogArticles:BlogArticle[]=[
     ],
     "parentSlug": null,
     "mainImage": "https://images.pexels.com/photos/5825398/pexels-photo-5825398.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    "mainImageAlt": "Fabric sofa and decorative cushions in a living room, illustrating upholstery care.",
-    "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    "mainImageAlt": "Festive Christmas tree in a cozy living room with carpet flooring, illustrating holiday carpet preparation.",    "inlineImage": "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     "inlineImageAlt": "Upholstery attachment vacuuming a patterned sofa cushion, illustrating furniture fabric care."
   },
   {
