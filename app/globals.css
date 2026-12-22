@@ -398,3 +398,42 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .iccHome .iccFaqList details p{padding:0 21px 20px;margin:0;font-size:13px;line-height:1.8}
 @media(max-width:800px){.iccHome .iccCommercial,.iccHome .iccJournal,.iccHome .iccLocal{grid-template-columns:1fr;gap:30px;padding:62px 24px}.iccHome .iccCommercialVisual{height:300px;order:0}.iccHome .iccCommercialCopy{order:1}.iccHome .iccJournalImage{height:280px}.iccHome .iccLocalPanel{padding:24px}.iccHome .iccFaq{grid-template-columns:1fr;gap:25px;padding:62px 24px}}
 @media(max-width:480px){.iccHome .iccCommercialVisual{height:240px}.iccHome .iccCommercialCopy h2,.iccHome .iccJournalCopy h2,.iccHome .iccLocalCopy h2{font-size:39px}.iccHome .iccJournalImage{height:230px}.iccHome .iccFaqList summary{padding:16px;font-size:13px}.iccHome .iccFaqList details p{padding:0 16px 17px}}
+
+
+/* Keep the established Iowa Carpet Care brand palette; elevate the service-provider presentation */
+.iccHome .iccCommercial{background:#142d43;color:#fff}
+.iccHome .iccCommercialCopy h2{color:#fff}
+.iccHome .iccCommercialCopy h2 em{color:#a8c6b4}
+.iccHome .iccCommercialCopy>p{color:#c6d4dd}
+.iccHome .iccCommercialCopy .iccEyebrow{color:#a8c6b4}
+.iccHome .iccCommercialCopy .iccEyebrow>span{background:#a8c6b4}
+.iccHome .iccCommercialCopy .iccButtonPrimary{background:#c6d9a7;color:#142d43}
+.iccHome .iccJournal{background:#fff;color:#142d43}
+.iccHome .iccJournalCopy h2{color:#142d43}
+.iccHome .iccJournalCopy h2 em{color:#2f7259}
+.iccHome .iccJournalCopy>p{color:#5b7180}
+.iccHome .iccJournalCopy .iccEyebrow{color:#2f7259}
+.iccHome .iccJournalCopy .iccEyebrow>span{background:#c6d9a7}
+.iccHome .iccJournalCopy .iccButtonPrimary{background:#c6d9a7;color:#142d43}
+.iccHome .iccLocal{background:#f0f5f7;color:#142d43}
+.iccHome .iccLocalCopy h2{color:#142d43}
+.iccHome .iccLocalCopy h2 em{color:#2f7259}
+.iccHome .iccLocalCopy>p{color:#5b7180}
+.iccHome .iccLocalCopy .iccEyebrow{color:#2f7259}
+.iccHome .iccLocalCopy .iccEyebrow>span{background:#c6d9a7}
+.iccHome .iccLocalCopy .iccButtonOutline{border-color:#2f7259;color:#142d43}
+.iccHome .iccLocalPanel{background:linear-gradient(135deg,#1e5677,#142d43);color:#fff}
+.iccHome .iccLocalPanelTop b{color:#c6d9a7}
+.iccHome .iccLocalPanelBottom a{color:#c6d9a7}
+.iccHome .iccFaq{background:#f0f5f7;color:#142d43}
+.iccHome .iccFaqIntro h2{color:#142d43}
+.iccHome .iccFaqIntro h2 em{color:#2f7259}
+.iccHome .iccFaqIntro>p{color:#5b7180}
+.iccHome .iccFaqIntro>a{color:#2f7259}
+.iccHome .iccFaqList details{background:#fff;border-color:#dfe7eb}
+.iccHome .iccFaqList summary{color:#142d43}
+.iccHome .iccFaqList summary span{color:#2f7259}
+.iccHome .iccFaqList details p{color:#5b7180}
+.iccHome .iccFinalCta{background:#1e5677;color:#fff}
+.iccHome .iccFinalCta h2{color:#fff}
+.iccHome .iccFinalCta h2 em{color:#c6d9a7}
