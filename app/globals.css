@@ -437,3 +437,13 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .iccHome .iccFinalCta{background:#1e5677;color:#fff}
 .iccHome .iccFinalCta h2{color:#fff}
 .iccHome .iccFinalCta h2 em{color:#c6d9a7}
+
+/* CTA section layout polish */
+.contactSection{width:100%;min-width:0;box-sizing:border-box;gap:clamp(24px,4vw,52px)}
+.contactSection>div{min-width:0;max-width:760px;flex:1 1 auto}
+.contactSection h2{max-width:620px;text-wrap:balance;line-height:1.08}
+.contactSection p{max-width:650px;margin:18px 0 0}
+.contactSection>aside,.contactSection>.contactActions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;min-width:0}
+.contactSection .lightBtn{white-space:normal;max-width:100%;box-sizing:border-box}
+@media(max-width:900px){.contactSection{align-items:flex-start;flex-direction:column}.contactSection>div{width:100%}.contactSection h2{font-size:clamp(36px,7vw,52px)}.contactSection>aside,.contactSection>.contactActions{gap:16px}}
+@media(max-width:520px){.contactSection{padding:56px 22px}.contactSection h2{font-size:clamp(34px,9vw,44px);line-height:1.12}.contactSection p{font-size:13px}.contactSection>aside,.contactSection>.contactActions{align-items:flex-start;flex-direction:column}}
