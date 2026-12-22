@@ -447,3 +447,13 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .contactSection .lightBtn{white-space:normal;max-width:100%;box-sizing:border-box}
 @media(max-width:900px){.contactSection{align-items:flex-start;flex-direction:column}.contactSection>div{width:100%}.contactSection h2{font-size:clamp(36px,7vw,52px)}.contactSection>aside,.contactSection>.contactActions{gap:16px}}
 @media(max-width:520px){.contactSection{padding:56px 22px}.contactSection h2{font-size:clamp(34px,9vw,44px);line-height:1.12}.contactSection p{font-size:13px}.contactSection>aside,.contactSection>.contactActions{align-items:flex-start;flex-direction:column}}
+
+/* Correct homepage final CTA layout (iccFinalCta markup) */
+.iccHome .iccFinalCta{display:flex;align-items:center;justify-content:space-between;gap:clamp(28px,5vw,70px);width:100%;box-sizing:border-box;padding:64px clamp(22px,7vw,100px);overflow:hidden}
+.iccHome .iccFinalCta>div:first-child{flex:1 1 620px;min-width:0;max-width:780px}
+.iccHome .iccFinalCta h2{font-size:clamp(38px,4.2vw,58px);line-height:1.12;letter-spacing:-.045em;margin:24px 0 18px;max-width:650px}
+.iccHome .iccFinalCta p{font-size:15px;line-height:1.75;max-width:650px;margin:0}
+.iccHome .iccFinalActions{display:flex;align-items:center;justify-content:flex-start;gap:22px;flex-wrap:wrap;flex:0 1 auto;min-width:0}
+.iccHome .iccFinalActions>a{white-space:nowrap}
+@media(max-width:900px){.iccHome .iccFinalCta{flex-direction:column;align-items:flex-start;gap:26px;padding:56px 26px}.iccHome .iccFinalCta>div:first-child{width:100%;flex:1 1 auto}.iccHome .iccFinalActions{width:100%;gap:18px}}
+@media(max-width:520px){.iccHome .iccFinalCta{padding:48px 22px}.iccHome .iccFinalCta h2{font-size:clamp(34px,9vw,44px);line-height:1.12}.iccHome .iccFinalCta p{font-size:13px}.iccHome .iccFinalActions{align-items:flex-start;flex-direction:column;gap:16px}.iccHome .iccFinalActions>a{white-space:normal}}
