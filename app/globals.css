@@ -352,3 +352,49 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 @keyframes iccNv5Reveal{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){.iccHome .iccHero{padding:58px 22px 52px}.iccHome .iccHero h1{font-size:clamp(42px,11vw,60px)}.iccHome .iccHeroCopy>p{font-size:14px}.iccHome .iccHeroTrust{gap:9px}.iccHome .iccHeroVisual{height:350px}.iccHome .iccHeroImageMain{border-radius:4px}.iccHome .iccHeroImageFloat{border-width:4px}.iccHome .iccApproach{background:#f0f5f7}}
 @media(prefers-reduced-motion:reduce){.iccHome .iccHeroCopy,.iccHome .iccHeroVisual{animation:none}}
+
+
+/* Homepage lower-section layout polish: balanced, spacious and responsive */
+.iccHome .iccCommercial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(38px,7vw,100px);padding:clamp(64px,8vw,112px) clamp(24px,8vw,120px);min-height:470px}
+.iccHome .iccCommercialVisual{min-width:0;position:relative;overflow:hidden;height:clamp(300px,36vw,460px)}
+.iccHome .iccCommercialVisual:after{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.14);pointer-events:none}
+.iccHome .iccCommercialVisual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.iccHome .iccCommercialVisual:hover img{transform:scale(1.035)}
+.iccHome .iccCommercialCopy{max-width:560px;padding:10px 0}
+.iccHome .iccCommercialCopy h2{font:800 clamp(38px,4.4vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0}
+.iccHome .iccCommercialCopy>p{font-size:15px;line-height:1.85;max-width:490px;margin:0 0 28px}
+.iccHome .iccCommercialCopy .iccButton{min-height:52px;padding:0 21px;display:inline-flex;align-items:center;gap:22px;font-size:12px;font-weight:800}
+.iccHome .iccJournal{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(38px,7vw,100px);padding:clamp(65px,8vw,110px) clamp(24px,8vw,120px);min-height:440px}
+.iccHome .iccJournalImage{height:clamp(270px,32vw,410px);min-width:0;overflow:hidden}
+.iccHome .iccJournalImage img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.iccHome .iccJournalImage:hover img{transform:scale(1.035)}
+.iccHome .iccJournalCopy{max-width:570px}
+.iccHome .iccJournalCopy h2{font:800 clamp(38px,4.4vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0}
+.iccHome .iccJournalCopy>p{font-size:15px;line-height:1.85;max-width:500px;margin:0 0 28px}
+.iccHome .iccJournalCopy .iccButton{min-height:52px;padding:0 21px;display:inline-flex;align-items:center;gap:22px;font-size:12px;font-weight:800}
+.iccHome .iccLocal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(35px,7vw,90px);padding:clamp(65px,8vw,105px) clamp(24px,8vw,120px)}
+.iccHome .iccLocalCopy{max-width:560px}
+.iccHome .iccLocalCopy h2{font:800 clamp(38px,4.4vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0}
+.iccHome .iccLocalCopy>p{font-size:15px;line-height:1.85;max-width:500px;margin:0 0 28px}
+.iccHome .iccLocalCopy .iccButton{min-height:52px;padding:0 21px;display:inline-flex;align-items:center;gap:22px;font-size:12px;font-weight:800}
+.iccHome .iccLocalPanel{min-width:0;padding:30px;display:flex;flex-direction:column;gap:28px;color:#fff}
+.iccHome .iccLocalPanelTop{display:flex;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.2);font-size:11px;font-weight:800;letter-spacing:.2em}
+.iccHome .iccLocalPanelTop b{font:800 clamp(50px,7vw,86px)/1 Manrope,sans-serif;letter-spacing:-.07em;color:#c6d9a7}
+.iccHome .iccLocalPanelBottom{display:grid;gap:13px;line-height:1.7}
+.iccHome .iccLocalPanelBottom strong{font:700 16px/1.75 Manrope,sans-serif;overflow-wrap:anywhere}
+.iccHome .iccLocalPanelBottom small{font-size:12px}
+.iccHome .iccLocalPanelBottom a{font-size:12px;font-weight:800;justify-self:start;border-bottom:1px solid currentColor;padding-bottom:4px}
+.iccHome .iccFaq{display:grid;grid-template-columns:minmax(230px,.7fr) minmax(0,1.3fr);gap:clamp(35px,7vw,95px);align-items:start;padding:clamp(65px,8vw,105px) clamp(24px,8vw,120px)}
+.iccHome .iccFaqIntro h2{font:800 clamp(36px,4vw,54px)/1.1 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0}
+.iccHome .iccFaqIntro>p{font-size:14px;line-height:1.85;margin:0 0 20px}
+.iccHome .iccFaqIntro>a{font-size:13px;font-weight:800;text-decoration:none}
+.iccHome .iccFaqList{display:grid;gap:10px;min-width:0}
+.iccHome .iccFaqList details{overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.iccHome .iccFaqList details[open]{border-color:#a8c6b4;box-shadow:0 8px 22px rgba(20,45,67,.06)}
+.iccHome .iccFaqList summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 21px;font:700 14px/1.5 Manrope,sans-serif;cursor:pointer}
+.iccHome .iccFaqList summary::-webkit-details-marker{display:none}
+.iccHome .iccFaqList summary span{display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border:1px solid #dfe7eb;border-radius:50%;font-size:17px;transition:transform .2s}
+.iccHome .iccFaqList details[open] summary span{transform:rotate(45deg)}
+.iccHome .iccFaqList details p{padding:0 21px 20px;margin:0;font-size:13px;line-height:1.8}
+@media(max-width:800px){.iccHome .iccCommercial,.iccHome .iccJournal,.iccHome .iccLocal{grid-template-columns:1fr;gap:30px;padding:62px 24px}.iccHome .iccCommercialVisual{height:300px;order:0}.iccHome .iccCommercialCopy{order:1}.iccHome .iccJournalImage{height:280px}.iccHome .iccLocalPanel{padding:24px}.iccHome .iccFaq{grid-template-columns:1fr;gap:25px;padding:62px 24px}}
+@media(max-width:480px){.iccHome .iccCommercialVisual{height:240px}.iccHome .iccCommercialCopy h2,.iccHome .iccJournalCopy h2,.iccHome .iccLocalCopy h2{font-size:39px}.iccHome .iccJournalImage{height:230px}.iccHome .iccFaqList summary{padding:16px;font-size:13px}.iccHome .iccFaqList details p{padding:0 16px 17px}}
