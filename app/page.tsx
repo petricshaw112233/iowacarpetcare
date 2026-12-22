@@ -128,11 +128,11 @@ export default function Home() {
         </div>
       </section>
 
-      <nav className="iccServiceTicker" aria-label="Explore cleaning services">
-        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
+      <nav className="iccServiceTicker" aria-label="Featured cleaning services">
+        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
-      <section className="iccIconServiceBar" aria-label="Quick links to cleaning services">
+      <section className="iccIconServiceBar" aria-label="Cleaning categories">
         <div className="iccIconServiceTrack">
           <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26 32 8l24 18-24 18L8 26Z M8 34l24 18 24-18 M14 22v14m7-19v22m7-27v28m8-26v26m7-21v20m7-16v12"/></svg><span>CARPET</span></Link>
           <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 10 54 54M54 10 10 54M10 10h18v18H10zM36 36h18v18H36zM36 10h18v18H36zM10 36h18v18H10z"/></svg><span>TILE</span></Link>
@@ -144,7 +144,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="iccQuickServiceLinks" aria-label="Featured cleaning service links">
+      <section className="iccQuickServiceLinks" aria-label="Popular cleaning services">
         <div className="iccQuickServiceGrid">
           <Link className="iccQuickServiceCard" href="/services/carpet-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌁</span><span className="iccQuickServiceLabel">CARPET</span><h3>Carpet cleaning</h3><p>Care for everyday wear, spills and traffic areas.</p><span className="iccQuickServiceButton">Explore carpet cleaning <b>↗</b></span></Link>
           <Link className="iccQuickServiceCard" href="/services/upholstery-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌂</span><span className="iccQuickServiceLabel">UPHOLSTERY</span><h3>Furniture cleaning</h3><p>Guidance for sofas, chairs and fabric surfaces.</p><span className="iccQuickServiceButton">Explore upholstery cleaning <b>↗</b></span></Link>
@@ -228,7 +228,7 @@ export default function Home() {
         </div>
         <div className="iccLocalPanel">
           <div className="iccLocalPanelTop"><span>IOWA</span><b>IA</b></div>
-          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
+          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
         </div>
       </section>
 
