@@ -21,9 +21,9 @@ export default function SiteFooter() {
         <h3>Contact Us</h3>
         <p>Questions about carpet, upholstery, or area rug cleaning? <Link href="/contact-us#contact-form">Get in touch with our team</Link>.</p>
         <a className="footerContactLine" href={`tel:${phone}`}><span>Phone</span><strong>{phoneDisplay}</strong></a>
-        <div className="footerContactEmails"><a href={`mailto:${email}`}><strong>{email}</strong></a><a href="mailto:iowaacarpetcare@gmail.com"><strong>iowaacarpetcare@gmail.com</strong></a></div>
+        <div className="footerContactEmails"><span>Email</span><a href={`mailto:${email}`}><strong>{email}</strong></a><a href="mailto:iowaacarpetcare@gmail.com"><strong>iowaacarpetcare@gmail.com</strong></a></div>
         <a className="footerContactLine" href="https://wa.me/12282279301?text=Hi%20I%27d%20like%20to%20ask%20about%20your%20cleaning%20services." target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>Chat with us</strong></a>
-        <Link className="footerContactCta" href="/contact-us">Send an enquiry <span>↗</span></Link>
+        <Link className="footerContactCta" href="/contact-us#contact-form">Send an enquiry <span>↗</span></Link>
       </div>
     </div>
     <div className="footerBottom"><span>© {new Date().getFullYear()} Iowa Carpet Care. All rights reserved.</span><span>Professional care for carpets &amp; fabrics.</span><a href="#top">Back to top ↑</a></div>
