@@ -311,3 +311,44 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .blogListBottom time{font-size:.85rem;opacity:.7}
 .blogListBottom .blogReadLink{white-space:nowrap}
 @media(max-width:700px){.blogListItem{grid-template-columns:1fr;gap:18px;padding:16px}.blogListImage{aspect-ratio:16/9}.blogListBottom{align-items:flex-start;flex-wrap:wrap}}
+
+
+/* NV5-inspired corporate service-page refresh: bright editorial layout, deep navy and clean green accents */
+:root{--icc-navy:#142d43;--icc-blue:#1f5577;--icc-green:#2f7259;--icc-gold:#c6a66a}
+.iccHome{background:#fff;color:#183044;font-family:'DM Sans',sans-serif}
+.iccHome .siteHeader{background:rgba(255,255,255,.97);border-bottom:1px solid #e5ebef;box-shadow:0 5px 20px rgba(20,45,67,.05)}
+.iccHome .brandType,.iccHome .brandType strong{color:#142d43}.iccHome .brandType>span{color:#2f7259}.iccHome .brandType small{color:#8b744b}
+.iccHome .mainNav{color:#334b5d}.iccHome .mainNav>a:hover,.iccHome .servicesNav>summary:hover{color:#2f7259}
+.iccHome .headerCta,.iccHome .iccButtonPrimary{background:#1e5677;color:#fff;box-shadow:0 7px 18px rgba(30,86,119,.16);border-radius:3px}
+.iccHome .headerCta:hover,.iccHome .iccButtonPrimary:hover{background:#153d58}
+.iccHome .iccHero{background:linear-gradient(115deg,#f3f7fa 0%,#fff 56%,#eaf2f5 100%);color:#142d43;padding:clamp(58px,7vw,100px) clamp(22px,7vw,110px);min-height:650px;gap:clamp(30px,5vw,75px)}
+.iccHome .iccHeroCopy{max-width:620px;animation:iccNv5Reveal .85s cubic-bezier(.2,.7,.2,1) both}
+.iccHome .iccEyebrow{color:#2f7259;letter-spacing:.16em;font-size:10px}.iccHome .iccEyebrow>span{background:#2f7259}
+.iccHome .iccHero h1{font:800 clamp(44px,5.5vw,76px)/1.04 Manrope,sans-serif;letter-spacing:-.055em;color:#142d43;margin:25px 0 24px}
+.iccHome .iccHero h1 em,.iccHome .iccSectionIntro h2 em,.iccHome .iccApproachCopy h2 em,.iccHome .iccProcessIntro h2 em,.iccHome .iccCommercialCopy h2 em,.iccHome .iccLocalCopy h2 em,.iccHome .iccJournalCopy h2 em,.iccHome .iccFaqIntro h2 em,.iccHome .iccFinalCta h2 em{color:#2f7259;font-style:normal}
+.iccHome .iccHeroCopy>p{font-size:16px;line-height:1.85;color:#536a7b;max-width:540px}
+.iccHome .iccHeroActions{gap:20px;flex-wrap:wrap}.iccHome .iccHeroCall{color:#1e5677}.iccHome .iccTextLink{color:#304d61}
+.iccHome .iccHeroTrust{border-top:1px solid #dbe5eb;padding-top:23px;color:#5a7180;gap:14px;flex-wrap:wrap}.iccHome .iccHeroTrust span{font-size:11px}.iccHome .iccHeroTrust i{background:#e2eee7;color:#2f7259}
+.iccHome .iccHeroVisual{animation:iccNv5Reveal .95s .12s cubic-bezier(.2,.7,.2,1) both}
+.iccHome .iccHeroImageMain{border-radius:5px;box-shadow:0 28px 70px rgba(20,45,67,.18)}.iccHome .iccHeroImageMain img{filter:saturate(.9)}
+.iccHome .iccHeroImageFloat{border:6px solid #fff;border-radius:5px;box-shadow:0 18px 45px rgba(20,45,67,.2)}.iccHome .iccHeroImageFloat>span{background:#142d43;color:#fff}
+.iccHome .iccHeroSeal{background:#2f7259;color:#fff;border:5px solid #fff;box-shadow:0 12px 32px rgba(20,45,67,.18)}.iccHome .iccHeroOutline{border-color:#9bb6c5}
+.iccHome .iccServiceTicker{background:#142d43;color:#fff}.iccHome .iccServiceTicker a{color:#fff;transition:color .2s}.iccHome .iccServiceTicker a:hover{color:#c6d9a7}.iccHome .iccServiceTicker b{color:#a8c6b4}
+.iccHome .iccIconServiceBar{background:#1e5677}.iccHome .iccIconService:hover,.iccHome .iccIconService:focus-visible{color:#c6d9a7}.iccHome .iccIconService:hover span,.iccHome .iccIconService:focus-visible span{color:#c6d9a7}
+.iccHome .iccQuickServiceLinks{background:#f0f5f7}.iccHome .iccQuickServiceCard{border-radius:4px;border-color:#dbe5eb;box-shadow:0 8px 25px rgba(20,45,67,.05);color:#142d43}.iccHome .iccQuickServiceCard h3{color:#142d43}.iccHome .iccQuickServiceIcon{background:#e2eee7;color:#2f7259;border-radius:4px}.iccHome .iccQuickServiceButton{background:#1e5677;border-radius:3px}.iccHome .iccQuickServiceCard:hover .iccQuickServiceButton{background:#2f7259;color:#fff}
+.iccHome .iccServices{background:#fff}.iccHome .iccSectionIntro h2,.iccHome .iccApproachCopy h2,.iccHome .iccProcessIntro h2,.iccHome .iccCommercialCopy h2,.iccHome .iccLocalCopy h2,.iccHome .iccJournalCopy h2,.iccHome .iccFaqIntro h2{color:#142d43;font-family:Manrope,sans-serif;letter-spacing:-.055em}
+.iccHome .iccSectionIntro>p,.iccHome .iccApproachCopy>p,.iccHome .iccProcessIntro>p,.iccHome .iccCommercialCopy>p,.iccHome .iccLocalCopy>p,.iccHome .iccJournalCopy>p,.iccHome .iccFaqIntro>p{color:#5b7180;line-height:1.85}
+.iccHome .iccServiceCard{background:#fff;border:1px solid #dfe7eb;border-radius:4px;box-shadow:0 7px 24px rgba(20,45,67,.045);transition:transform .35s,box-shadow .35s,border-color .35s}
+.iccHome .iccServiceCard:hover{transform:translateY(-7px);box-shadow:0 20px 45px rgba(20,45,67,.13);border-color:#a8c6b4}.iccHome .iccServiceImage{border-radius:0}.iccHome .iccServiceNumber{background:#142d43;color:#fff;border-radius:2px}.iccHome .iccServiceArrow{background:#2f7259;color:#fff}.iccHome .iccServiceBody h3 a{color:#142d43}.iccHome .iccServiceBody p{color:#5b7180}.iccHome .iccInlineLink{color:#2f7259}
+.iccHome .iccApproach{background:#f0f5f7}.iccHome .iccApproachImage>img{border-radius:4px;box-shadow:0 24px 55px rgba(20,45,67,.14)}.iccHome .iccApproachImageLabel{background:#142d43;color:#fff;border-left:4px solid #2f7259}.iccHome .iccApproachPoints>div{border-color:#d7e2e8}.iccHome .iccApproachPoints>div>b{color:#2f7259}.iccHome .iccApproachPoints strong{color:#142d43}.iccHome .iccApproachPoints small{color:#5b7180}
+.iccHome .iccButtonOutline{border:1px solid #1e5677;color:#1e5677;border-radius:3px}.iccHome .iccButtonOutline:hover{background:#1e5677;color:#fff}
+.iccHome .iccProcess{background:#fff}.iccHome .iccProcessGrid article{border:1px solid #dfe7eb;border-radius:4px;background:#fff;box-shadow:0 8px 24px rgba(20,45,67,.045);transition:transform .3s,box-shadow .3s}.iccHome .iccProcessGrid article:hover{transform:translateY(-5px);box-shadow:0 18px 35px rgba(20,45,67,.1)}.iccHome .iccProcessGrid article>span{color:#2f7259}.iccHome .iccStepIcon{background:#e2eee7;color:#2f7259}.iccHome .iccProcessGrid h3{color:#142d43}.iccHome .iccProcessGrid p{color:#5b7180}.iccHome .iccProcessLink{color:#2f7259}
+.iccHome .iccCommercial{background:#142d43;color:#fff}.iccHome .iccCommercialCopy h2{color:#fff}.iccHome .iccCommercialCopy>p{color:#c6d4dd}.iccHome .iccCommercialVisual img{border-radius:4px}.iccHome .iccCommercialCopy .iccEyebrow{color:#a8c6b4}.iccHome .iccCommercialCopy .iccEyebrow>span{background:#a8c6b4}
+.iccHome .iccLocal{background:#f0f5f7}.iccHome .iccLocalPanel{background:linear-gradient(135deg,#1e5677,#142d43);border-radius:4px;box-shadow:0 22px 55px rgba(20,45,67,.16)}.iccHome .iccLocalPanelTop{border-color:#ffffff28}.iccHome .iccLocalPanelBottom{color:#fff}.iccHome .iccLocalPanelBottom small{color:#c6d4dd}.iccHome .iccLocalPanelBottom a{color:#c6d9a7}
+.iccHome .iccJournal{background:#fff}.iccHome .iccJournalImage img{border-radius:4px;box-shadow:0 18px 45px rgba(20,45,67,.12)}
+.iccHome .iccFaq{background:#f0f5f7}.iccHome .iccFaqIntro>a{color:#2f7259}.iccHome .iccFaqList details{background:#fff;border:1px solid #dfe7eb;border-radius:3px}.iccHome .iccFaqList summary{color:#142d43}.iccHome .iccFaqList summary span{color:#2f7259}.iccHome .iccFaqList details p{color:#5b7180}
+.iccHome .iccFinalCta{background:#1e5677;color:#fff}.iccHome .iccFinalCta h2{color:#fff}.iccHome .iccFinalCta p{color:#d2e0e7}.iccHome .iccFinalCta .iccEyebrow{color:#c6d9a7}.iccHome .iccFinalCta .iccEyebrow>span{background:#c6d9a7}.iccHome .iccButtonLight{background:#fff;color:#142d43;border-radius:3px}.iccHome .iccFinalActions>a:not(.iccButton){color:#fff}
+.iccHome .siteFooter{background:#0e2233;color:#c5d3dc}.iccHome .footerLinks h3,.iccHome .footerContact h3{color:#fff}.iccHome .footerLinks>a{color:#b6c8d3}.iccHome .footerContact p{color:#a9bdca}.iccHome .footerContact>a,.iccHome .footerQuote{color:#c6d9a7}.iccHome .footerBottom{border-color:#294153;color:#91a8b7}
+@keyframes iccNv5Reveal{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.iccHome .iccHero{padding:58px 22px 52px}.iccHome .iccHero h1{font-size:clamp(42px,11vw,60px)}.iccHome .iccHeroCopy>p{font-size:14px}.iccHome .iccHeroTrust{gap:9px}.iccHome .iccHeroVisual{height:350px}.iccHome .iccHeroImageMain{border-radius:4px}.iccHome .iccHeroImageFloat{border-width:4px}.iccHome .iccApproach{background:#f0f5f7}}
+@media(prefers-reduced-motion:reduce){.iccHome .iccHeroCopy,.iccHome .iccHeroVisual{animation:none}}
