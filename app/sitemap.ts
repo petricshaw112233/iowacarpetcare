@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { allInternationalPaths } from "./lib/international-locations";
 import { blogArticles } from "./blog-data";
 import { serviceData } from "./services-data";
 import { getIowaCities, slugifyCity } from "./lib/iowa-cities";
@@ -39,8 +38,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ];
   });
 
-  const internationalPaths = allInternationalPaths().map((parts) => "/service-areas/" + parts.join("/"));
-  const paths = [...new Set([...corePaths, ...servicePaths, ...iowaLocationPaths, ...internationalPaths])];
+  // Only submit primary pages and verified Iowa city hubs. Avoid auto-generated city/service combinations and international markets that are not confirmed service territories.
+  const paths = [...new Set([...corePaths, ...servicePaths, ...cities.map((city) => "/locations/" + slugifyCity(city))])];
 
   return paths.map((path) => ({
     url: base + path,
