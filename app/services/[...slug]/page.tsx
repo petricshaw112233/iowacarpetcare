@@ -4,6 +4,7 @@ import SiteFooter from "../../components/site-footer";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { findService, serviceData } from "../../services-data";
+import { blogArticles } from "../../blog-data";
 type Props={params:Promise<{slug:string[]}>};
 export function generateStaticParams(){return serviceData.flatMap(s=>[{slug:[s.slug]},...s.subServices.map(x=>({slug:[s.slug,x.slug]}))]);}
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -222,5 +223,6 @@ return <><SiteHeader /><main className="servicePage">
   </div>
   <div className="serviceGuideChecklist"><h3>What to share before booking</h3><ul><li>The type of carpet, furniture fabric, or rug fiber, if known.</li><li>The approximate size or number of rooms and items.</li><li>Where stains, odors, or heavily used areas are located.</li><li>Any care-label instructions or products previously used.</li></ul></div>
 </section>
+<section className="relatedServiceSection"><div><div className="eyebrow"><span/> RELATED CLEANING GUIDES</div><h2>Helpful <em>articles.</em></h2><p>Read more about preparation, material care, stain response, and maintaining the surfaces covered by this service.</p></div><div className="relatedServiceGrid">{blogArticles.filter(article=>article.service===service.slug || article.category.toLowerCase().includes(service.title.split(" ")[0].toLowerCase())).slice(0,6).map(article=><Link href={"/blog/"+article.slug} key={article.slug}><span>{article.title}</span><b>Read guide ↗</b></Link>)}</div><p className="serviceRelatedDirectory"><Link href="/locations">Explore Iowa service areas ↗</Link> · <Link href="/services">Browse all cleaning services ↗</Link> · <Link href="/contact-us#contact-form">Request a quote ↗</Link></p></section>
 <section className="serviceFaqSection"><div className="eyebrow"><span/> COMMON QUESTIONS</div><h2>Questions about {sub?.title??service.title.toLowerCase()}</h2><div className="serviceFaqGrid">{faqItems.map(item=><article key={item.q}><h3>{item.q}</h3><p>{item.a}</p></article>)}</div></section>
 <section className="servicePageCta"><div><div className="eyebrow"><span/> READY TO GET STARTED?</div><h2>Let’s find the right care<br/><em>for your space.</em></h2><p>Tell us what needs cleaning and we’ll help you discuss the next step.</p></div><div className="serviceCtaActions"><Link className="lightBtn" href="/contact-us#contact-form">Get a Free Quote <span>↗</span></Link><a href="tel:+12282279301">Call +1 (228) 227-9301</a></div></section></main><SiteFooter /></>}
