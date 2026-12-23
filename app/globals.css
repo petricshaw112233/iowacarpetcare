@@ -468,3 +468,22 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .iccHome .footerMain{grid-template-columns:minmax(0,1.35fr) minmax(0,.7fr) minmax(0,.95fr) minmax(0,1.1fr)}
 @media(max-width:1000px){.iccHome .footerMain{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
 @media(max-width:700px){.iccHome .footerMain{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.iccHome .iccFinalCta{padding-left:22px;padding-right:22px}}
+
+
+/* Topic hub cards: pillar -> micro/nano topic navigation */
+.blogTopicHubs{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,5vw,4.5rem);background:#f5f7f7}
+.blogTopicHubs .blogSectionHeading{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.7fr);gap:2rem;align-items:end;margin-bottom:2rem}
+.blogTopicHubGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.blogTopicHub{background:#fff;border:1px solid #dfe6e4;border-radius:18px;padding:clamp(1.2rem,2.5vw,2rem);min-width:0}
+.blogTopicHubLabel{display:block;color:#58766b;font-size:.72rem;font-weight:700;letter-spacing:.12em;margin-bottom:.8rem}
+.blogTopicHub h3{font-size:1.25rem;line-height:1.35;margin:.2rem 0 .8rem}
+.blogTopicHub h3 a,.blogTopicHubMainLink{color:#152c2b;text-decoration:none}
+.blogTopicHub p{color:#5b6665;line-height:1.65}
+.blogTopicHubMainLink{display:inline-block;font-weight:700;margin:.35rem 0 1rem}
+.blogNanoTopicGrid{display:grid;gap:.65rem;margin-top:.75rem}
+.blogNanoTopicGrid a{display:grid;gap:.35rem;border:1px solid #e3e9e7;border-radius:12px;padding:.85rem;text-decoration:none;color:#1d3331;background:#fbfcfc}
+.blogNanoTopicGrid a span{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:#698177}
+.blogNanoTopicGrid a strong{font-size:.9rem;line-height:1.4}
+.blogNanoTopicGrid a b{font-size:.75rem;color:#56756a}
+@media(max-width:900px){.blogTopicHubGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.blogTopicHubs .blogSectionHeading{grid-template-columns:1fr}}
+@media(max-width:600px){.blogTopicHubGrid{grid-template-columns:1fr}.blogTopicHub{border-radius:14px}}
