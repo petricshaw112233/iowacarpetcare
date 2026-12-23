@@ -25,6 +25,29 @@ export default function BlogIndex() {
           <div className="blogHeroMeta"><span>{blogArticles.length} cleaning articles</span><span>Carpet · Upholstery · Area Rugs · Home Care</span></div>
         </section>
 
+        <section className="blogTopicHubs">
+          <div className="blogSectionHeading">
+            <div><div className="eyebrow"><span /> TOPIC HUBS &amp; DEEP-DIVE GUIDES</div><h2>Explore a topic.<br /><em>Find focused answers.</em></h2></div>
+            <p>Start with a broad cleaning guide, then explore focused articles covering individual questions, materials, stains, maintenance and service decisions.</p>
+          </div>
+          <div className="blogTopicHubGrid">
+            {blogArticles.filter(article => article.contentType === "pillar").map((pillar) => {
+              const clusters = blogArticles.filter(article => article.parentSlug === pillar.slug);
+              return (
+                <article className="blogTopicHub" key={pillar.slug}>
+                  <span className="blogTopicHubLabel">PILLAR GUIDE · {pillar.category}</span>
+                  <h3><Link href={"/blog/" + pillar.slug}>{pillar.title}</Link></h3>
+                  <p>{pillar.excerpt}</p>
+                  <Link className="blogTopicHubMainLink" href={"/blog/" + pillar.slug}>Read the main guide ↗</Link>
+                  {clusters.length > 0 && <div className="blogNanoTopicGrid">
+                    {clusters.map(cluster => <Link key={cluster.slug} href={"/blog/" + cluster.slug}><span>{cluster.category}</span><strong>{cluster.title}</strong><b>Read article ↗</b></Link>)}
+                  </div>}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+
         <section className="blogContent">
           <div className="blogSectionHeading">
             <div><div className="eyebrow"><span /> BLOG ARTICLES</div><h2>Latest <em>posts.</em></h2></div>
