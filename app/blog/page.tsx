@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndex() {
-  // Blog data is entered in publishing order; newest posts are appended last.
-  const latestArticles = [...blogArticles].reverse();
+  // Show articles by publication date, newest first; keep a simple dated list.
+  const latestArticles = [...blogArticles].sort((a, b) => (b.publishedDate || "").localeCompare(a.publishedDate || ""));
 
   return (
     <>
