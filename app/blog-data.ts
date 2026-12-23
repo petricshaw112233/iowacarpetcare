@@ -5363,9 +5363,7 @@ export const blogArticles:BlogArticle[]=[
   contentType:"cluster",
   mainImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",  mainImageAlt:"Carpet cleaning equipment and carpet care in a home before holiday guests arrive.",  inlineImage:"https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   inlineImageAlt:"Cleaning equipment and carpet care before hosting holiday guests."
-}
-
-
+},
 {
   slug:"iowa-winter-carpet-drying-and-care",
   publishedDate:"2026-12-07",
