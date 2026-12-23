@@ -5310,6 +5310,7 @@ export const blogArticles:BlogArticle[]=[
 
 {
   slug:"christmas-tree-size-guide-for-your-home",
+  publishedDate:"2026-12-05",
   title:"The Best Guide to Christmas Tree Sizes: Choose the Right Fit for You",
   category:"Holiday Home & Carpet Care",
   excerpt:"Choose a Christmas tree that fits your ceiling, room layout and décor, plus tips to protect carpet from needles and water spills.",
@@ -5338,6 +5339,7 @@ export const blogArticles:BlogArticle[]=[
 },
 {
   slug:"clean-your-carpet-before-christmas",
+  publishedDate:"2026-12-03",
   title:"How to Clean Your Carpet Before Christmas: A Guest-Ready Home Guide",
   category:"Carpet Cleaning",
   excerpt:"Prepare carpets for holiday visitors with a pre-Christmas cleaning plan, spill prevention tips and professional cleaning advice.",
