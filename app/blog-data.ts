@@ -5332,9 +5332,9 @@ export const blogArticles:BlogArticle[]=[
   ],
   parentSlug:null,
   contentType:"cluster",
-  mainImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImage:"https://images.pexels.com/photos/3201763/pexels-photo-3201763.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
   mainImageAlt:"Decorated Christmas tree in a cozy living room with carpet flooring.",
-  inlineImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImage:"https://images.pexels.com/photos/3201763/pexels-photo-3201763.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   inlineImageAlt:"Festive Christmas tree and living room setup."
 },
 {
