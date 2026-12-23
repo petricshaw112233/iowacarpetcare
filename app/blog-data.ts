@@ -5365,6 +5365,89 @@ export const blogArticles:BlogArticle[]=[
   inlineImageAlt:"Cleaning equipment and carpet care before hosting holiday guests."
 }
 
+
+{
+  slug:"iowa-winter-carpet-drying-and-care",
+  publishedDate:"2026-12-07",
+  title:"Winter Carpet Care in Iowa: Drying, Moisture & Indoor Maintenance",
+  category:"Carpet Cleaning",
+  excerpt:"Practical winter carpet care for Iowa homes, including wet footwear, indoor humidity, drying conditions and safe spill response.",
+  readTime:"7 min read",
+  service:"carpet-cleaning",
+  tags:["Iowa Winter Carpet Care","Carpet Maintenance","Home Care"],
+  funnel:"TOFU",
+  intent:"Informational",
+  primaryKeyword:"winter carpet care Iowa",
+  secondaryKeywords:["carpet drying in winter","winter carpet maintenance","wet carpet care in cold weather"],
+  sections:[
+    {heading:"Why winter changes everyday carpet care",paragraphs:["Iowa winters can bring snow, slush, grit and moisture indoors on footwear. Entryways, stairs and paths between the door and living areas often collect more soil than other rooms. Cold weather may also mean windows stay closed and ventilation changes, so damp areas can take longer to dry.","A winter routine should focus on controlling moisture at the entrance, removing dry grit before it gets ground into the pile, and responding carefully when carpet becomes wet. Carpet type, backing and installation all affect what care is suitable."]},
+    {heading:"Reduce snow, slush and grit at the entrance",paragraphs:["Use sturdy outdoor and indoor mats where practical, keep them clean, and provide a designated place for wet boots. Blot pooled water promptly and pick up visible grit before vacuuming. Avoid dragging heavy snow or salt deposits across carpet.","For winter salt and mud concerns, see [Iowa winter carpet care: salt, mud and entryway maintenance](/blog/iowa-winter-carpet-salt-and-mud-care). Slow vacuum passes can help remove dry soil, but they will not correct every stain or residue."]},
+    {heading:"Help damp carpet dry safely",paragraphs:["If a small area becomes wet, remove the source, blot with clean absorbent towels and improve ordinary room airflow when conditions allow. Do not cover a damp area with furniture, rugs or plastic, and avoid excessive heat or aggressive scrubbing.","Widespread wetting, water from an unknown source, persistent dampness or a musty smell calls for prompt assessment. Carpet and padding may hold moisture below the visible surface. Cleaning is not a substitute for water-damage restoration when materials are saturated or affected by contaminated water."]},
+    {heading:"Keep up a realistic winter maintenance routine",paragraphs:["Vacuum high-traffic areas regularly, clean entry mats, and address fresh spills with gentle blotting. Follow the carpet manufacturer's instructions and test any approved spot product in a hidden area first. Do not mix cleaning chemicals or repeatedly soak a stubborn mark.","When soil is widespread or spots keep returning, professional assessment may help identify the appropriate cleaning method. Review [carpet cleaning services](/services/carpet-cleaning) and share the carpet type, affected rooms and any previous treatments."]}
+  ],
+  externalLinks:[{label:"Carpet and Rug Institute: Cleaning and Maintenance",url:"https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",reason:"Guidance on routine carpet care and spill response."},{label:"Shaw Floors: Carpet Care",url:"https://shawfloors.com/en-us/care-and-warranties/carpet",reason:"Manufacturer care information for carpet maintenance and spills."}],
+  parentSlug:null,
+  contentType:"cluster",
+  mainImage:"https://images.pexels.com/photos/4210860/pexels-photo-4210860.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImageAlt:"Winter home entryway and carpet care setup illustrating seasonal indoor maintenance.",
+  inlineImage:"https://images.pexels.com/photos/4108714/pexels-photo-4108714.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImageAlt:"Carpet and floor cleaning equipment for seasonal home maintenance."
+},
+{
+  slug:"protect-carpet-under-christmas-tree",
+  publishedDate:"2026-12-08",
+  title:"How to Protect Carpet Under a Christmas Tree from Water & Needles",
+  category:"Carpet Cleaning",
+  excerpt:"Protect carpet beneath a real or artificial Christmas tree with a stable stand, moisture barrier, careful watering and safe cleanup tips.",
+  readTime:"6 min read",
+  service:"carpet-cleaning",
+  tags:["Christmas Carpet Care","Carpet Protection","Holiday Home Tips"],
+  funnel:"TOFU",
+  intent:"Informational",
+  primaryKeyword:"protect carpet under Christmas tree",
+  secondaryKeywords:["Christmas tree water on carpet","Christmas tree needles carpet","carpet protection holiday tree"],
+  sections:[
+    {heading:"Prepare the floor before setting up the tree",paragraphs:["Before bringing the tree inside, vacuum the chosen area and check that the stand sits level on a firm surface. A tree can shed needles, transfer dirt or drip water, so a little preparation helps protect carpet and makes cleanup easier.","Use a stable, appropriately sized tree stand and a purpose-made waterproof tree mat or barrier compatible with the flooring. Make sure the protection extends far enough to catch routine spills, stays flat and does not create a trip hazard. Follow the tree stand and floor-protection product instructions."]},
+    {heading:"Manage watering and avoid hidden moisture",paragraphs:["For a real tree, check the stand's water level as directed and use a careful watering method that avoids splashing. Keep water away from electrical connections and inspect the area around the stand periodically.","If water reaches carpet, blot it promptly with clean absorbent towels and allow the area to dry. Do not leave a wet tree skirt or barrier in place over damp carpet. If moisture has spread beneath the tree or remains for a long time, consider professional assessment rather than masking the smell."]},
+    {heading:"Remove needles and holiday debris carefully",paragraphs:["Pick up larger needles and branches by hand or with a broom before using a vacuum. Check your vacuum manufacturer's advice for sharp or stiff debris and use a suitable attachment or setting. Avoid rubbing needles into the pile or dragging the tree across the carpet when taking it down.","Keep ornaments, tree ties and small decorations off the floor while cleaning. A slow final vacuum pass can collect loose dry debris after the tree and protective mat are removed."]},
+    {heading:"Address stains and refresh carpet after the holidays",paragraphs:["Blot fresh water or drink spills instead of scrubbing. Tree sap, colored liquids and marks from a stand may need different treatment, so avoid applying strong household cleaners without checking carpet care instructions. Stop if the carpet changes color or texture.","For persistent marks or broad soil after holiday use, explore [specialty stain treatment](/services/carpet-cleaning/carpet-spot-and-stain-treatment) or [professional carpet cleaning](/services/carpet-cleaning). For tree sizing and room planning, read [the Christmas tree size guide](/blog/christmas-tree-size-guide-for-your-home)."]}
+  ],
+  externalLinks:[{label:"Carpet and Rug Institute: Cleaning and Maintenance",url:"https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",reason:"General carpet maintenance and spill-response guidance."}],
+  parentSlug:null,
+  contentType:"cluster",
+  mainImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImageAlt:"Christmas tree arranged in a living room with carpet flooring.",
+  inlineImage:"https://images.pexels.com/photos/1708601/pexels-photo-1708601.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImageAlt:"Christmas tree and carpeted living room during seasonal home care."
+},
+{
+  slug:"winter-upholstery-care-indoor-season",
+  publishedDate:"2026-12-09",
+  title:"Winter Upholstery Care: Keep Sofas Fresh During Indoor Season",
+  category:"Upholstery Cleaning",
+  excerpt:"Maintain sofas and fabric chairs through winter with routine vacuuming, careful spill response, ventilation and fabric-safe cleaning decisions.",
+  readTime:"7 min read",
+  service:"upholstery-cleaning",
+  tags:["Winter Upholstery Care","Sofa Cleaning","Fabric Maintenance"],
+  funnel:"TOFU",
+  intent:"Informational",
+  primaryKeyword:"winter upholstery care",
+  secondaryKeywords:["winter sofa cleaning tips","upholstery maintenance in winter","fabric sofa care"],
+  sections:[
+    {heading:"Why upholstered furniture needs winter attention",paragraphs:["When people spend more time indoors, sofas and chairs can collect crumbs, body oils, dust and everyday soil more quickly. Blankets, seasonal décor and frequent gatherings may also create new spills or transfer lint and color onto fabric.","Upholstery varies widely by fiber, dye, finish, construction and backing. Read the furniture maker's care label before applying water, solvents or a household cleaner. A method that works on one fabric may damage another."]},
+    {heading:"Vacuum and maintain fabric between deep cleans",paragraphs:["Use a suitable upholstery attachment to remove loose debris from cushions, seams and creases. Work gently and avoid pulling at loose threads, decorative trim or fragile fabric. Rotate or flip cushions only if the furniture design and manufacturer allow it.","Keep throws and removable covers clean according to their care instructions, and avoid letting damp winter clothing sit on upholstery for extended periods. Routine maintenance can reduce loose soil but cannot remove every embedded stain or odor."]},
+    {heading:"Respond to spills without making a larger mark",paragraphs:["For a fresh spill, lift solids gently and blot liquid with a clean, absorbent cloth. Avoid rubbing, oversaturating the cushion or applying heat. Check the care code and test any permitted product in an inconspicuous location before treating a visible area.","Water rings, color transfer, oily stains and pet accidents may require different approaches. If the fabric changes appearance, the stain spreads or the source is unknown, stop and seek advice instead of layering multiple products. Read [why water rings appear on upholstery](/blog/upholstery-water-rings-and-cleaning-marks)."]},
+    {heading:"When professional upholstery cleaning may be appropriate",paragraphs:["Consider a professional assessment when soil is widespread, armrests and headrests look dull, recurring spots remain, or odors persist after safe routine care. Delicate, vintage or poorly labelled furniture needs particular caution.","Ask the provider how the fabric will be identified, which method is suitable, what drying and aftercare are recommended, and whether any limitations apply. Review [upholstery cleaning services](/services/upholstery-cleaning) and share the furniture type and cleaning history before booking."]}
+  ],
+  externalLinks:[{label:"IICRC: Upholstery Cleaning Standard S300",url:"https://iicrc.org/s300/",reason:"Professional reference for upholstery inspection, cleaning and care."},{label:"Ashley Furniture: Care and Cleaning",url:"https://www.ashleyfurniture.com/care-and-cleaning",reason:"Furniture care information and upholstery cleaning-code guidance."}],
+  parentSlug:null,
+  contentType:"cluster",
+  mainImage:"https://images.pexels.com/photos/276534/pexels-photo-276534.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+  mainImageAlt:"Comfortable fabric sofa in a living room, illustrating winter upholstery maintenance.",
+  inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+  inlineImageAlt:"Home cleaning scene with upholstery and carpet care tools."
+}
+
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
