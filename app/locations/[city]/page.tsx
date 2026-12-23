@@ -14,8 +14,8 @@ type Props={params:Promise<{city:string}>};
 export async function generateMetadata({params}:Props):Promise<Metadata>{
  const {city:slug}=await params;const city=await findCity(slug);
  if(!city)return {title:"Iowa Carpet Cleaning Service Areas | Iowa Carpet Care"};
- const title=`Carpet Cleaning in ${city}, IA | Iowa Carpet Care`;const metaTitle=title.length<=60?title:`Carpet Cleaning in ${city}, IA`;
- const description=`Looking for carpet cleaning in ${city}, IA? Explore carpet, upholstery and area rug cleaning for homes and businesses. Contact Iowa Carpet Care to confirm availability for your address.`;
+ const title=`Cleaning Services in ${city}, IA | Iowa Carpet Care`;
+ const description=`Explore carpet, upholstery, area rug and commercial cleaning services in ${city}, IA. Contact Iowa Carpet Care to confirm service availability for your address.`;
  const canonical=`/locations/${slug}`;
  return {
   title,
