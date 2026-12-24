@@ -5,7 +5,7 @@ import SiteFooter from "../components/site-footer";
 import { serviceData } from "../services-data";
 
 export const metadata: Metadata = {
-  title: "Carpet, Rug & Upholstery Cleaning Services in Iowa | Iowa Carpet Care",
+  title: "Carpet, Rug & Upholstery Cleaning in Iowa",
   description: "Explore Iowa carpet cleaning, area rug cleaning, upholstery and dining chair cleaning, commercial carpet care, air ducts and dryer vents. Request a quote.",
   alternates: { canonical: "/services" },
 };
