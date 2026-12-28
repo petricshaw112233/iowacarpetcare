@@ -133,6 +133,16 @@ export default function Home() {
         <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
       </nav>
 
+      <section className="iccCustomerTicker" aria-label="Trusted and happy customers">
+        <div className="iccCustomerTickerHeading"><span /> TRUSTED &amp; HAPPY CUSTOMERS</div>
+        <div className="iccCustomerTickerTrack" aria-hidden="true">
+          <div className="iccCustomerTickerLine">
+            <span>Trusted carpet care</span><b>✳</b><span>Thoughtful service</span><b>✳</b><span>Fresh, comfortable spaces</span><b>✳</b><span>Residential &amp; commercial care</span><b>✳</b><span>Customer-first cleaning</span><b>✳</b>
+            <span>Trusted carpet care</span><b>✳</b><span>Thoughtful service</span><b>✳</b><span>Fresh, comfortable spaces</span><b>✳</b><span>Residential &amp; commercial care</span><b>✳</b><span>Customer-first cleaning</span><b>✳</b>
+          </div>
+        </div>
+      </section>
+
       <section className="iccIconServiceBar" aria-label="Cleaning categories">
         <div className="iccIconServiceTrack">
           <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26 32 8l24 18-24 18L8 26Z M8 34l24 18 24-18 M14 22v14m7-19v22m7-27v28m8-26v26m7-21v20m7-16v12"/></svg><span>CARPET</span></Link>
