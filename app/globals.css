@@ -515,3 +515,8 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 @keyframes iccCustomerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:700px){.iccHome .iccCustomerTicker{align-items:flex-start;flex-direction:column;gap:13px;padding:18px 22px}.iccHome .iccCustomerTickerTrack{width:100%;flex:0 0 auto}}
 @media(prefers-reduced-motion:reduce){.iccHome .iccCustomerTickerLine{animation:none}}
+
+/* Slow down the homepage category ticker for easier reading */
+.iccHome .iccCustomerTickerLine{animation-duration:85s}
+.iccHome .iccCustomerTickerLine>a{color:inherit;text-decoration:none;transition:color .2s ease}
+.iccHome .iccCustomerTickerLine>a:hover{color:#2f7259;text-decoration:underline}
