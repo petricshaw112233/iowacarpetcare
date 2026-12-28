@@ -13,10 +13,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return { title: "Cleaning Services | Iowa Carpet Care" };
   const sub = slug.length > 1 ? service.subServices.find((item) => item.slug === slug[1]) : undefined;
   if (slug.length > 1 && !sub) return { title: "Cleaning Services | Iowa Carpet Care" };
-  const title = sub ? `${sub.title} in Iowa | Iowa Carpet Care` : `${service.title} in Iowa | Iowa Carpet Care`;
+  const title = sub
+    ? `${sub.slug === "biological-odor-topical-treatment" ? "Biological Odor Treatment" : sub.title} in Iowa | Iowa Carpet Care`
+    : `${service.title} in Iowa | Iowa Carpet Care`;
   const description = sub
-    ? `${sub.title} in Iowa for homes and businesses. ${sub.description} Ask Iowa Carpet Care about the right care for your material and confirm availability.`
-    : `${service.title.toLowerCase()} in Iowa for residential and commercial properties. ${service.description} Explore service details and contact Iowa Carpet Care to discuss your needs.`;
+    ? `Professional ${sub.title.toLowerCase()} in Iowa for homes and businesses. Contact Iowa Carpet Care to discuss your cleaning needs and service availability.`
+    : `Professional ${service.title.toLowerCase()} in Iowa for homes and businesses. Explore service options and contact Iowa Carpet Care to discuss your needs.`;
   const canonical = "/services/" + slug.join("/");
   return {
     title,
