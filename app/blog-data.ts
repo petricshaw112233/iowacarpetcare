@@ -5489,7 +5489,6 @@ export const blogArticles:BlogArticle[]=[
     inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     inlineImageAlt:"Home carpet care tools arranged for routine winter cleaning and maintenance."
   },
-,
 
   {
     slug:"cleaning-care-for-des-moines-family-homes", publishedDate:"2026-12-28", title:"Cleaning Care for Des Moines family homes: Website Planning, Content & Challenges", category:"Cleaning Care & Website Development", excerpt:"How Iowa Carpet Care organized this home, office or surface category online, connected it to relevant services, and planned clear cleaning information for visitors.", readTime:"5 min read", service:"carpet-cleaning", tags:["Website Development","Cleaning Categories","Iowa Carpet Care"], funnel:"TOFU" as const, intent:"Informational", primaryKeyword:"cleaning care for des moines family homes", secondaryKeywords:["Iowa Carpet Care website","cleaning service category","internal linking and service navigation"], parentSlug:null, contentType:"cluster" as const, sections:[
