@@ -5444,7 +5444,7 @@ export const blogArticles:BlogArticle[]=[
   mainImageAlt:"Comfortable fabric sofa in a living room, illustrating winter upholstery maintenance.",
   inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
   inlineImageAlt:"Home cleaning scene with upholstery and carpet care tools."
-}
+},
 
   {
     slug:"road-salt-on-carpet-iowa-safe-cleanup-and-prevention",
