@@ -182,30 +182,27 @@ export default function Home() {
       <section className="iccSpaces sectionPad">
         <div className="iccSectionIntro">
           <div>
-            <div className="iccEyebrow"><span /> HOMES &amp; BUSINESSES WE SERVE</div>
-            <h2>Care for the spaces<br /><em>that matter every day.</em></h2>
+            <div className="iccEyebrow"><span /> SPACES &amp; SURFACES WE CARE FOR</div>
+            <h2>Made for the spaces<br /><em>you live and work in.</em></h2>
           </div>
-          <p>From family homes to professional workplaces, we offer cleaning service enquiries for a range of residential and commercial spaces across Iowa.</p>
+          <p>From everyday family spaces to busy workplaces and soft furnishings, explore the environments and surfaces we can discuss cleaning for.</p>
         </div>
-        <div className="iccSpacesGrid">
-          {[
-            "Family homes", "Living rooms", "Bedrooms", "Stair carpets",
-            "Apartments", "Townhomes", "Rental properties", "Move-in homes",
-            "Home offices", "Corporate offices", "Reception areas", "Meeting rooms",
-            "Retail spaces", "Showrooms", "Small businesses", "Professional suites",
-            "Waiting rooms", "Shared workspaces", "Hallways", "Commercial corridors",
-            "Sofas & chairs", "Upholstered furniture", "Area rugs", "High-traffic spaces",
-          ].map((space, index) => (
-            <div className="iccSpaceTile" key={space}>
-              <span className="iccSpaceNumber">{String(index + 1).padStart(2, "0")}</span>
-              <span className="iccSpaceIcon" aria-hidden="true">{index < 8 ? "⌂" : index < 20 ? "▤" : "◇"}</span>
-              <strong>{space}</strong>
-              <small>{index < 8 ? "Residential care" : index < 20 ? "Business &amp; workplace" : "Fabric &amp; floor care"}</small>
-            </div>
-          ))}
+        <div className="iccSpacesGroups">
+          <article className="iccSpaceGroup">
+            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">⌂</span><div><small>01 / AT HOME</small><h3>Residential spaces</h3><p>Comfortable, lived-in spaces deserve thoughtful care.</p></div></div>
+            <div className="iccSpaceChips">{["Family homes","Living rooms","Bedrooms","Stair carpets","Apartments","Townhomes","Rental properties","Move-in homes"].map((space) => <span key={space}>{space}</span>)}</div>
+          </article>
+          <article className="iccSpaceGroup">
+            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">▤</span><div><small>02 / AT WORK</small><h3>Commercial &amp; office spaces</h3><p>Cleaning enquiries for professional and customer-facing interiors.</p></div></div>
+            <div className="iccSpaceChips">{["Home offices","Corporate offices","Reception areas","Meeting rooms","Retail spaces","Showrooms","Small businesses","Professional suites","Waiting rooms","Shared workspaces","Hallways","Commercial corridors"].map((space) => <span key={space}>{space}</span>)}</div>
+          </article>
+          <article className="iccSpaceGroup">
+            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">◇</span><div><small>03 / FABRIC &amp; FLOOR</small><h3>Carpets, rugs &amp; furnishings</h3><p>Soft surfaces and high-use areas with different care needs.</p></div></div>
+            <div className="iccSpaceChips">{["Sofas & chairs","Upholstered furniture","Area rugs","High-traffic spaces"].map((space) => <span key={space}>{space}</span>)}</div>
+          </article>
         </div>
         <div className="iccSpacesFoot">
-          <p>Have a home or workplace that needs attention? Tell us about the space and the service you’re looking for.</p>
+          <p>Have a home or workplace that needs attention? Tell us about your space and the service you’re looking for.</p>
           <Link className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></Link>
         </div>
       </section>
