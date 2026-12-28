@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title: "Carpet Cleaning Iowa | Iowa Carpet Care",
-    description: "Explore professional carpet, upholstery, rug and specialty cleaning services across Iowa. Contact Iowa Carpet Care for an estimate.",
+    description: "Carpet, upholstery and rug cleaning across Iowa. Request an estimate.",
     url: "https://iowacarpetcare.com/",
     siteName: "Iowa Carpet Care",
   },
@@ -20,7 +20,7 @@ const services = [
   {
     number: "01",
     title: "Carpet Cleaning",
-    description: "Thoughtful care for installed carpets in the rooms and spaces you use every day.",
+    description: "Refresh carpets and help address everyday soil, spills and traffic marks.",
     image: "https://images.pexels.com/photos/5233264/pexels-photo-5233264.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Carpet cleaning extraction tool removing soil from a carpet",
     href: "/services/carpet-cleaning",
@@ -28,7 +28,7 @@ const services = [
   {
     number: "02",
     title: "Upholstery Cleaning",
-    description: "Fabric-aware cleaning for sofas, chairs and the upholstered pieces in your home.",
+    description: "Cleaning options for sofas, chairs and other upholstered furniture.",
     image: "https://images.pexels.com/photos/4401537/pexels-photo-4401537.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Upholstery cleaning attachment working on a sofa cushion",
     href: "/services/upholstery-cleaning",
@@ -36,7 +36,7 @@ const services = [
   {
     number: "03",
     title: "Area Rug Cleaning",
-    description: "Careful attention to rug fibers, construction, dyes and the details that make each rug different.",
+    description: "Cleaning care tailored to rug fibers, construction and dyes.",
     image: "https://images.pexels.com/photos/30670363/pexels-photo-30670363.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Traditional patterned area rug in an interior",
     href: "/services/area-rug-cleaning",
@@ -44,7 +44,7 @@ const services = [
   {
     number: "04",
     title: "Commercial Cleaning",
-    description: "Carpet care for offices and customer-facing spaces, planned around your workplace needs.",
+    description: "Carpet cleaning for offices and customer-facing workplaces.",
     image: "https://images.pexels.com/photos/6195273/pexels-photo-6195273.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Professional cleaner working in a furnished interior",
     href: "/commercial-cleaning",
@@ -53,7 +53,7 @@ const services = [
   {
     number: "05",
     title: "Air Duct Cleaning",
-    description: "Cleaning enquiries for HVAC ductwork and ventilation systems in homes and workplaces.",
+    description: "Cleaning enquiries for home and workplace HVAC duct systems.",
     image: "https://images.pexels.com/photos/5691622/pexels-photo-5691622.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Technician inspecting HVAC ventilation equipment",
     href: "/services/air-duct-cleaning",
@@ -61,7 +61,7 @@ const services = [
   {
     number: "06",
     title: "Dryer Vent Cleaning",
-    description: "Discuss lint buildup, airflow concerns and cleaning options for dryer exhaust vents.",
+    description: "Help address lint buildup and dryer vent airflow concerns.",
     image: "https://images.pexels.com/photos/5591663/pexels-photo-5591663.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp",
     alt: "Home laundry and dryer vent area",
     href: "/services/dryer-vent-cleaning",
@@ -102,7 +102,7 @@ export default function Home() {
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
           <h1>Professional carpet &amp; upholstery<br />care across <em>Iowa.</em></h1>
-          <p>Explore carpet, upholstery and area rug cleaning for Iowa homes and workplaces. Contact us to discuss your space, cleaning concerns and estimate options.</p>
+          <p>Carpet, upholstery, rug and specialty cleaning services for Iowa homes and businesses. Request an estimate.</p>
           <div className="iccHeroActions">
             <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></a>
             <a className="iccHeroCall" href="tel:+12282279301">Call now: +1 (228) 227-9301</a>
@@ -126,30 +126,6 @@ export default function Home() {
           </div>
           <div className="iccHeroSeal"><span>IOWA<br />CARPET<br />CARE</span><b>✳</b></div>
           <div className="iccHeroOutline" aria-hidden="true" />
-        </div>
-      </section>
-
-      <nav className="iccServiceTicker" aria-label="Featured cleaning services">
-        <Link href="/services/carpet-cleaning">CARPET CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/upholstery-cleaning">UPHOLSTERY CARE</Link><b aria-hidden="true">✳</b><Link href="/services/area-rug-cleaning">AREA RUG CLEANING</Link><b aria-hidden="true">✳</b><Link href="/commercial-cleaning">COMMERCIAL SPACES</Link><b aria-hidden="true">✳</b><Link href="/services/air-duct-cleaning">AIR DUCT CLEANING</Link><b aria-hidden="true">✳</b><Link href="/services/dryer-vent-cleaning">DRYER VENT CLEANING</Link>
-      </nav>
-
-      <section className="iccIconServiceBar" aria-label="Cleaning categories">
-        <div className="iccIconServiceTrack">
-          <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26 32 8l24 18-24 18L8 26Z M8 34l24 18 24-18 M14 22v14m7-19v22m7-27v28m8-26v26m7-21v20m7-16v12"/></svg><span>CARPET</span></Link>
-          <Link href="/services/carpet-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 10 54 54M54 10 10 54M10 10h18v18H10zM36 36h18v18H36zM36 10h18v18H36zM10 36h18v18H10z"/></svg><span>TILE</span></Link>
-          <Link href="/services/area-rug-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 44 48 8a9 9 0 0 1 13 13L21 61 8 44Z M15 38l11 12M6 49l9 9M26 28l10 10M35 19l10 10"/></svg><span>AREA RUGS</span></Link>
-          <Link href="/services/air-duct-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 12h44v40H10zM17 20h30M17 28h30M17 36h23M17 44h19"/></svg><span>AIR DUCTS</span></Link>
-          <Link href="/services/upholstery-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 30V17a7 7 0 0 1 7-7h22a7 7 0 0 1 7 7v13M8 30a7 7 0 0 1 7-7h34a7 7 0 0 1 7 7v20H8V30ZM14 50v8m36-8v8M18 32h28v12H18z"/></svg><span>UPHOLSTERY</span></Link>
-          <Link href="/services/carpet-cleaning/biological-odor-topical-treatment" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 30c-7-1-11-8-8-14 4-7 12-4 13 4l2 9M32 25c-7 0-10-7-7-13 4-6 11-4 12 4l1 9M48 29c-6-1-9-8-5-14 5-5 11-1 11 6l-1 8M18 34c7-8 20-8 27 0l9 12c3 7-2 12-9 10l-9-4-11 4c-8 2-12-4-9-11l2-11Z"/></svg><span>PET ODOR</span></Link>
-          <Link href="/commercial-cleaning" className="iccIconService"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 22h54L53 10H11L5 22ZM9 22v34h46V22M20 32h10v10H20zM36 32h10v10H36zM27 56V45h10v11"/></svg><span>COMMERCIAL</span></Link>
-        </div>
-      </section>
-
-      <section className="iccQuickServiceLinks" aria-label="Popular cleaning services">
-        <div className="iccQuickServiceGrid">
-          <Link className="iccQuickServiceCard" href="/services/carpet-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌁</span><span className="iccQuickServiceLabel">CARPET</span><h2>Carpet cleaning</h2><p>Care for everyday wear, spills and traffic areas.</p><span className="iccQuickServiceButton">Explore carpet cleaning <b>↗</b></span></Link>
-          <Link className="iccQuickServiceCard" href="/services/upholstery-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">⌂</span><span className="iccQuickServiceLabel">UPHOLSTERY</span><h2>Furniture cleaning</h2><p>Guidance for sofas, chairs and fabric surfaces.</p><span className="iccQuickServiceButton">Explore upholstery cleaning <b>↗</b></span></Link>
-          <Link className="iccQuickServiceCard" href="/services/area-rug-cleaning"><span className="iccQuickServiceIcon" aria-hidden="true">◇</span><span className="iccQuickServiceLabel">AREA RUGS</span><h2>Rug cleaning</h2><p>Care considerations for different rug materials.</p><span className="iccQuickServiceButton">Explore rug cleaning <b>↗</b></span></Link>
         </div>
       </section>
 
@@ -179,34 +155,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="iccSpaces sectionPad">
-        <div className="iccSectionIntro">
-          <div>
-            <div className="iccEyebrow"><span /> SPACES &amp; SURFACES WE CARE FOR</div>
-            <h2>Made for the spaces<br /><em>you live and work in.</em></h2>
-          </div>
-          <p>We discuss cleaning needs for everyday homes, offices and the soft surfaces used in both.</p>
-        </div>
-        <div className="iccSpacesGroups">
-          <article className="iccSpaceGroup">
-            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">⌂</span><div><small>01 / AT HOME</small><h3>Residential spaces</h3><p>Comfortable, lived-in spaces deserve thoughtful care.</p></div></div>
-            <div className="iccSpaceChips">{["Family homes","Living rooms","Carpeted stairs","Apartments"].map((space) => <span key={space}>{space}</span>)}</div>
-          </article>
-          <article className="iccSpaceGroup">
-            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">▤</span><div><small>02 / AT WORK</small><h3>Commercial &amp; office spaces</h3><p>Cleaning enquiries for professional and customer-facing interiors.</p></div></div>
-            <div className="iccSpaceChips">{["Home offices","Reception areas","Meeting rooms","Retail spaces"].map((space) => <span key={space}>{space}</span>)}</div>
-          </article>
-          <article className="iccSpaceGroup">
-            <div className="iccSpaceGroupHead"><span className="iccSpaceGroupIcon" aria-hidden="true">◇</span><div><small>03 / FABRIC &amp; FLOOR</small><h3>Carpets, rugs &amp; furnishings</h3><p>Soft surfaces and high-use areas with different care needs.</p></div></div>
-            <div className="iccSpaceChips">{["Sofas & chairs","Upholstered furniture","Area rugs","High-traffic spaces"].map((space) => <span key={space}>{space}</span>)}</div>
-          </article>
-        </div>
-        <div className="iccSpacesFoot">
-          <p>Have a home or workplace that needs attention? Tell us about your space and the service you’re looking for.</p>
-          <Link className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></Link>
-        </div>
-      </section>
-
       <section className="iccApproach">
         <div className="iccApproachImage">
           <img src="https://images.pexels.com/photos/4176226/pexels-photo-4176226.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp" alt="Professional cleaner using carpet extraction equipment" loading="lazy" />
@@ -222,16 +170,6 @@ export default function Home() {
             <div><b>03</b><span><strong>Plan the right service</strong><small>Talk through a suitable approach for your space.</small></span></div>
           </div>
           <a className="iccButton iccButtonOutline" href="tel:+12282279301">Talk to our team <span>↗</span></a>
-        </div>
-      </section>
-
-      <section className="iccCommercial">
-        <div className="iccCommercialVisual"><img src="https://images.pexels.com/photos/13043795/pexels-photo-13043795.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp" alt="Commercial interior with carpeted floor" loading="lazy" /></div>
-        <div className="iccCommercialCopy">
-          <div className="iccEyebrow"><span /> FOR WORKPLACES &amp; BUSINESS SPACES</div>
-          <h2>Professional care<br />for <em>working spaces.</em></h2>
-          <p>Offices and customer-facing interiors have different foot traffic, access and scheduling needs. Tell us about your workplace to request a free estimate and discuss available appointment options for commercial carpet cleaning.</p>
-          <Link className="iccButton iccButtonPrimary" href="/commercial-cleaning">Explore commercial cleaning <span>↗</span></Link>
         </div>
       </section>
 
