@@ -5499,3 +5499,15 @@ export const blogArticles:BlogArticle[]=[
  ], mainImage:"https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp", mainImageAlt:"Cleaning care and home interior illustrating Des Moines family homes.", inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp", inlineImageAlt:"Cleaning tools and surfaces illustrating website category planning for Des Moines family homes."
   },
 ];
+
+export function getBlogArticle(slug: string): BlogArticle | undefined {
+  return blogArticles.find((article) => article.slug === slug);
+}
+
+export function getRelatedArticles(article: BlogArticle): BlogArticle[] {
+  const related = blogArticles.filter((item) =>
+    item.slug !== article.slug &&
+    (item.parentSlug === article.slug || item.parentSlug === article.parentSlug || item.category === article.category)
+  );
+  return related.slice(0, 6);
+}
