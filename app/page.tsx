@@ -109,9 +109,9 @@ export default function Home() {
             <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
           </div>
           <div className="iccHeroTrust">
-            <span><i>✓</i> Residential &amp; commercial</span>
-            <span><i>✓</i> Carpet, upholstery, rugs &amp; air systems</span>
-            <span><i>✓</i> Iowa service enquiries</span>
+            <span><i>✓</i> <Link href="/residential-services">Residential</Link> &amp; <Link href="/commercial-cleaning">commercial</Link></span>
+            <span><i>✓</i> <Link href="/services/carpet-cleaning">Carpet</Link>, <Link href="/services/upholstery-cleaning">upholstery</Link>, <Link href="/services/area-rug-cleaning">rugs</Link> &amp; <Link href="/services/air-duct-cleaning">air systems</Link></span>
+            <span><i>✓</i> <Link href="/locations">Iowa service areas</Link> &amp; <Link href="/contact-us#contact-form">enquiries</Link></span>
           </div>
         </div>
         <div className="iccHeroVisual">
