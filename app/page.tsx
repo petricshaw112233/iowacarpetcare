@@ -5,12 +5,12 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Carpet Cleaning Iowa | Iowa Carpet Care",
-  description: "Carpet cleaning services in Iowa for homes and businesses, including upholstery, area rug, pet stain and odor treatment, air duct and dryer vent cleaning. Request a free estimate and discuss appointment options.",
+  description: "Professional carpet, upholstery and area rug cleaning in Iowa, plus pet odor treatment, air ducts and dryer vents. Explore services and request an estimate.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     title: "Carpet Cleaning Iowa | Iowa Carpet Care",
-    description: "Carpet cleaning services in Iowa for homes and businesses, with upholstery, area rug, pet stain and odor treatment, air duct and dryer vent cleaning. Request a free estimate.",
+    description: "Explore professional carpet, upholstery, rug and specialty cleaning services across Iowa. Contact Iowa Carpet Care for an estimate.",
     url: "https://iowacarpetcare.com/",
     siteName: "Iowa Carpet Care",
   },
@@ -101,7 +101,7 @@ export default function Home() {
         <div className="iccHeroGlow" aria-hidden="true" />
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
-          <h1>Carpet &amp; upholstery<br />cleaning in <em>Iowa.</em></h1>
+          <h1>Professional carpet &amp; upholstery<br />care across <em>Iowa.</em></h1>
           <p>Explore carpet, upholstery and area rug cleaning for Iowa homes and workplaces. Contact us to discuss your space, cleaning concerns and estimate options.</p>
           <div className="iccHeroActions">
             <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></a>
@@ -237,14 +237,14 @@ export default function Home() {
 
       <section className="iccLocal sectionPad">
         <div className="iccLocalCopy">
-          <div className="iccEyebrow"><span /> PROUD TO BE IOWA CARPET CARE</div>
-          <h2>Local focus.<br /><em>Personal attention.</em></h2>
+          <div className="iccEyebrow"><span /> PROFESSIONAL CLEANING SERVICES ACROSS IOWA</div>
+          <h2>A consistent standard.<br /><em>Care across Iowa.</em></h2>
           <p>Looking for carpet, upholstery or area rug cleaning in Iowa? Explore our service-area directory and contact us to discuss your location and cleaning needs.</p>
           <Link className="iccButton iccButtonOutline" href="/locations">Explore Iowa service areas <span>↗</span></Link>
         </div>
         <div className="iccLocalPanel">
           <div className="iccLocalPanelTop"><span>IOWA</span><b>IA</b></div>
-          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial enquiries</small><Link href="/locations">View service areas ↗</Link></div>
+          <div className="iccLocalPanelBottom"><strong>Carpet · Upholstery · Area Rugs · Air Ducts · Dryer Vents</strong><small>Residential &amp; commercial cleaning services</small><Link href="/locations">View service areas ↗</Link></div>
         </div>
       </section>
 
@@ -266,7 +266,7 @@ export default function Home() {
       </section>
 
       <section className="iccFinalCta">
-        <div><div className="iccEyebrow"><span /> READY TO TALK ABOUT YOUR SPACE?</div><h2>Let's find the right<br /><em>care for your home.</em></h2><p>Tell us what needs cleaning. We are happy to discuss the details and help you understand the next step.</p></div>
+        <div><div className="iccEyebrow"><span /> READY TO TALK ABOUT YOUR SPACE?</div><h2>Let's find the right<br /><em>care for your space.</em></h2><p>Tell us what needs cleaning. We are happy to discuss the details and help you understand the next step.</p></div>
         <div className="iccFinalActions"><a className="iccButton iccButtonLight" href="/contact-us">Request a free quote <span>↗</span></a><a href="tel:+12282279301">+1 (228) 227-9301</a></div>
       </section>
 
