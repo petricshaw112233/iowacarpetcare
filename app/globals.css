@@ -503,3 +503,15 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .iccHome .iccSpacesFoot .iccButton{display:inline-flex;align-items:center;justify-content:center;gap:22px;min-height:52px;padding:0 22px;white-space:nowrap;font-size:12px;font-weight:800}
 @media(max-width:1000px){.iccHome .iccSpacesGroups{grid-template-columns:1fr 1fr}.iccHome .iccSpaceGroup:last-child{grid-column:1/-1}}
 @media(max-width:700px){.iccHome .iccSpaces{padding:62px 22px}.iccHome .iccSpacesGroups{grid-template-columns:1fr;gap:14px;margin-top:30px}.iccHome .iccSpaceGroup:last-child{grid-column:auto}.iccHome .iccSpaceGroup{padding:22px 19px}.iccHome .iccSpaceGroupHead{gap:13px;margin-bottom:19px}.iccHome .iccSpaceGroupHead h3{font-size:18px}.iccHome .iccSpaceChips{gap:7px}.iccHome .iccSpaceChips span{font-size:10px;min-height:31px;padding:7px 9px}.iccHome .iccSpacesFoot{align-items:flex-start;flex-direction:column;margin-top:26px;padding-top:22px}.iccHome .iccSpacesFoot p{font-size:13px}.iccHome .iccSpacesFoot .iccButton{white-space:normal}}
+
+/* Homepage trusted & happy customers continuous single-line ticker */
+.iccHome .iccCustomerTicker{display:flex;align-items:center;gap:clamp(20px,4vw,52px);width:100%;box-sizing:border-box;padding:22px clamp(22px,6vw,88px);background:#f0f5f7;border-top:1px solid #dfe7eb;border-bottom:1px solid #dfe7eb;overflow:hidden}
+.iccHome .iccCustomerTickerHeading{display:flex;align-items:center;gap:10px;flex:0 0 auto;color:#142d43;font:800 10px/1.4 Manrope,sans-serif;letter-spacing:.16em;white-space:nowrap}
+.iccHome .iccCustomerTickerHeading>span{width:7px;height:7px;background:#2f7259;border-radius:50%;box-shadow:0 0 0 4px #e2eee7}
+.iccHome .iccCustomerTickerTrack{min-width:0;flex:1;overflow:hidden}
+.iccHome .iccCustomerTickerLine{display:flex;align-items:center;gap:clamp(18px,3vw,38px);width:max-content;color:#385467;font:700 12px/1.5 Manrope,sans-serif;letter-spacing:.04em;white-space:nowrap;animation:iccCustomerScroll 32s linear infinite}
+.iccHome .iccCustomerTickerLine b{color:#2f7259;font-size:15px}
+.iccHome .iccCustomerTicker:hover .iccCustomerTickerLine{animation-play-state:paused}
+@keyframes iccCustomerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.iccHome .iccCustomerTicker{align-items:flex-start;flex-direction:column;gap:13px;padding:18px 22px}.iccHome .iccCustomerTickerTrack{width:100%;flex:0 0 auto}}
+@media(prefers-reduced-motion:reduce){.iccHome .iccCustomerTickerLine{animation:none}}
