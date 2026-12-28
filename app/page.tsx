@@ -5,12 +5,12 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Carpet Cleaning Iowa | Iowa Carpet Care",
-  description: "Iowa carpet cleaning for homes and businesses, plus upholstery, area rug, air duct and dryer vent cleaning. Explore services and request a quote.",
+  description: "Carpet cleaning services in Iowa for homes and businesses, including upholstery, area rug, pet stain and odor treatment, air duct and dryer vent cleaning. Request a free estimate and discuss appointment options.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     title: "Carpet Cleaning Iowa | Iowa Carpet Care",
-    description: "Carpet cleaning, upholstery cleaning, area rug care, air duct and dryer vent services for Iowa homes and businesses. Contact us for a quote.",
+    description: "Carpet cleaning services in Iowa for homes and businesses, with upholstery, area rug, pet stain and odor treatment, air duct and dryer vent cleaning. Request a free estimate.",
     url: "https://iowacarpetcare.com/",
     siteName: "Iowa Carpet Care",
   },
@@ -102,16 +102,16 @@ export default function Home() {
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
           <h1>Carpet, upholstery &amp; home<br />cleaning in <em>Iowa.</em></h1>
-          <p>Professional carpet, upholstery, area rug, air duct and dryer vent cleaning enquiries for Iowa homes and businesses, with care shaped around each surface and system.</p>
+          <p>Carpet cleaning services in Iowa for homes and businesses, including upholstery, area rug, pet stain and odor treatment, air duct and dryer vent cleaning. Request a free estimate and discuss online appointment options.</p>
           <div className="iccHeroActions">
-            <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free quote <span>↗</span></a>
+            <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></a>
             <a className="iccHeroCall" href="tel:+12282279301">Call now: +1 (228) 227-9301</a>
             <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
           </div>
           <div className="iccHeroTrust">
             <span><i>✓</i> <Link href="/residential-services">Residential</Link> &amp; <Link href="/commercial-cleaning">commercial</Link></span>
             <span><i>✓</i> <Link href="/services/carpet-cleaning">Carpet</Link>, <Link href="/services/upholstery-cleaning">upholstery</Link>, <Link href="/services/area-rug-cleaning">rugs</Link> &amp; <Link href="/services/air-duct-cleaning">air systems</Link></span>
-            <span><i>✓</i> <Link href="/locations">Iowa service areas</Link> &amp; <Link href="/contact-us#contact-form">enquiries</Link></span>
+            <span><i>✓</i> <Link href="/locations">Iowa service areas</Link> · <Link href="/contact-us#contact-form">Free estimate &amp; appointment request</Link></span>
           </div>
         </div>
         <div className="iccHeroVisual">
@@ -158,7 +158,7 @@ export default function Home() {
             <div className="iccEyebrow"><span /> WHAT WE CLEAN</div>
             <h2>One standard of care.<br /><em>Every surface considered.</em></h2>
           </div>
-          <p>From the carpet underfoot to the sofa you unwind on, explore the cleaning service that fits your space.</p>
+          <p>Carpet cleaning, area rugs, upholstery, pet urine and odor treatment, plus additional cleaning services for Iowa homes and workplaces.</p>
         </div>
         <div className="iccServiceGrid">
           {services.map((service) => (
@@ -199,14 +199,18 @@ export default function Home() {
       <section className="iccProcess sectionPad">
         <div className="iccSectionIntro iccProcessIntro">
           <div><div className="iccEyebrow"><span /> HOW IT WORKS</div><h2>Clear steps.<br /><em>Thoughtful results.</em></h2></div>
-          <p>Getting started is simple. Tell us what needs cleaning and we can discuss the service and details with you.</p>
+          <p>Our carpet cleaning enquiry process starts with understanding your carpet, the areas to be cleaned and the issues you want addressed. These are seven practical stages commonly discussed when planning professional carpet cleaning; the exact steps and method depend on the carpet and service scope.</p>
         </div>
         <div className="iccProcessGrid">
-          <article><span>01</span><div className="iccStepIcon">↗</div><h3>Tell us what needs care</h3><p>Share the surface, approximate size, material and any concerns.</p><Link className="iccProcessLink" href="/services">Browse cleaning services <span>↗</span></Link></article>
-          <article><span>02</span><div className="iccStepIcon">✳</div><h3>Discuss your service</h3><p>Talk through the cleaning requirements and any preparation needed.</p><Link className="iccProcessLink" href="/contact-us#contact-form">Share your requirements <span>↗</span></Link></article>
-          <article><span>03</span><div className="iccStepIcon">✓</div><h3>Plan your next step</h3><p>Get the information you need before arranging your cleaning service.</p><Link className="iccProcessLink" href="/contact-us">Contact our team <span>↗</span></Link></article>
+          <article><span>01</span><div className="iccStepIcon">⌕</div><h3>Carpet inspection</h3><p>Review carpet type, condition, high-traffic areas and visible concerns.</p></article>
+          <article><span>02</span><div className="iccStepIcon">⌁</div><h3>Pre-vacuuming</h3><p>Remove loose dry soil where suitable before wet cleaning.</p></article>
+          <article><span>03</span><div className="iccStepIcon">✳</div><h3>Pre-treatment</h3><p>Discuss appropriate pre-treatment for soil and carpet fiber.</p></article>
+          <article><span>04</span><div className="iccStepIcon">✧</div><h3>Spot &amp; stain attention</h3><p>Identify problem spots and set realistic expectations for stain response.</p></article>
+          <article><span>05</span><div className="iccStepIcon">⌁</div><h3>Carpet cleaning</h3><p>Use a suitable cleaning method based on carpet material and service scope.</p></article>
+          <article><span>06</span><div className="iccStepIcon">↗</div><h3>Moisture extraction</h3><p>For wet extraction methods, remove cleaning solution and moisture as appropriate.</p></article>
+          <article><span>07</span><div className="iccStepIcon">✓</div><h3>Final review &amp; drying guidance</h3><p>Review treated areas and share applicable drying and after-care instructions.</p></article>
         </div>
-        <div className="iccProcessAction"><Link className="iccButton iccButtonPrimary" href="/contact-us">Contact Us <span>↗</span></Link></div>
+        <div className="iccProcessAction"><Link className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></Link><Link className="iccTextLink" href="/services/carpet-cleaning">Carpet cleaning service details ↗</Link></div>
       </section>
 
       <section className="iccCommercial">
@@ -214,7 +218,7 @@ export default function Home() {
         <div className="iccCommercialCopy">
           <div className="iccEyebrow"><span /> FOR WORKPLACES &amp; BUSINESS SPACES</div>
           <h2>Professional care<br />for <em>working spaces.</em></h2>
-          <p>Offices and customer-facing interiors have different foot traffic, access and scheduling needs. Tell us about your workplace and explore commercial carpet cleaning.</p>
+          <p>Offices and customer-facing interiors have different foot traffic, access and scheduling needs. Tell us about your workplace to request a free estimate and discuss available appointment options for commercial carpet cleaning.</p>
           <Link className="iccButton iccButtonPrimary" href="/commercial-cleaning">Explore commercial cleaning <span>↗</span></Link>
         </div>
       </section>
