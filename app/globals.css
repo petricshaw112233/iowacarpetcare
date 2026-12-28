@@ -520,3 +520,57 @@ body{color:#202923;background:#fff;font-family:'DM Sans',sans-serif;-webkit-font
 .iccHome .iccCustomerTickerLine{animation-duration:180s}
 .iccHome .iccCustomerTickerLine>a{color:inherit;text-decoration:none;transition:color .2s ease}
 .iccHome .iccCustomerTickerLine>a:hover{color:#2f7259;text-decoration:underline}
+
+
+/* INDUSTRIAL BLACK & YELLOW — sitewide theme */
+:root{--ink:#f5f5f5;--muted:#a3a3a3;--teal:#facc15;--mint:#292929;--cream:#171717;--line:#333}
+html,body{background:#111!important;color:#f5f5f5}
+a{color:inherit}
+.topBar,.siteFooter{background:#080808!important;color:#c7c7c7!important;border-color:#292929!important}
+.siteHeader{background:#111!important;color:#f5f5f5!important;border-color:#333!important}
+.brandIcon,.brandMark{background:#facc15!important;color:#111!important}
+.brandWords,.brandWords b{color:#f5f5f5!important}.brandWords b{color:#facc15!important}
+.mainNav{color:#d4d4d4!important}.mainNav a:hover,.textBtn:hover{color:#facc15!important}
+.headerCta,.primaryBtn,.iccButtonPrimary{background:#facc15!important;color:#111!important;border-radius:2px!important;font-weight:800}
+.headerCta:hover,.primaryBtn:hover,.iccButtonPrimary:hover{background:#ffe45c!important;color:#111!important}
+.hero,.iccHome .iccHero{background:radial-gradient(ellipse at 78% 35%,#303030 0%,#1a1a1a 42%,#101010 78%)!important;color:#f5f5f5!important}
+.hero h1 em,.sectionHeading h2 em,.whyCopy h2 em,.processIntro h2 em,.galleryHeading h2 em,.contactSection h2 em,.iccHome h1 em,.iccHome h2 em{color:#facc15!important}
+.eyebrow,.iccHome .iccEyebrow{color:#facc15!important}.eyebrow>span,.iccHome .iccEyebrow>span{background:#facc15!important}
+.heroText,.heroNote,.sectionHeading>p,.whyCopy>p,.processIntro>p,.galleryHeading>p{color:#b5b5b5!important}
+.visualBlob{background:#333!important}.photoCaption{background:rgba(15,15,15,.95)!important;color:#f5f5f5!important}.captionIcon,.noteCheck{background:#333!important;color:#facc15!important}
+.photoFloat{border-color:#222!important}.floatLabel{background:#111!important;color:#facc15!important}.roundStamp{background:#facc15!important;color:#111!important}
+.serviceRibbon,.iccHome .iccServiceTicker{background:#facc15!important;color:#111!important}.serviceRibbon i{color:#111!important}
+.servicesSection,.processSection,.iccHome .iccServices,.iccHome .iccQuickServiceLinks,.iccHome .iccJournal{background:#111!important;color:#f5f5f5!important}
+.serviceCard,.processSteps article,.iccHome .iccServiceCard,.iccHome .iccQuickServiceCard{background:#1b1b1b!important;border:1px solid #333!important;color:#f5f5f5!important}
+.serviceInfo h3,.processSteps h3,.iccHome .iccServiceBody h3 a,.iccHome .iccQuickServiceCard h2{color:#f5f5f5!important}
+.serviceInfo p,.processSteps p,.iccHome .iccServiceBody p,.iccHome .iccQuickServiceCard p{color:#aaa!important}
+.serviceNumber{background:#facc15!important;color:#111!important}.serviceInfo>a,.iccHome .iccServiceArrow{background:#facc15!important;color:#111!important;border-color:#facc15!important}
+.whySection,.gallerySection,.iccHome .iccSpaces,.iccHome .iccLocal,.iccHome .iccFaq,.iccHome .iccApproach{background:#1a1a1a!important;color:#f5f5f5!important}
+.whyImageTag{background:#111!important;color:#f5f5f5!important;border-left:4px solid #facc15}
+.whyImageTag span,.benefitList>div>b,.processSteps article>span,.iccHome .iccApproachPoints>div>b{color:#facc15!important}
+.benefitList>div,.iccHome .iccApproachPoints>div{border-color:#333!important}
+.benefitList small,.iccHome .iccApproachPoints small,.iccHome .iccApproachCopy>p{color:#aaa!important}
+.processSteps article>span,.iccHome .iccStepIcon,.iccHome .iccSpaceGroupIcon{background:#303030!important;color:#facc15!important}
+.contactSection,.iccHome .iccCommercial,.iccHome .iccFinalCta{background:#242424!important;color:#fff!important;border-top:1px solid #444}
+.contactSection h2,.iccHome .iccCommercialCopy h2,.iccHome .iccFinalCta h2{color:#fff!important}
+.contactSection h2 em,.iccHome .iccCommercialCopy h2 em,.iccHome .iccFinalCta h2 em{color:#facc15!important}
+.contactSection p,.iccHome .iccCommercialCopy>p,.iccHome .iccFinalCta p{color:#c4c4c4!important}
+.lightBtn,.iccHome .iccButtonLight{background:#facc15!important;color:#111!important}
+.iccHome .iccSpaces .iccSectionIntro h2,.iccHome .iccLocalCopy h2,.iccHome .iccFaqIntro h2,.iccHome .iccJournalCopy h2{color:#f5f5f5!important}
+.iccHome .iccSpaces .iccSectionIntro>p,.iccHome .iccLocalCopy>p,.iccHome .iccFaqIntro>p,.iccHome .iccJournalCopy>p{color:#aaa!important}
+.iccHome .iccSpaceGroup,.iccHome .iccFaqList details{background:#222!important;border-color:#383838!important;color:#f5f5f5!important}
+.iccHome .iccSpaceGroupHead h3,.iccHome .iccFaqList summary{color:#f5f5f5!important}
+.iccHome .iccSpaceGroupHead p,.iccHome .iccFaqList details p{color:#aaa!important}
+.iccHome .iccSpaceChips span{background:#171717!important;color:#ddd!important;border-color:#3a3a3a!important}
+.iccHome .iccSpacesFoot{border-color:#383838!important}.iccHome .iccSpacesFoot p{color:#aaa!important}
+.iccHome .iccLocalPanel{background:linear-gradient(135deg,#333,#111)!important;border:1px solid #444!important}
+.iccHome .iccLocalPanelTop b,.iccHome .iccLocalPanelBottom a,.iccHome .iccFaqIntro>a,.iccHome .iccInlineLink{color:#facc15!important}
+.iccHome .iccFaqList details[open]{border-color:#facc15!important}
+.iccHome .siteFooter{background:#080808!important;color:#bbb!important}
+.iccHome .footerLinks h3,.iccHome .footerContact h3{color:#fff!important}
+.iccHome .footerLinks>a,.iccHome .footerContact p{color:#aaa!important}
+.iccHome .footerContact>a,.iccHome .footerQuote{color:#facc15!important}
+.iccHome .footerBottom{border-color:#333!important;color:#888!important}
+.serviceNanoCard{background:#1d1d1d!important;color:#f5f5f5!important;border-color:#383838!important}
+.serviceNanoCard span{color:#aaa!important}.serviceNanoCard b{color:#facc15!important}
+@media(max-width:700px){.siteHeader{background:#111!important}.mobileMenu summary{border-color:#555!important}.mobileMenu summary span{background:#facc15!important}.mobileMenu nav{background:#1b1b1b!important;border-color:#444!important}.mobileMenu nav a{color:#eee!important}.mobileMenu nav a:hover{background:#333!important;color:#facc15!important}}
