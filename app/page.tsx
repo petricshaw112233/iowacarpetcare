@@ -112,6 +112,7 @@ export default function Home() {
             <span><i>✓</i> <Link href="/residential-services">Residential</Link> &amp; <Link href="/commercial-cleaning">commercial</Link></span>
             <span><i>✓</i> <Link href="/services/carpet-cleaning">Carpet</Link>, <Link href="/services/upholstery-cleaning">upholstery</Link>, <Link href="/services/area-rug-cleaning">rugs</Link> &amp; <Link href="/services/air-duct-cleaning">air systems</Link></span>
             <span><i>✓</i> <Link href="/locations">Iowa service areas</Link> · <Link href="/contact-us#contact-form">Free estimate &amp; appointment request</Link></span>
+            <span><i>✓</i> IICRC-certified professionals · Bonded &amp; insured</span>
           </div>
         </div>
         <div className="iccHeroVisual">
