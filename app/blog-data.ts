@@ -5446,6 +5446,50 @@ export const blogArticles:BlogArticle[]=[
   inlineImageAlt:"Home cleaning scene with upholstery and carpet care tools."
 }
 
+  {
+    slug:"road-salt-on-carpet-iowa-safe-cleanup-and-prevention",
+    publishedDate:"2026-12-28",
+    title:"Road Salt on Carpet in Iowa: Safe Cleanup & Winter Prevention",
+    category:"Carpet Cleaning",
+    excerpt:"Learn why winter road salt leaves pale marks on carpet, how to respond safely, and practical ways to reduce salt and slush tracked indoors during Iowa winters.",
+    readTime:"7 min read",
+    service:"carpet-cleaning",
+    tags:["Carpet Cleaning","Winter Maintenance","Iowa"],
+    funnel:"TOFU",
+    intent:"Informational",
+    primaryKeyword:"road salt on carpet",
+    secondaryKeywords:["remove salt stains from carpet","winter carpet care Iowa","carpet salt residue cleanup","Iowa winter carpet maintenance"],
+    contentType:"cluster",
+    parentSlug:"complete-carpet-cleaning-guide",
+    sections:[
+      {heading:"Why road salt leaves marks on carpet",paragraphs:[
+        "During Iowa winters, boots and shoes can carry road salt, deicer, slush and fine grit from sidewalks, parking areas and driveways into the home. As moisture evaporates, mineral residue may remain on carpet fibers and appear as pale rings, streaks or crusty marks. The residue can attract more soil, so a spot may look darker or dirtier after it dries.",
+        "The appearance alone does not identify the carpet fiber or the exact deicer. Different products and carpet constructions respond differently, so avoid assuming that a strong household cleaner or acidic solution is safe for every carpet."
+      ]},
+      {heading:"Start with a careful, low-risk response",paragraphs:[
+        "Let wet slush be absorbed rather than spreading it through the pile. Gently lift loose grit and dried crust from the surface without scraping aggressively or grinding particles deeper into the carpet. Vacuum dry debris when the carpet is fully dry and your vacuum is suitable for the pile.",
+        "If a visible salt mark remains, follow the carpet manufacturer's spot-care instructions. Use a clean white cloth, work carefully and avoid overwetting the backing. Test any permitted cleaning product in an inconspicuous area first, and blot rather than scrub. Stop if color transfers, the texture changes or the mark grows."
+      ]},
+      {heading:"Avoid common mistakes that can make the spot worse",paragraphs:[
+        "Do not mix cleaning chemicals, pour concentrated products directly onto the carpet, or use excessive heat to speed drying. Heavy scrubbing can distort the pile and spread residue; too much moisture may affect backing, seams or the floor underneath.",
+        "Repeatedly applying different products can leave additional residue and make later treatment more complicated. If the stain is widespread, has returned after drying, or the carpet feels sticky or stiff, consider a professional assessment rather than continuing trial-and-error cleaning."
+      ]},
+      {heading:"Prevent salt and slush from reaching carpet",paragraphs:[
+        "Place sturdy, absorbent entry mats both outside and inside frequently used doors where practical. Keep a shoe tray near the entrance, encourage shoes to be removed, and clean mats before salt buildup transfers back onto footwear. During periods of heavy snow, check entryways more often than usual.",
+        "Vacuum high-traffic paths when dry grit accumulates, and address damp areas promptly. A simple winter routine can help reduce tracked-in soil, but it does not replace periodic deep cleaning. For general maintenance, see our [complete carpet cleaning guide](/blog/complete-carpet-cleaning-guide) and [winter carpet care in Iowa](/blog/winter-carpet-care-iowa-drying-moisture-indoor-maintenance)."
+      ]},
+      {heading:"When professional carpet cleaning may help",paragraphs:[
+        "A professional evaluation may be useful when salt residue covers a large traffic area, marks persist despite careful spot care, or repeated DIY attempts have left a visible cleaning ring. Share what deicer or cleaning product may have contacted the carpet, if known, and mention previous treatment so the cleaner can assess the area appropriately.",
+        "Learn more about [professional carpet cleaning](/services/carpet-cleaning) and [commercial carpet cleaning](/commercial-cleaning) for busy workplaces and shared entry areas. A suitable cleaning plan depends on carpet material, soil level, moisture conditions and manufacturer guidance."
+      ]}
+    ],
+    externalLinks:[{label:"The Carpet and Rug Institute: Cleaning and Maintenance",url:"https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",reason:"Independent carpet care and spot-cleaning guidance for homeowners."}],
+    mainImage:"https://images.pexels.com/photos/6195125/pexels-photo-6195125.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    mainImageAlt:"Winter boots and entryway floor illustrating how road salt and slush can be tracked indoors onto carpet.",
+    inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    inlineImageAlt:"Home carpet care tools arranged for routine winter cleaning and maintenance."
+  },
+
 ];
 export function getBlogArticle(slug:string){return blogArticles.find(article=>article.slug===slug);}
 export function getRelatedArticles(article:BlogArticle,limit=3){const children=blogArticles.filter(item=>item.parentSlug===article.slug);if(children.length)return children;const parent=article.parentSlug?blogArticles.find(item=>item.slug===article.parentSlug):undefined;const siblings=blogArticles.filter(item=>item.slug!==article.slug&&item.parentSlug===article.parentSlug);return [...(parent?[parent]:[]),...siblings].slice(0,limit);}
