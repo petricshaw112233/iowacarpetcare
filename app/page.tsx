@@ -101,18 +101,16 @@ export default function Home() {
         <div className="iccHeroGlow" aria-hidden="true" />
         <div className="iccHeroCopy">
           <div className="iccEyebrow"><span /> IOWA CARPET CARE · RESIDENTIAL &amp; COMMERCIAL</div>
-          <h1>Professional carpet &amp; upholstery<br />care across <em>Iowa.</em></h1>
-          <p>Carpet, upholstery, rug and specialty cleaning services for Iowa homes and businesses. Request an estimate.</p>
+          <h1>Carpet &amp; upholstery<br />cleaning across <em>Iowa.</em></h1>
+          <p>Cleaning for Iowa homes and workplaces. Tell us what needs care and request an estimate.</p>
           <div className="iccHeroActions">
             <a className="iccButton iccButtonPrimary" href="/contact-us#contact-form">Request a free estimate <span>↗</span></a>
             <a className="iccHeroCall" href="tel:+12282279301">Call now: +1 (228) 227-9301</a>
-            <a className="iccTextLink" href="#iccServices">Explore our services <span>↓</span></a>
           </div>
           <div className="iccHeroTrust">
-            <span><i>✓</i> <Link href="/residential-services">Residential</Link> &amp; <Link href="/commercial-cleaning">commercial</Link></span>
-            <span><i>✓</i> <Link href="/services/carpet-cleaning">Carpet</Link>, <Link href="/services/upholstery-cleaning">upholstery</Link>, <Link href="/services/area-rug-cleaning">rugs</Link> &amp; <Link href="/services/air-duct-cleaning">air systems</Link></span>
-            <span><i>✓</i> <Link href="/locations">Iowa service areas</Link> · <Link href="/contact-us#contact-form">Free estimate &amp; appointment request</Link></span>
-            <span><i>✓</i> IICRC-certified professionals · Bonded &amp; insured · <Link href="/certifications-insurance">View credentials &amp; coverage</Link></span>
+            <span><i>✓</i> Residential &amp; commercial cleaning</span>
+            <span><i>✓</i> Carpet, upholstery, rugs &amp; specialty services</span>
+            <span><i>✓</i> Iowa service areas · <Link href="/certifications-insurance">Credentials &amp; coverage</Link></span>
           </div>
         </div>
         <div className="iccHeroVisual">
@@ -133,9 +131,9 @@ export default function Home() {
         <div className="iccSectionIntro">
           <div>
             <div className="iccEyebrow"><span /> WHAT WE CLEAN</div>
-            <h2>One standard of care.<br /><em>Every surface considered.</em></h2>
+            <h2>Cleaning services<br /><em>for every space.</em></h2>
           </div>
-          <p>Carpet cleaning, area rugs, upholstery, pet urine and odor treatment, plus additional cleaning services for Iowa homes and workplaces.</p>
+          <p>Explore our core cleaning services for Iowa homes and businesses.</p>
         </div>
         <div className="iccServiceGrid">
           {services.map((service) => (
@@ -163,11 +161,11 @@ export default function Home() {
         <div className="iccApproachCopy">
           <div className="iccEyebrow"><span /> A MORE CONSIDERED PROCESS</div>
           <h2>Not every surface<br />needs the <em>same care.</em></h2>
-          <p>Carpet fibers, upholstery fabrics and area rug construction all have different requirements. We focus on understanding the material, the condition and your concerns before discussing the next step.</p>
+          <p>Different fibers and surfaces need different care. We consider the material, condition and your concerns before recommending a cleaning approach.</p>
           <div className="iccApproachPoints">
-            <div><b>01</b><span><strong>Understand the material</strong><small>Identify the carpet, fabric or rug fiber where possible.</small></span></div>
-            <div><b>02</b><span><strong>Discuss the condition</strong><small>Tell us about stains, odors, wear and high-traffic areas.</small></span></div>
-            <div><b>03</b><span><strong>Plan the right service</strong><small>Talk through a suitable approach for your space.</small></span></div>
+            <div><b>01</b><span><strong>Understand the material</strong><small>Check fiber and construction.</small></span></div>
+            <div><b>02</b><span><strong>Discuss the condition</strong><small>Share stains, odors and wear.</small></span></div>
+            <div><b>03</b><span><strong>Plan the right service</strong><small>Discuss suitable cleaning options.</small></span></div>
           </div>
           <a className="iccButton iccButtonOutline" href="tel:+12282279301">Talk to our team <span>↗</span></a>
         </div>
@@ -177,7 +175,7 @@ export default function Home() {
         <div className="iccLocalCopy">
           <div className="iccEyebrow"><span /> PROFESSIONAL CLEANING SERVICES ACROSS IOWA</div>
           <h2>A consistent standard.<br /><em>Care across Iowa.</em></h2>
-          <p>Looking for carpet, upholstery or area rug cleaning in Iowa? Explore our service-area directory and contact us to discuss your location and cleaning needs.</p>
+          <p>Find your city in our Iowa service-area directory, then contact us to confirm availability.</p>
           <Link className="iccButton iccButtonOutline" href="/locations">Explore Iowa service areas <span>↗</span></Link>
         </div>
         <div className="iccLocalPanel">
@@ -190,21 +188,21 @@ export default function Home() {
         <div className="iccJournalImage"><img src="https://images.pexels.com/photos/28097127/pexels-photo-28097127.jpeg?auto=compress&cs=tinysrgb&w=1000&fm=webp" alt="Traditional patterned area rug in a living space" loading="lazy" /></div>
         <div className="iccJournalCopy">
           <div className="iccEyebrow"><span /> THE CLEANING JOURNAL</div>
-          <h2>Know your surfaces.<br /><em>Care for them better.</em></h2>
-          <p>Explore practical guides on carpet maintenance, upholstery fabrics, area rug fibers, stain care and professional cleaning.</p>
+          <h2>Cleaning tips<br /><em>and care guides.</em></h2>
+          <p>Simple advice on carpet, upholstery, rug care and stain removal.</p>
           <Link className="iccButton iccButtonPrimary" href="/blog">Explore cleaning guides <span>↗</span></Link>
         </div>
       </section>
 
       <section className="iccFaq sectionPad">
-        <div className="iccFaqIntro"><div className="iccEyebrow"><span /> GOOD TO KNOW</div><h2>Questions, <em>answered.</em></h2><p>Have a question about your carpet, furniture or rug? Here are a few helpful starting points.</p><a href="mailto:info@iowacarpetcare.com">Ask us a question ↗</a></div>
+        <div className="iccFaqIntro"><div className="iccEyebrow"><span /> GOOD TO KNOW</div><h2>Common <em>questions.</em></h2><a href="mailto:info@iowacarpetcare.com">Ask us a question ↗</a></div>
         <div className="iccFaqList">
           {faqs.map((faq) => <details key={faq.question}><summary>{faq.question}<span>+</span></summary><p>{faq.answer}</p></details>)}
         </div>
       </section>
 
       <section className="iccFinalCta">
-        <div><div className="iccEyebrow"><span /> READY TO TALK ABOUT YOUR SPACE?</div><h2>Let's find the right<br /><em>care for your space.</em></h2><p>Tell us what needs cleaning. We are happy to discuss the details and help you understand the next step.</p></div>
+        <div><div className="iccEyebrow"><span /> READY TO TALK ABOUT YOUR SPACE?</div><h2>Ready for a<br /><em>cleaner space?</em></h2><p>Tell us what needs cleaning and request an estimate.</p></div>
         <div className="iccFinalActions"><a className="iccButton iccButtonLight" href="/contact-us">Request a free quote <span>↗</span></a><a href="tel:+12282279301">+1 (228) 227-9301</a></div>
       </section>
 
