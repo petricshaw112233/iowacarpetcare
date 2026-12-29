@@ -71,24 +71,32 @@ const services = [
 
 const faqs = [
   {
-    question: "How long does carpet cleaning take to dry?",
-    answer: "Drying time depends on the carpet fiber, cleaning method, humidity and airflow. We can discuss what to expect for your particular space when you enquire.",
+    question: "What carpet cleaning services do you offer in Iowa?",
+    answer: "Iowa Carpet Care offers professional carpet cleaning for homes and businesses across Iowa. Our service can help address everyday soil, traffic areas and common spills. Contact us with your city, carpet condition and approximate room count to discuss availability and request an estimate.",
   },
   {
-    question: "Can every type of carpet or rug be cleaned the same way?",
-    answer: "No. Fiber, construction, backing, dyes and condition all matter. Share the material and any care-label information so the appropriate cleaning approach can be discussed.",
+    question: "Do you provide area rug cleaning in Iowa?",
+    answer: "Yes, you can contact Iowa Carpet Care about area rug cleaning in Iowa. Rug care depends on the fiber, weave, dyes, backing and condition, so rugs should be assessed individually rather than cleaned with a one-size-fits-all method. Share the rug material and any care-label details when requesting service.",
   },
   {
-    question: "Do you clean sofas and upholstered furniture?",
-    answer: "Yes. Iowa Carpet Care provides upholstery cleaning information and service enquiries for sofas and other upholstered furniture. Fabric care instructions should always be checked before cleaning.",
+    question: "Can you clean upholstery, sofas and dining chairs?",
+    answer: "Iowa Carpet Care offers upholstery cleaning enquiries for sofas, chairs and other fabric-covered furniture. Cleaning suitability depends on the upholstery material, care code, colorfastness and condition. Tell us what furniture needs cleaning and mention any stains or concerns so we can discuss the appropriate options.",
   },
   {
-    question: "Do you offer air duct and dryer vent cleaning?",
-    answer: "Air duct and dryer vent cleaning enquiries are welcome. Share the property type, system or vent details, access, and concerns so service availability and suitable options can be discussed.",
+    question: "Do you offer commercial carpet cleaning for Iowa businesses?",
+    answer: "We welcome enquiries for commercial carpet cleaning in Iowa, including offices and other business spaces. To discuss service options and scheduling, share your location, approximate carpeted area, traffic level and whether you need a one-time clean or recurring maintenance.",
   },
   {
-    question: "How can I request a quote?",
-    answer: "Call +1 (228) 227-9301 or email info@iowacarpetcare.com with the service you need, your location and a few details about the area or items.",
+    question: "Can carpet cleaning help with pet stains and odors?",
+    answer: "Cleaning may help with some pet stains and odors, but results depend on how far the contamination has reached, the carpet and padding condition, and whether the source has been fully treated. Contact us about pet odor treatment and stain concerns, and describe the affected area so suitable options can be discussed.",
+  },
+  {
+    question: "Do you provide air duct and dryer vent cleaning in Iowa?",
+    answer: "You can contact Iowa Carpet Care about air duct cleaning and dryer vent cleaning services. Let us know your city, property type and whether you have a specific concern, such as lint buildup or vent access, so service availability and next steps can be confirmed.",
+  },
+  {
+    question: "How do I get a carpet or upholstery cleaning estimate?",
+    answer: "Request an estimate through our contact page, call +1 (228) 227-9301 or email info@iowacarpetcare.com. Include your Iowa city, the service you need, the number of rooms or items, and any stains, odors or access details. We can then discuss the information needed to provide an estimate.",
   },
 ];
 
