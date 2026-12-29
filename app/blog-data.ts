@@ -5498,6 +5498,47 @@ export const blogArticles:BlogArticle[]=[
  {heading:"Related services and reading",paragraphs:["Visitors can continue to the relevant service information for carpet cleaning, upholstery cleaning, area rug cleaning or commercial cleaning depending on the category. The homepage and blog index provide additional routes to related articles, making the category easier to discover and explore.","For broader context, start with the [complete carpet cleaning guide](/blog/complete-carpet-cleaning-guide), explore [upholstery cleaning](/services/upholstery-cleaning), [area rug cleaning](/services/area-rug-cleaning), or [commercial cleaning](/commercial-cleaning)."]}
  ], mainImage:"https://images.pexels.com/photos/14675105/pexels-photo-14675105.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp", mainImageAlt:"Cleaning care and home interior illustrating Des Moines family homes.", inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp", inlineImageAlt:"Cleaning tools and surfaces illustrating website category planning for Des Moines family homes."
   },
+
+  {
+    slug:"west-des-moines-home-show-2027-home-care-carpet-cleaning",
+    publishedDate:"2026-12-15",
+    title:"West Des Moines Home Show 2027: Home Care & Carpet Cleaning Tips",
+    category:"Home Care & Carpet Cleaning",
+    excerpt:"Planning a visit to the West Des Moines Home Show, January 15–17, 2027? Explore practical home-care ideas, carpet maintenance tips and cleaning services for Iowa homes.",
+    readTime:"6 min read",
+    service:"carpet-cleaning",
+    tags:["West Des Moines Home Show 2027","Home Improvement","Carpet Cleaning Iowa"],
+    funnel:"TOFU" as const,
+    intent:"Informational",
+    primaryKeyword:"West Des Moines Home Show 2027",
+    secondaryKeywords:["West Des Moines Home Show January 2027","home care tips West Des Moines","carpet cleaning Iowa","home improvement show West Des Moines"],
+    parentSlug:null,
+    contentType:"cluster" as const,
+    sections:[
+      {heading:"West Des Moines Home Show 2027: dates and planning",paragraphs:[
+        "The West Des Moines Home Show is scheduled for January 15–17, 2027. Home shows are a useful opportunity for homeowners to explore ideas for improving, maintaining and refreshing their living spaces. Check the event organizer's official information before making travel plans, as schedules and details can change.",
+        "If a winter visit is on your calendar, think about the home projects you want to prioritize this year—from room updates and storage to routine care for carpets, rugs and upholstered furniture."
+      ]},
+      {heading:"Keep Iowa homes cleaner through winter",paragraphs:[
+        "Iowa winter weather can bring moisture, road salt, grit and slush into entryways and high-traffic rooms. Place sturdy mats at entrances, use a shoe tray, vacuum dry debris regularly and respond to spills according to the flooring manufacturer's care instructions.",
+        "For seasonal advice, read our [road salt on carpet cleanup guide](/blog/road-salt-on-carpet-iowa-safe-cleanup-and-prevention) and [winter carpet care guide](/blog/winter-carpet-care-iowa-drying-moisture-indoor-maintenance). Small maintenance habits can help reduce tracked-in soil between deeper cleanings."
+      ]},
+      {heading:"Plan carpet, rug and upholstery care",paragraphs:[
+        "Home improvement is not only about visible renovations. Clean, well-maintained soft surfaces can help rooms feel fresher and more comfortable. Carpet, area rugs and upholstered furniture each have different fibers, backing, dyes and care requirements, so check manufacturer instructions before applying products or attempting intensive spot treatment.",
+        "Explore [professional carpet cleaning in Iowa](/services/carpet-cleaning), [area rug cleaning](/services/area-rug-cleaning) and [upholstery cleaning](/services/upholstery-cleaning) to learn about service options. A provider can assess the material, soil level and cleaning limitations before recommending an approach."
+      ]},
+      {heading:"Make a simple home-care checklist for 2027",paragraphs:[
+        "Start with the rooms and surfaces that receive the most daily use. Schedule routine vacuuming, clean entry mats, inspect upholstery care labels, address spills promptly and note any stains or odors that keep returning. Avoid mixing cleaning chemicals or over-wetting carpet and furniture.",
+        "If you are planning broader home updates around the West Des Moines Home Show, keep maintenance in the same checklist as repairs and décor. Iowa Carpet Care provides carpet, rug and upholstery cleaning information for homeowners looking to care for their soft surfaces."
+      ]}
+    ],
+    externalLinks:[{label:"West Des Moines Home Show",url:"https://www.westdesmoineshomeshow.com/",reason:"Check event details, schedule and visitor information with the event organizer."},{label:"Carpet and Rug Institute: Cleaning and Maintenance",url:"https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",reason:"Independent carpet care and maintenance guidance."}],
+    mainImage:"https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    mainImageAlt:"Bright, well-maintained home interior representing home improvement and winter home-care planning.",
+    inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
+    inlineImageAlt:"Home cleaning tools and carpet care equipment for routine maintenance."
+  },
+
 ];
 
 export function getBlogArticle(slug: string): BlogArticle | undefined {
