@@ -5538,7 +5538,6 @@ export const blogArticles:BlogArticle[]=[
     inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     inlineImageAlt:"Home cleaning tools and carpet care equipment for routine maintenance."
   },
-,
 
   {
     slug:"why-does-carpet-smell-musty-in-winter",
