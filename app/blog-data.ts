@@ -5621,8 +5621,8 @@ export const blogArticles:BlogArticle[]=[
       {label:"U.S. EPA: Mold, Moisture and Your Home",url:"https://www.epa.gov/mold",reason:"Public guidance on moisture control, indoor humidity and mold prevention."},
       {label:"The Carpet and Rug Institute: Cleaning and Maintenance",url:"https://carpet-rug.org/carpet-for-homes/cleaning-and-maintenance/",reason:"Carpet care and maintenance guidance for homeowners."}
     ],
-    mainImage:"https://images.pexels.com/photos/6195125/pexels-photo-6195125.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
-    mainImageAlt:"Winter boots and an entryway illustrating how snow and moisture can be tracked indoors and affect carpet freshness.",
+    mainImage:"https://images.pexels.com/photos/35129978/pexels-photo-35129978.jpeg?auto=compress&cs=tinysrgb&w=1600&fm=webp",
+    mainImageAlt:"Winter boots beside an indoor doorway, illustrating how snow and damp footwear can bring moisture and musty odors into carpeted homes.",
     inlineImage:"https://images.pexels.com/photos/4108716/pexels-photo-4108716.jpeg?auto=compress&cs=tinysrgb&w=1400&fm=webp",
     inlineImageAlt:"Home cleaning tools and carpet care equipment illustrating winter carpet maintenance."
   },
