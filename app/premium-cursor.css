@@ -8,3 +8,27 @@
 .iccPremiumCursor.is-interactive .iccCursorAura{opacity:1;width:78px;height:78px}
 @media(pointer:fine) and (prefers-reduced-motion:no-preference){body:has(.iccPremiumCursor.is-visible){cursor:none}body:has(.iccPremiumCursor.is-visible) a,body:has(.iccPremiumCursor.is-visible) button,body:has(.iccPremiumCursor.is-visible) summary,body:has(.iccPremiumCursor.is-visible) input,body:has(.iccPremiumCursor.is-visible) textarea,body:has(.iccPremiumCursor.is-visible) select{cursor:none}}
 @media(pointer:coarse),(prefers-reduced-motion:reduce){.iccPremiumCursor{display:none}}
+
+/* Premium hover motion for images, cards and action buttons */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  img{
+    transition:transform .45s cubic-bezier(.2,.75,.25,1),filter .45s ease;
+    transform-origin:center;
+  }
+  a:hover img,button:hover img,[role="button"]:hover img,
+  .group:hover img,[class*="card"]:hover img,[class*="Card"]:hover img{
+    transform:scale(1.045);
+  }
+  button:not(:disabled),[role="button"],a[class*="btn"],a[class*="button"],button[class*="btn"]{
+    transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease,filter .28s ease;
+    will-change:transform;
+  }
+  button:not(:disabled):hover,[role="button"]:hover,a[class*="btn"]:hover,a[class*="button"]:hover,button[class*="btn"]:hover{
+    transform:translateY(-3px);
+    filter:brightness(1.06);
+    box-shadow:0 10px 24px rgba(250,204,21,.16);
+  }
+  button:not(:disabled):active,[role="button"]:active,a[class*="btn"]:active,a[class*="button"]:active,button[class*="btn"]:active{
+    transform:translateY(-1px) scale(.985);
+  }
+}
